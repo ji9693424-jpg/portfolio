@@ -13,7 +13,7 @@
     try {
       if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
         d.classList.add('is-intro');
-        setTimeout(function () { d.classList.remove('is-intro'); }, 6000);
+        setTimeout(function () { d.classList.remove('is-intro'); var h = document.querySelector('.hero'); if (h) h.classList.add('is-ready'); }, 6000);
       }
     } catch (e) {}
   })();
@@ -94,51 +94,35 @@ section[id]{scroll-margin-top:calc(var(--hd-h) - 1px)}
 .hd__progress{position:absolute;left:0;right:0;bottom:0;height:2px;pointer-events:none}
 .hd__progress i{display:block;height:100%;background:var(--ac);transform-origin:0 50%;transform:scaleX(0)}
 
-/* 1. hero */
-.hero{position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:calc(var(--hd-h) + 48px) 0 120px;background:var(--ink-900);color:#fff}
-.hero__bg{position:absolute;inset:0;background:radial-gradient(55% 65% at 80% 45%,rgba(51,85,255,.38),transparent 70%),radial-gradient(40% 45% at 5% 100%,rgba(51,85,255,.14),transparent 70%)}
-.hero__in{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:48px;align-items:center;width:100%}
-.hero__title{font-size:clamp(34px,4vw,58px);line-height:1.32;font-weight:700;letter-spacing:-.035em}
-.hero__sub{margin-top:40px;font-size:23px;line-height:1.65;color:rgba(255,255,255,.78)}
+/* 1. hero — 파란 그라데이션 + 거대한 3줄 */
+.hero{position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;background:linear-gradient(180deg,#6F88FF 0%,#3355FF 38%,#1B2FB8 78%,#101C70 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 85% 8%,rgba(255,255,255,.2),transparent 70%);pointer-events:none}
+.hero__in{position:relative;z-index:1;width:100%;max-width:calc(1440px + var(--gutter)*2);margin:0 auto;padding:calc(var(--hd-h) + 56px) 48px 64px;display:flex;flex-direction:column;justify-content:space-between;gap:56px}
+.hero__top{display:flex;justify-content:space-between;align-items:flex-start;gap:32px}
+.hero__label{display:flex;flex-direction:column;gap:10px;font-size:16px;font-weight:600;line-height:1.5}
+.hero__label::before{content:"↘";font-size:24px;line-height:1}
+.hero__side{max-width:400px;text-align:right}
+.hero__hook{font-size:20px;line-height:1.6;color:rgba(255,255,255,.88)}
+.hero__hook b{color:#fff;font-weight:700}
+.hero__sub{margin-top:18px;font-size:16px;line-height:1.7;color:rgba(255,255,255,.75)}
 .hero__sub strong{color:#fff}
-.hero__sub .ul{margin-top:6px}
-.hero__stack{position:relative;height:500px}
-.hero__stack>*{position:absolute;box-shadow:0 30px 60px rgba(0,0,0,.35)}
-.mock{border-radius:20px;padding:22px 24px;background:rgba(20,26,42,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--ink-line)}
-.mock__h{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:rgba(255,255,255,.6);margin-bottom:14px}
-.mock__h span{font-size:12px;padding:2px 8px;border-radius:999px;background:rgba(140,160,255,.16);color:var(--ac-on-dark)}
-.mock--player{left:0;top:0;width:360px;aspect-ratio:16/9;padding:0;overflow:hidden;background:#0E1322;transform:rotate(-3deg);z-index:1;animation:float 8s ease-in-out -2s infinite}
-.mock--player video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.7}
-.player__chip{position:absolute;left:14px;top:12px;padding:3px 10px;border-radius:999px;background:rgba(0,0,0,.45);font-size:12px;font-weight:700;z-index:1}
-.player__views{position:absolute;right:14px;top:13px;font-size:13px;font-weight:700;z-index:1;text-shadow:0 1px 4px rgba(0,0,0,.6)}
-.player__ctrl{position:absolute;left:14px;right:14px;bottom:11px;display:grid;gap:7px;z-index:1}
-.player__bar{position:relative;height:4px;border-radius:2px;background:var(--ac-on-dark)}
-.player__bar::after{content:"";position:absolute;right:-2px;top:50%;width:12px;height:12px;border-radius:50%;background:#fff;transform:translateY(-50%)}
-.player__time{display:flex;justify-content:space-between;font-size:12px;font-weight:600;color:rgba(255,255,255,.85);text-shadow:0 1px 4px rgba(0,0,0,.6)}
-.mock--timeline{right:0;top:196px;width:300px;padding:18px 20px 20px;transform:rotate(3deg);z-index:2;animation:float 7s ease-in-out infinite}
-.tl{position:relative;display:grid;gap:8px}
-.tl__row{display:grid;grid-template-columns:30px minmax(0,1fr);align-items:center;gap:8px}
-.tl__k{font-size:10px;font-weight:700;letter-spacing:.04em;color:rgba(255,255,255,.45)}
-.tl__track{position:relative;height:16px;border-radius:4px;background:rgba(255,255,255,.05)}
-.tl__track i{position:absolute;top:2px;bottom:2px;border-radius:3px;background:rgba(140,160,255,.38)}
-.tl__track--v{height:26px}
-.tl__track--v i{background:linear-gradient(180deg,#4D66FF,var(--ac));box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
-.tl__track--m i{background:rgba(255,190,90,.55)}
-.tl__track--a{background:repeating-linear-gradient(90deg,rgba(140,160,255,.55) 0 2px,transparent 2px 5px);-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 12%,rgba(0,0,0,.5) 26%,#000 41%,rgba(0,0,0,.3) 55%,#000 70%,rgba(0,0,0,.45) 84%,#000);mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 12%,rgba(0,0,0,.5) 26%,#000 41%,rgba(0,0,0,.3) 55%,#000 70%,rgba(0,0,0,.45) 84%,#000)}
-.tl__head{position:absolute;top:-6px;bottom:-4px;left:calc(38px + (100% - 38px)*.56);width:2px;background:#fff;border-radius:1px;animation:head 6s linear infinite}
-.tl__head::before{content:"";position:absolute;left:50%;top:-2px;transform:translateX(-50%);border-left:6px solid transparent;border-right:6px solid transparent;border-top:7px solid #fff}
-@keyframes head{from{left:38px}to{left:100%}}
-.mock--metric{left:24px;bottom:0;width:210px;transform:rotate(-2deg);z-index:3;animation:float 6s ease-in-out -4s infinite}
-.mock--metric .mock__h{margin-bottom:2px}
-.mock__num{font-size:40px;font-weight:800;letter-spacing:-.03em;line-height:1.2}
-.mock__num small{font-size:.5em;margin-left:2px;color:rgba(255,255,255,.6)}
-.mock__spark{width:100%;height:44px;margin:8px 0 6px;overflow:visible}
-.mock__spark path{fill:none;stroke:var(--ac-on-dark);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.mock__delta{font-size:13px;font-weight:700;color:var(--ac-on-dark)}
-@keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
-.hero__scroll{position:absolute;left:50%;bottom:32px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.5)}
-.hero__scroll::after{content:"";width:1px;height:40px;background:linear-gradient(rgba(255,255,255,.6),transparent);animation:drip 2s var(--ease) infinite;transform-origin:top}
+.hero__sub .ul{margin-top:4px}
+.hero__big{font-weight:800;letter-spacing:-.055em;line-height:1.02;font-size:clamp(46px,10vw,176px)}
+.hero__big .ln{display:block;overflow:hidden;padding-bottom:.05em}
+.hero__big .ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.76,0,.24,1)}
+.hero__big .ln:nth-child(2)>span{transition-delay:.1s}
+.hero__big .ln:nth-child(3)>span{transition-delay:.2s}
+.hero__big small{font-size:.4em;font-weight:700;letter-spacing:-.03em;margin-left:.1em;color:rgba(255,255,255,.85)}
+.hero__ai{display:inline-block;padding:0 .16em;border-radius:.14em;background:#fff;color:var(--ac);line-height:1.04}
+.hero__top>*{opacity:0;transform:translateY(14px);transition:opacity .9s var(--ease) .35s,transform .9s var(--ease) .35s}
+.hero__top>.hero__side{transition-delay:.55s}
+.hero.is-ready .hero__big .ln>span{transform:none}
+.hero.is-ready .hero__top>*{opacity:1;transform:none}
+.hero__scroll{position:absolute;right:28px;bottom:64px;z-index:1;writing-mode:vertical-rl;font-size:12px;font-weight:700;letter-spacing:.2em;color:rgba(255,255,255,.7)}
+.hero__scroll::after{content:"";display:inline-block;width:1px;height:40px;margin-top:12px;background:rgba(255,255,255,.6);animation:drip 2s var(--ease) infinite;transform-origin:top}
 @keyframes drip{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@media (max-width:860px){.hero__top{flex-direction:column;gap:28px}.hero__side{text-align:left}}
+@media (max-width:768px){.hero__in{padding:calc(var(--hd-h) + 36px) 20px 48px;gap:40px}.hero__hook{font-size:17px}.hero__sub{font-size:15px}.hero__label{font-size:14px}.hero__scroll{display:none}}
 
 /* clip cards */
 .clip{--g:linear-gradient(160deg,#2B3557,#11162A);position:relative;flex:none;overflow:hidden;display:flex;flex-direction:column;width:320px;border-radius:16px;background:var(--ink-800);color:#fff;box-shadow:inset 0 0 0 1px var(--ink-line)}
@@ -381,23 +365,24 @@ a.clip:hover .clip__go,a.clip:focus-visible .clip__go{opacity:1;transform:transl
 .lb video{margin:8vh auto 0;width:min(1200px,100%);border-radius:10px}
 .lb-x{position:fixed;top:14px;right:18px;width:48px;height:48px;color:#fff;font-size:34px;line-height:1;z-index:2}
 
-/* intro */
-.gfx{position:fixed;inset:0;z-index:-1;display:none;width:100%;height:100%;background:var(--ink-900);pointer-events:none}
-.has-gfx .gfx{display:block}
-.has-gfx .hero{background:transparent}
-.has-gfx .hero__bg{opacity:0}
-.hero__bg{transition:opacity 1s}
-.intro{position:fixed;inset:0;z-index:90;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .5s,visibility 0s .5s}
-.is-intro .intro{opacity:1;visibility:visible;transition:none}
-.intro__skip{position:absolute;right:24px;bottom:24px;pointer-events:auto;padding:8px 16px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:rgba(255,255,255,.7);font-size:12px;font-weight:700;letter-spacing:.14em}
-.intro__skip:hover{color:#fff;border-color:#fff}
-.hero__stack,.hero__scroll{transition:opacity 1.1s var(--ease) .35s}
-.is-intro .hd,.is-intro .hero__stack,.is-intro .hero__scroll,.is-intro .fab{opacity:0!important;pointer-events:none}
-.is-intro .hero .reveal{opacity:0;transform:translateY(28px);transition:none}
-.hero__sub.reveal{transition-delay:.15s}
+/* intro — 검은 장막 프리로더 (정중앙 슬롯 단어 + 0→100) */
+.pre{position:fixed;inset:0;z-index:95;display:none;background:#05070D;color:#fff;transition:transform 1.1s cubic-bezier(.76,0,.24,1)}
+.is-intro .pre{display:block}
+.pre.up{transform:translateY(-101%)}
+.pre__slot{position:absolute;left:0;right:0;top:50%;height:1.05em;margin-top:-.525em;overflow:hidden;font-size:clamp(56px,11vw,180px);font-weight:800;letter-spacing:-.055em;line-height:1.05;text-align:center}
+.pre__slot ul{transition:transform .55s cubic-bezier(.76,0,.24,1)}
+.pre__slot li{height:1.05em;white-space:nowrap}
+.pre__slot li span{color:var(--ac-on-dark)}
+.pre__pct{position:absolute;left:48px;bottom:66px;font-size:15px;font-weight:700;color:rgba(255,255,255,.7)}
+.pre__bar{position:absolute;left:48px;right:48px;bottom:48px;height:2px;background:rgba(255,255,255,.12)}
+.pre__bar i{display:block;height:100%;width:0;background:#fff}
+.pre__skip{position:absolute;right:24px;top:24px;padding:8px 16px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:rgba(255,255,255,.7);font-size:12px;font-weight:700;letter-spacing:.14em}
+.pre__skip:hover{color:#fff;border-color:#fff}
+.is-intro .hd,.is-intro .fab{opacity:0!important;pointer-events:none}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
 .lenis.lenis-stopped{overflow:hidden}
+@media (max-width:768px){.pre__pct{left:20px}.pre__bar{left:20px;right:20px}}
 
 /* reveal */
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
@@ -413,8 +398,6 @@ html.lenis,html.lenis body{height:auto}
   .tools{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:1024px){
-  .hero__in{grid-template-columns:1fr;gap:64px}
-  .hero__stack{width:440px;max-width:100%;margin:0 auto}
   .who-card{grid-template-columns:1fr;gap:28px}
   .who-card__q br{display:none}
   .vid-grid{grid-template-columns:1fr}
@@ -446,13 +429,6 @@ html.lenis,html.lenis body{height:auto}
   .sh__desc{margin-top:18px;font-size:16px}
   .btn{height:52px;font-size:16px;padding:0 18px 0 22px}
   .logo{font-size:22px}
-  .hero{padding:calc(var(--hd-h) + 56px) 0 96px;align-items:flex-start}
-  .hero__sub{margin-top:28px;font-size:17px}
-  .hero__stack{height:400px;width:330px}
-  .mock--player{width:284px}
-  .mock--timeline{width:240px;top:150px;padding:14px 16px 16px}
-  .mock--metric{width:170px;left:6px;padding:18px 20px}
-  .mock__num{font-size:34px}
   .hero__scroll{display:none}
   .stats{grid-template-columns:1fr 1fr}
   .stats li{padding:32px 12px}
@@ -511,8 +487,12 @@ html.lenis,html.lenis body{height:auto}
 </head>
 <body>
 
-<canvas class="gfx" id="gfx" aria-hidden="true"></canvas>
-<div class="intro"><button class="intro__skip" type="button">SKIP</button></div>
+<div class="pre" id="pre" aria-hidden="true">
+  <button class="pre__skip" type="button">SKIP</button>
+  <div class="pre__slot"><ul><li>1억 뷰</li><li>14.6만</li><li><span>AI</span></li><li>임재욱.</li></ul></div>
+  <p class="pre__pct" id="prePct">0</p>
+  <div class="pre__bar"><i id="preBar"></i></div>
+</div>
 
 <header class="hd" id="hd">
   <div class="hd__in">
@@ -532,43 +512,23 @@ html.lenis,html.lenis body{height:auto}
 
 <main id="main">
 
-  <!-- 1. HERO : 역설 훅 -->
+  <!-- 1. HERO : 숫자 · AI 강조 -->
   <section class="hero" id="top">
-    <div class="hero__bg" aria-hidden="true"></div>
-    <div class="wrap hero__in">
-      <div>
-        <h1 class="hero__title reveal"><span class="nw"><span class="ac">임재욱</span>을</span> <span class="nw">처음 보셨나요?</span><br><span class="nw">그렇다면 아직</span> <span class="nw">채용하지 마세요.</span></h1>
-        <p class="hero__sub reveal"><strong>1억 뷰</strong>를 만든 사람이 어떻게 일하는지<br><a class="ul" href="#proof">3분이면 확인할 수 있습니다.</a></p>
-      </div>
-      <div class="hero__stack" aria-hidden="true">
-        <div class="mock mock--player">
-          <video src="assets/hero-bg.mp4" autoplay muted loop playsinline></video>
-          <span class="player__chip">AI 광고 영상</span>
-          <span class="player__views">AI 활용 제작</span>
-          <div class="player__ctrl">
-            <span class="player__bar"></span>
-            <span class="player__time"><span>00:20 / 00:20</span><span>에브리타임 광고</span></span>
-          </div>
-        </div>
-        <div class="mock mock--timeline">
-          <p class="mock__h">편집 타임라인 <span>EP.125</span></p>
-          <div class="tl">
-            <div class="tl__row"><span class="tl__k">SUB</span><span class="tl__track"><i style="left:3%;width:14%"></i><i style="left:20%;width:21%"></i><i style="left:45%;width:10%"></i><i style="left:58%;width:23%"></i><i style="left:85%;width:12%"></i></span></div>
-            <div class="tl__row"><span class="tl__k">MG</span><span class="tl__track tl__track--m"><i style="left:8%;width:9%"></i><i style="left:36%;width:12%"></i><i style="left:66%;width:8%"></i></span></div>
-            <div class="tl__row"><span class="tl__k">V1</span><span class="tl__track tl__track--v"><i style="left:0;width:24%"></i><i style="left:25%;width:17%"></i><i style="left:43%;width:31%"></i><i style="left:75%;width:25%"></i></span></div>
-            <div class="tl__row"><span class="tl__k">A1</span><span class="tl__track tl__track--a"></span></div>
-            <span class="tl__head"></span>
-          </div>
-        </div>
-        <div class="mock mock--metric">
-          <p class="mock__h">누적 조회수</p>
-          <p class="mock__num">1.06<small>억</small></p>
-          <svg viewBox="0 0 160 44" class="mock__spark"><path d="M2 40 L26 37 L50 33 L74 24 L98 17 L122 10 L158 4"/></svg>
-          <p class="mock__delta">구독자 14.6만 · 125편</p>
+    <div class="hero__in">
+      <div class="hero__top">
+        <p class="hero__label">영상편집 · 모션그래픽<br>콘텐츠 기획 · 디자인</p>
+        <div class="hero__side">
+          <p class="hero__hook"><b>컷편집 잘 하는 디자이너는 많습니다.</b><br>끝까지 보게 만드는 사람은 드뭅니다.</p>
+          <p class="hero__sub"><strong>1억 뷰</strong>를 만든 사람이 어떻게 일하는지<br><a class="ul" href="#proof">3분이면 확인할 수 있습니다.</a></p>
         </div>
       </div>
+      <h1 class="hero__big">
+        <span class="ln"><span>1억 뷰<small>를 만든</small></span></span>
+        <span class="ln"><span>14.6만<small> 구독자 채널의</small></span></span>
+        <span class="ln"><span><span class="hero__ai">AI</span> 편집자.</span></span>
+      </h1>
     </div>
-    <a class="hero__scroll" href="#proof" aria-label="아래로 스크롤"><span>Scroll</span></a>
+    <a class="hero__scroll" href="#proof" aria-label="아래로 스크롤">SCROLL</a>
   </section>
 
   <!-- 2. PROOF : 숫자 증거 -->
@@ -981,16 +941,15 @@ html.lenis,html.lenis body{height:auto}
 
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
 <script>
-/* ===== motion layer: 관성 스크롤 + 입자 인트로 ===== */
+/* ===== motion layer: 관성 스크롤 + 프리로더 ===== */
 (() => {
   const root = document.documentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const introOn = root.classList.contains('is-intro');
-  const endIntro = () => root.classList.remove('is-intro');
-  if (reduce) { endIntro(); return; }
+  const hero = document.querySelector('.hero');
+  const ready = () => hero.classList.add('is-ready');
 
   let lenis = null;
-  if (window.Lenis) {
+  if (window.Lenis && !reduce) {
     lenis = new window.Lenis({ lerp: 0.085, smoothWheel: true, wheelMultiplier: 0.95 });
     window.vkLenis = lenis;
     const loop = (t) => { lenis.raf(t); requestAnimationFrame(loop); };
@@ -1006,107 +965,42 @@ html.lenis,html.lenis body{height:auto}
       lenis.scrollTo(target, { offset: hash === '#top' ? 0 : -((hd && hd.offsetHeight) || 0) + 1, duration: 1.4 });
     });
   }
-  if (!introOn) return;
 
-  const canvas = document.getElementById('gfx');
-  const ctx = canvas && canvas.getContext('2d');
-  if (!ctx) { endIntro(); return; }
-  root.classList.add('has-gfx');
+  if (!root.classList.contains('is-intro')) { requestAnimationFrame(ready); return; }
 
-  const W = innerWidth, H = innerHeight, DPR = Math.min(window.devicePixelRatio || 1, 2);
-  canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
-  const isSmall = W < 768;
-  const WORD = '임재욱';
-  const REF_FS = Math.min(W * (isSmall ? 0.2 : 0.13), 190);
-  const BIG_FS = Math.min(W * (isSmall ? 0.24 : 0.18), 270);
-  const REF_N = isSmall ? 900 : 1700;
-  const GAP = isSmall ? 3 : 4;
-
-  const sample = (fs) => {
-    const font = `800 ${fs}px "Pretendard Variable", Pretendard, sans-serif`;
-    const c = document.createElement('canvas'), g = c.getContext('2d');
-    const setup = () => { g.font = font; if ('letterSpacing' in g) g.letterSpacing = `${-fs * 0.04}px`; };
-    setup();
-    const tw = g.measureText(WORD).width, dotR = fs * 0.075;
-    const w = Math.ceil(tw + dotR * 4), h = Math.ceil(fs * 1.25);
-    c.width = w; c.height = h; setup();
-    g.fillStyle = '#fff'; g.fillText(WORD, 0, fs);
-    g.fillStyle = '#3355ff'; g.beginPath(); g.arc(tw + dotR * 1.7, fs - dotR, dotR, 0, Math.PI * 2); g.fill();
-    const data = g.getImageData(0, 0, w, h).data, pts = [];
-    for (let y = 0; y < h; y += GAP) for (let x = 0; x < w; x += GAP) {
-      const i = (y * w + x) * 4;
-      if (data[i + 3] > 140) pts.push({ x, y, acc: data[i] < 150 });
-    }
-    return { pts, w };
-  };
-
-  let parts = [], mode = 'wait', burstAt = 0, last = performance.now();
-  const build = () => {
-    const ratio = REF_N / Math.max(sample(REF_FS).pts.length, 1);
-    const { pts, w } = sample(BIG_FS);
-    const N = Math.min(6000, Math.round(pts.length * ratio));
-    const ox = (W - w) / 2, oy = H / 2 - BIG_FS * 0.78;
-    pts.sort(() => Math.random() - 0.5);
-    parts = Array.from({ length: N }, (_, i) => {
-      const pt = pts[i % pts.length] || { x: w / 2, y: 0, acc: false };
-      const jitter = i >= pts.length ? 1.6 : 0;
-      const x = Math.random() * W, y = Math.random() * H;
-      return { x, y, tx: x, ty: y, bx: 0, by: 0, wx: ox + pt.x + (Math.random() - .5) * jitter, wy: oy + pt.y + (Math.random() - .5) * jitter, k: .05 + Math.random() * .04, acc: pt.acc || Math.random() < .06, a: 0, ta: 0, s: 1.2, ts: 1.2 };
-    });
-  };
-  const stop = () => { mode = 'done'; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, canvas.width, canvas.height); root.classList.remove('has-gfx'); };
-  const frame = (now) => {
-    if (mode === 'done') return;
-    requestAnimationFrame(frame);
-    const dt = Math.min(4, (now - last) / 16.67); last = now;
-    if (mode === 'wait') return;
-    if (mode === 'burst' && now - burstAt > 900) { stop(); return; }
-    const wordSize = isSmall ? 1.5 : 1.9;
-    for (const p of parts) {
-      if (mode === 'scatter') { p.ta = .45; p.ts = 1.2; }
-      else if (mode === 'word') { p.tx = p.wx; p.ty = p.wy; p.ta = .95; p.ts = wordSize; }
-      else { p.tx = p.bx; p.ty = p.by; p.ta = 0; p.ts = 1.2; }
-      const k = (mode === 'word' ? p.k * .85 : p.k) * dt;
-      p.x += (p.tx - p.x) * k; p.y += (p.ty - p.y) * k;
-      p.a += (p.ta - p.a) * (mode === 'burst' ? .09 : .07) * dt;
-      p.s += (p.ts - p.s) * .1 * dt;
-    }
-    ctx.setTransform(DPR, 0, 0, DPR, 0, 0); ctx.clearRect(0, 0, W, H);
-    for (let pass = 0; pass < 2; pass++) {
-      ctx.fillStyle = pass ? '#8CA0FF' : '#FFFFFF';
-      for (const p of parts) {
-        if (p.acc !== !!pass || p.a < .02) continue;
-        ctx.globalAlpha = p.a; ctx.fillRect(p.x - p.s / 2, p.y - p.s / 2, p.s, p.s);
-      }
-    }
-    ctx.globalAlpha = 1;
-  };
+  const pre = document.getElementById('pre');
+  const bar = document.getElementById('preBar');
+  const pct = document.getElementById('prePct');
+  const ul = pre.querySelector('.pre__slot ul');
   const timers = [];
-  const SKIP = ['wheel', 'touchstart', 'keydown', 'pointerdown'];
+  let raf = 0, done = false;
+  const SKIP = ['wheel', 'touchstart', 'keydown'];
+
   const finish = () => {
-    if (mode === 'burst' || mode === 'done') return;
-    timers.forEach(clearTimeout);
+    if (done) return; done = true;
+    timers.forEach(clearTimeout); cancelAnimationFrame(raf);
     SKIP.forEach((ev) => removeEventListener(ev, finish));
-    endIntro();
-    if (lenis) lenis.start();
-    if (mode === 'wait') { stop(); return; }
-    const cx = W / 2, cy = H / 2;
-    parts.forEach((p) => { const f = 2.2 + Math.random() * 2.8; p.bx = cx + (p.x - cx) * f + (Math.random() - .5) * 260; p.by = cy + (p.y - cy) * f + (Math.random() - .5) * 260; });
-    mode = 'burst'; burstAt = performance.now();
+    bar.style.width = '100%'; pct.textContent = '100';
+    pre.classList.add('up');
+    setTimeout(ready, 380);
+    setTimeout(() => { root.classList.remove('is-intro'); if (lenis) lenis.start(); }, 1100);
   };
-  document.querySelector('.intro__skip').addEventListener('click', finish);
-  (async () => {
-    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-    scrollTo(0, 0);
-    if (lenis) lenis.stop();
-    requestAnimationFrame(frame);
-    try { await Promise.race([document.fonts.load('800 100px "Pretendard Variable"', WORD), new Promise((r) => setTimeout(r, 1200))]); } catch (e) {}
-    if (mode === 'done') return;
-    build(); mode = 'scatter';
-    timers.push(setTimeout(() => { mode = 'word'; }, 260));
-    timers.push(setTimeout(finish, 2500));
-    setTimeout(() => SKIP.forEach((ev) => addEventListener(ev, finish, { passive: true })), 400);
-  })();
+
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  scrollTo(0, 0);
+  if (lenis) lenis.stop();
+
+  const DUR = 2500, t0 = performance.now();
+  const step = (t) => {
+    const p = Math.min(1, (t - t0) / DUR), e = 1 - Math.pow(1 - p, 2);
+    bar.style.width = (e * 100) + '%'; pct.textContent = Math.round(e * 100);
+    if (p < 1) raf = requestAnimationFrame(step);
+  };
+  raf = requestAnimationFrame(step);
+  [1, 2, 3].forEach((i) => timers.push(setTimeout(() => { ul.style.transform = 'translateY(-' + (i * 1.05) + 'em)'; }, i * 620)));
+  timers.push(setTimeout(finish, DUR + 350));
+  pre.querySelector('.pre__skip').addEventListener('click', finish);
+  setTimeout(() => SKIP.forEach((ev) => addEventListener(ev, finish, { passive: true })), 500);
 })();
 
 /* ===== interactions ===== */
