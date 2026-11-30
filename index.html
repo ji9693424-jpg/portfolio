@@ -5,491 +5,430 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>임재욱 | 기획하고, 편집하고, 디자인합니다</title>
 <meta name="description" content="유튜브 채널 '알려드림'을 구독자 14.6만, 누적 조회수 1억 회로 키운 영상편집·모션그래픽·디자인 포트폴리오">
-<meta name="theme-color" content="#0B0F1A">
+<meta name="theme-color" content="#D4F25C">
 <script>
-  /* 인트로: 주소에 #이 있거나 '동작 줄이기' 설정이면 생략, 6초 뒤 무조건 해제 */
+  /* 인트로: 주소에 #이 있거나 '동작 줄이기' 설정이면 생략, 7초 뒤 무조건 해제 */
   (function () {
     var d = document.documentElement;
     try {
       if (!location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
         d.classList.add('is-intro');
-        setTimeout(function () { d.classList.remove('is-intro'); var h = document.querySelector('.hero'); if (h) h.classList.add('is-ready'); }, 6000);
+        setTimeout(function () { d.classList.remove('is-intro'); var h = document.querySelector('.hero'); if (h) h.classList.add('is-ready'); }, 7000);
       }
     } catch (e) {}
   })();
 </script>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap">
 <style>
 :root{
-  --ac:#3355FF; --ac-600:#2343E8; --ac-on-dark:#8CA0FF; --ac-tint:#E9EDFF; --ac-tint-2:#D3DBFF;
-  --ink-900:#0B0F1A; --ink-800:#141A2A; --ink-700:#1F2638; --ink-line:rgba(255,255,255,.1);
-  --tx:#16181D; --tx-2:#4A4F5A; --tx-3:#8A8F99; --line:#E3E6EB;
-  --bg:#fff; --bg-soft:#FAFAFB; --bg-gray:#F4F5F7; --bg-blue:#EEF1F7;
-  --r-lg:24px; --r-md:16px; --shadow:0 12px 32px rgba(17,24,48,.06);
-  --hd-h:76px; --wrap:1200px; --gutter:24px; --ease:cubic-bezier(.2,.7,.2,1);
-  --check:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%233355FF' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5'/%3E%3C/svg%3E");
-  --check-w:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5'/%3E%3C/svg%3E");
-  --arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8.5l5-5M4.2 3.5h4.3v4.3'/%3E%3C/svg%3E");
+  --ink:#121212; --ink-2:#4A4A47; --ink-3:#8C8C86; --line:rgba(18,18,18,.12);
+  --bg:#F6F5F0; --paper:#fff;
+  --lime:#D4F25C; --lime-2:#BDE93E; --lime-3:#ECFBB0; --deep:#22300F;
+  --grad:radial-gradient(55% 60% at 18% 18%,#F6FFD2 0%,rgba(246,255,210,0) 62%),radial-gradient(60% 70% at 88% 82%,#93D63A 0%,rgba(147,214,58,0) 64%),linear-gradient(140deg,#E8FC9E 0%,#D4F25C 42%,#AEE23F 100%);
+  --serif:"Cormorant Garamond","Times New Roman",serif;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,system-ui,"Malgun Gothic",sans-serif;
+  --gut:clamp(20px,4vw,56px); --hd-h:72px; --ease:cubic-bezier(.2,.7,.2,1);
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,"Malgun Gothic",sans-serif;font-size:17px;line-height:1.7;letter-spacing:-.01em;color:var(--tx);background:var(--bg);word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums;overflow-x:hidden}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.7;letter-spacing:-.01em;color:var(--ink);background:var(--bg);word-break:keep-all;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 body.lock{overflow:hidden}
 img,svg,video{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-ul,ol,dl,dd{list-style:none;margin:0;padding:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+ul,ol{list-style:none;margin:0;padding:0}
 h1,h2,h3,h4,p{margin:0}
-b,strong{font-weight:700}
-button{font:inherit;color:inherit;letter-spacing:inherit;border:0;background:none;cursor:pointer;padding:0}
-:focus-visible{outline:2px solid var(--ac);outline-offset:3px;border-radius:4px}
-section[id]{scroll-margin-top:calc(var(--hd-h) - 1px)}
-.wrap{max-width:calc(var(--wrap) + var(--gutter)*2);margin:0 auto;padding:0 var(--gutter)}
-.wrap.narrow{max-width:calc(880px + var(--gutter)*2)}
-.sec{padding:160px 0}
-.ac{color:var(--ac)}
-.nw{white-space:nowrap}
-.dark{background:var(--ink-900);color:#fff}
-.dark .ac{color:var(--ac-on-dark)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--gut)}
+.narrow{max-width:1008px}
+.pc{display:inline}
+.serif{font-family:var(--serif);font-weight:300}
+.ul{background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;padding-bottom:2px;transition:background-size .4s var(--ease)}
+.ul:hover{background-size:0 1px;background-position:100% 100%}
 
-/* section header */
-.sh{text-align:center;margin-bottom:80px}
-.sh__eye{font-size:16px;font-weight:700;color:var(--ac);margin-bottom:14px}
-.dark .sh__eye{color:var(--ac-on-dark)}
-.sh__tit{font-size:48px;line-height:1.4;font-weight:700;letter-spacing:-.025em}
-.sh__desc{margin-top:24px;font-size:19px;color:var(--tx-2)}
-.sh__desc b{color:var(--tx)}
-.dark .sh__desc{color:rgba(255,255,255,.68)}
-.dark .sh__desc b{color:#fff}
+/* section head */
+.sec{padding:clamp(110px,13vw,190px) 0}
+.eye{display:inline-flex;align-items:center;gap:10px;font-family:var(--serif);font-style:italic;font-size:clamp(20px,1.8vw,24px);color:var(--ink-2)}
+.eye::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lime-2);box-shadow:0 0 0 4px rgba(212,242,92,.35)}
+.tit{margin-top:22px;font-size:clamp(30px,4.2vw,58px);font-weight:300;letter-spacing:-.05em;line-height:1.24}
+.tit b{font-weight:700}
+.tit .hl{background:linear-gradient(transparent 62%,var(--lime) 62%);padding:0 .06em}
+.desc{margin-top:24px;max-width:640px;font-size:18px;color:var(--ink-2)}
+.desc b{color:var(--ink)}
+.sh{margin-bottom:clamp(56px,6vw,88px)}
 
 /* buttons */
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:56px;padding:0 22px 0 28px;border-radius:999px;background:var(--ac);color:#fff;font-size:17px;font-weight:700;white-space:nowrap;transition:background-color .2s,transform .2s var(--ease)}
-.btn::after{content:"";flex:none;width:24px;height:24px;border-radius:50%;background:rgba(255,255,255,.2) var(--arrow) center/12px no-repeat;transition:transform .25s var(--ease)}
-.btn:hover{background-color:var(--ac-600)}
-.btn:hover::after{transform:translate(2px,-2px)}
-.btn--line{background:#fff;color:var(--tx);box-shadow:inset 0 0 0 1px var(--line)}
-.btn--line::after{background-color:var(--ac)}
-.btn--line:hover{background:#fff;box-shadow:inset 0 0 0 1px var(--tx)}
-.btn--white{background:#fff;color:var(--ink-900)}
-.btn--white::after{background-color:var(--ac)}
-.btn--white:hover{background:var(--ac-tint)}
-.btn--ghost{background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
-.btn--ghost:hover{background:rgba(255,255,255,.14)}
-.ul{display:inline-block;font-weight:700;color:#fff;padding-bottom:2px;background:linear-gradient(currentColor,currentColor) 0 100%/100% 2px no-repeat;transition:background-size .3s var(--ease)}
-.ul:hover{background-size:0 2px;background-position:100% 100%}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 24px;border-radius:999px;border:1px solid var(--ink);font-size:15px;font-weight:700;transition:background .3s,color .3s,border-color .3s}
+.btn::after{content:"↗";font-size:15px}
+.btn:hover{background:var(--ink);color:#fff}
+.btn--fill{background:var(--ink);color:#fff}
+.btn--fill:hover{background:var(--lime);color:var(--ink);border-color:var(--lime)}
 
-/* header */
-.hd{position:fixed;inset:0 0 auto;z-index:50;height:var(--hd-h);color:#fff;transition:background-color .3s,color .3s,box-shadow .3s,opacity .8s var(--ease) .2s}
-.hd.is-solid,.hd.is-open{background:rgba(255,255,255,.94);-webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px);color:var(--tx);box-shadow:0 1px 0 var(--line)}
-.hd__in{height:100%;display:flex;align-items:center;justify-content:space-between;max-width:calc(var(--wrap) + var(--gutter)*2);margin:0 auto;padding:0 var(--gutter)}
-.logo{display:inline-flex;align-items:flex-end;gap:3px;font-size:25px;font-weight:800;letter-spacing:-.05em;line-height:1}
-.logo__dot{width:8px;height:8px;border-radius:50%;background:var(--ac);margin-bottom:2px}
-.gnb{display:flex;align-items:center;gap:34px;font-size:16px;font-weight:600}
-.gnb a{opacity:.82;transition:opacity .2s}
-.gnb a:hover{opacity:1}
-.gnb .gnb__cta{opacity:1;padding:10px 20px;border-radius:999px;background:var(--ac);color:#fff}
-.gnb .gnb__cta:hover{background:var(--ac-600)}
-.hd__menu{display:none}
-.hd__progress{position:absolute;left:0;right:0;bottom:0;height:2px;pointer-events:none}
-.hd__progress i{display:block;height:100%;background:var(--ac);transform-origin:0 50%;transform:scaleX(0)}
-
-/* 1. hero — 파란 그라데이션 + 거대한 3줄 */
-.hero{--sh:clamp(130px,21vh,220px);position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:flex;background:linear-gradient(180deg,#6F88FF 0%,#3355FF 38%,#1B2FB8 78%,#101C70 100%);color:#fff}
-.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 85% 8%,rgba(255,255,255,.2),transparent 70%);pointer-events:none}
-.hero__in{position:relative;z-index:1;width:100%;max-width:calc(1440px + var(--gutter)*2);margin:0 auto;padding:calc(var(--hd-h) + 48px) 48px calc(var(--sh) + 72px);display:flex;flex-direction:column;justify-content:space-between;gap:40px}
-.hero__top{display:flex;justify-content:space-between;align-items:flex-start;gap:32px}
-.hero__label{display:flex;flex-direction:column;gap:10px;font-size:16px;font-weight:600;line-height:1.5}
-.hero__label::before{content:"↘";font-size:24px;line-height:1}
-.hero__side{max-width:400px;text-align:right}
-.hero__hook{font-size:20px;line-height:1.6;color:rgba(255,255,255,.88)}
-.hero__hook b{color:#fff;font-weight:700}
-.hero__sub{margin-top:18px;font-size:16px;line-height:1.7;color:rgba(255,255,255,.75)}
-.hero__sub strong{color:#fff}
-.hero__sub .ul{margin-top:4px}
-.hero__big{font-weight:800;letter-spacing:-.055em;line-height:1.02;font-size:clamp(44px,7.4vw,132px)}
-.hero__big .ln{display:block;overflow:hidden;padding-bottom:.05em}
-.hero__big .ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.76,0,.24,1)}
-.hero__big .ln:nth-child(2)>span{transition-delay:.1s}
-.hero__big .ln:nth-child(3)>span{transition-delay:.2s}
-.hero__big small{font-size:.4em;font-weight:700;letter-spacing:-.03em;margin-left:.1em;color:rgba(255,255,255,.85)}
-.hero__ai{display:inline-block;padding:0 .16em;border-radius:.14em;background:#fff;color:var(--ac);line-height:1.04}
-.hero__top>*{opacity:0;transform:translateY(14px);transition:opacity .9s var(--ease) .35s,transform .9s var(--ease) .35s}
-.hero__top>.hero__side{transition-delay:.55s}
-.hero.is-ready .hero__big .ln>span{transform:none}
-.hero.is-ready .hero__top>*{opacity:1;transform:none}
-.hero__scroll{position:absolute;right:28px;top:calc(var(--hd-h) + 260px);z-index:1;writing-mode:vertical-rl;font-size:12px;font-weight:700;letter-spacing:.2em;color:rgba(255,255,255,.7)}
-.hero__scroll::after{content:"";display:inline-block;width:1px;height:40px;margin-top:12px;background:rgba(255,255,255,.6);animation:drip 2s var(--ease) infinite;transform-origin:top}
-.hero__strip{position:absolute;left:0;right:0;bottom:36px;z-index:1;-webkit-mask-image:none;mask-image:none}
-.hero__strip .marquee__track{gap:14px;align-items:flex-end}
-.hero__strip li{flex:none;transform:translateY(calc(100% + 60px));transition:transform .9s cubic-bezier(.2,.8,.2,1)}
-.hero.is-ready .hero__strip li{transform:none}
-.hs{display:block;height:var(--sh);border-radius:12px;overflow:hidden;cursor:zoom-in;box-shadow:0 18px 40px rgba(6,10,40,.35);background:#0B0F1A}
-.hs img{height:100%;width:auto;max-width:none;transition:transform .6s var(--ease)}
-.hs:hover img{transform:scale(1.05)}
-@keyframes drip{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
-@media (max-width:860px){.hero__top{flex-direction:column;gap:28px}.hero__side{text-align:left}}
-@media (max-width:768px){.hero{--sh:120px}.hero__in{padding:calc(var(--hd-h) + 32px) 20px calc(var(--sh) + 56px);gap:32px}.hero__strip{bottom:24px}.hero__strip .marquee__track{gap:10px}.hero__hook{font-size:17px}.hero__sub{font-size:15px}.hero__label{font-size:14px}.hero__scroll{display:none}}
-
-/* clip cards */
-.clip{--g:linear-gradient(160deg,#2B3557,#11162A);position:relative;flex:none;overflow:hidden;display:flex;flex-direction:column;width:320px;border-radius:16px;background:var(--ink-800);color:#fff;box-shadow:inset 0 0 0 1px var(--ink-line)}
-.clip__media{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:var(--g)}
-.clip--short .clip__media{aspect-ratio:9/16}
-.clip__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
-.clip__media::before{content:"";position:absolute;inset:0;z-index:1;background:rgba(0,0,0,0);transition:background-color .3s}
-.clip__media::after{content:"";position:absolute;left:0;right:0;bottom:0;z-index:1;height:3px;background:var(--ac-on-dark)}
-.clip__rank{position:absolute;left:10px;top:10px;z-index:2;padding:3px 8px;border-radius:6px;background:var(--ac);font-size:12px;font-weight:700;letter-spacing:.04em}
-.clip__dur{position:absolute;right:8px;bottom:10px;z-index:2;padding:2px 6px;border-radius:4px;background:rgba(0,0,0,.78);font-size:12px;font-weight:700}
-.clip__go{position:absolute;left:50%;top:50%;z-index:2;padding:9px 16px;border-radius:999px;background:var(--ac);font-size:13px;font-weight:700;white-space:nowrap;opacity:0;transform:translate(-50%,-50%) scale(.92);transition:opacity .25s,transform .25s var(--ease)}
-.clip__info{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 14px 13px}
-.clip__views{display:inline-flex;align-items:center;gap:2px;font-size:20px;line-height:1;font-weight:800;letter-spacing:-.03em}
-.clip__views::before{content:"";margin-right:7px;border-left:9px solid var(--ac-on-dark);border-top:5.5px solid transparent;border-bottom:5.5px solid transparent}
-.clip__views small{align-self:flex-end;margin-bottom:1px;font-size:12px;font-weight:700;color:rgba(255,255,255,.7)}
-.clip__fmt{flex:none;padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.08);font-size:12px;font-weight:600;color:rgba(255,255,255,.65)}
-a.clip:hover .clip__img{transform:scale(1.06)}
-a.clip:hover .clip__media::before{background-color:rgba(0,0,0,.35)}
-a.clip:hover .clip__go,a.clip:focus-visible .clip__go{opacity:1;transform:translate(-50%,-50%) scale(1)}
-.clip--short{width:200px}
-.t1{--g:linear-gradient(160deg,#2B3557,#11162A)}.t2{--g:linear-gradient(160deg,#3A2A4F,#160F22)}.t3{--g:linear-gradient(160deg,#4D3826,#1C130C)}.t4{--g:linear-gradient(160deg,#1F3E3C,#0C1818)}
-.t5{--g:linear-gradient(160deg,#32353D,#111216)}.t6{--g:linear-gradient(160deg,#203C60,#0B1626)}.t7{--g:linear-gradient(160deg,#4E2F38,#1D1014)}.t8{--g:linear-gradient(160deg,#36432B,#12170E)}
-
-/* marquee */
-.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
-.marquee__track{display:flex;gap:20px;width:max-content;animation:mq var(--dur,60s) linear infinite}
-.marquee[data-dir="right"] .marquee__track{animation-direction:reverse}
-.marquee:hover .marquee__track{animation-play-state:paused}
-@keyframes mq{to{transform:translateX(calc(-50% - 10px))}}
-
-/* 2. proof */
-.proof{background:#fff}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.stats li{padding:48px 24px;text-align:center}
-.stats li+li{border-left:1px solid var(--line)}
-.stats strong{display:block;font-size:56px;line-height:1.15;font-weight:800;letter-spacing:-.035em;color:var(--tx)}
-.stats strong span{color:var(--ac)}
-.stats p{margin-top:10px;font-size:17px;font-weight:500;color:var(--tx-2)}
-.proof__note{margin-top:64px;text-align:center;font-size:20px;line-height:1.8;color:var(--tx-2)}
-.proof__note b{color:var(--tx)}
-
-/* 3. channel work */
-.work .sh{margin-bottom:72px}
-.roll__label{display:flex;align-items:center;gap:20px;max-width:calc(var(--wrap) + var(--gutter)*2);margin:0 auto 32px;padding:0 var(--gutter)}
-.roll__label::before,.roll__label::after{content:"";flex:1;height:1px;background:var(--ink-line)}
-.roll__label span{padding:8px 22px;border-radius:999px;background:var(--ac);font-size:16px;font-weight:700}
-.marquee+.roll__label{margin-top:88px}
-.work__foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;margin-top:56px;font-size:15px;color:rgba(255,255,255,.55)}
-.work__foot .ul{font-size:16px}
-
-/* 4. result */
-.cases{background:var(--bg-blue)}
-.case-list{display:grid;gap:28px}
-.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) 220px;gap:44px;align-items:center;padding:44px 48px 44px 56px;border-radius:var(--r-lg);background:#fff;box-shadow:var(--shadow)}
-.case__ch{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
-.case__ch li{padding:5px 12px;border-radius:999px;background:var(--bg-gray);font-size:13px;font-weight:600;color:var(--tx-2)}
-.case__name{font-size:30px;font-weight:700;letter-spacing:-.03em;margin-bottom:14px;line-height:1.4}
-.case__desc{font-size:18px;line-height:1.65;color:var(--tx-2)}
-.case__chart{padding-left:48px;border-left:1px solid var(--line)}
-.case__label{font-size:15px;font-weight:600;color:var(--tx-3)}
-.case__big{margin:2px 0 12px;font-size:46px;line-height:1.15;font-weight:800;letter-spacing:-.035em;color:var(--ac)}
-.case__big small{margin-left:2px;font-size:.52em}
-.case__clip{width:220px;justify-self:end;border-radius:14px}
-.case__clip.clip--short{width:150px}
-.case__clip .clip__views{font-size:17px}
-.case__clip .clip__info{padding:10px 12px 11px}
-.case__clip.clip--short .clip__fmt{display:none}
-.chart{width:100%;height:auto;overflow:visible}
-.ch-base{stroke:var(--line);stroke-width:1}
-.ch-bar{fill:var(--ac)}.ch-bar--muted{fill:#D9DDE5}.ch-bar--tint{fill:var(--ac-tint-2)}
-.ch-val{font-size:15px;font-weight:700;fill:var(--tx);font-family:inherit}
-.ch-val--muted{fill:var(--tx-3)}
-.ch-axis{font-size:12px;font-weight:500;fill:var(--tx-3);font-family:inherit}
-.chart rect{transform-box:fill-box;transition:transform 1.1s var(--ease)}
-.chart--v rect{transform-origin:50% 100%}
-.chart--h rect{transform-origin:0 50%}
-.case:not(.is-in) .chart--v rect{transform:scaleY(0)}
-.case:not(.is-in) .chart--h rect{transform:scaleX(0)}
-.cases__note{margin-top:24px;font-size:14px;color:var(--tx-3);text-align:right}
-
-/* 5. works (portfolio) */
-.works{background:var(--bg-gray)}
-.tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:-24px 0 56px}
-.tab{padding:12px 26px;border-radius:999px;font-weight:700;font-size:16px;background:#fff;box-shadow:inset 0 0 0 1px var(--line);color:var(--tx-2);transition:.2s}
-.tab:hover{color:var(--tx)}
-.tab.on{background:var(--ac);box-shadow:none;color:#fff}
-.panel{display:none}.panel.on{display:block}
-.vid-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.vcard{background:#fff;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow)}
-.vthumb{position:relative;aspect-ratio:16/9;background:#000;cursor:pointer;overflow:hidden}
-.vthumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
-.vthumb:hover img{transform:scale(1.04)}
-.play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(0deg,rgba(0,0,0,.4),rgba(0,0,0,0))}
-.play span{width:72px;height:72px;border-radius:50%;background:var(--ac);display:grid;place-items:center;box-shadow:0 10px 30px rgba(51,85,255,.5);transition:transform .25s var(--ease)}
-.play span::before{content:"";border-left:20px solid #fff;border-top:12px solid transparent;border-bottom:12px solid transparent;margin-left:5px}
-.vthumb:hover .play span{transform:scale(1.08)}
-.vbody{padding:28px 32px 32px}
-.tag{font-size:13px;font-weight:800;letter-spacing:.06em;color:var(--ac)}
-.vbody h3{margin-top:6px;font-size:24px;font-weight:700;letter-spacing:-.03em}
-.vbody p{margin-top:10px;font-size:16px;color:var(--tx-2)}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
-.chips span{font-size:13px;font-weight:600;background:var(--ac-tint);color:var(--ac);padding:5px 12px;border-radius:999px}
-.series+.series{margin-top:64px}
-.series-hd{display:flex;align-items:baseline;justify-content:space-between;gap:8px 16px;margin-bottom:20px;flex-wrap:wrap}
-.series-hd h3{font-size:22px;font-weight:700;letter-spacing:-.03em}
-.series-hd p{font-size:15px;color:var(--tx-2)}
-.bn-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-.bn-grid.four{grid-template-columns:repeat(4,1fr)}
-.bn{border-radius:14px;overflow:hidden;cursor:zoom-in;background:#ddd;aspect-ratio:7/9;display:block;width:100%}
-.bn img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
-.bn:hover img{transform:scale(1.05)}
-.ev-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.ev{cursor:zoom-in;text-align:left;display:block;width:100%}
-.ev .shot{border-radius:14px;overflow:hidden;aspect-ratio:4/5;position:relative;background:#ddd}
-.ev .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s var(--ease)}
-.ev:hover .shot img{transform:scale(1.05)}
-.ev .shot::after{content:"전체 보기 ↗";position:absolute;right:12px;bottom:12px;background:rgba(11,15,26,.78);color:#fff;font-size:12px;font-weight:700;padding:6px 10px;border-radius:999px}
-.ev h4{margin-top:14px;font-size:18px;font-weight:700;letter-spacing:-.02em}
-.ev p{font-size:14px;color:var(--tx-2)}
-
-/* scope marquee */
-.scope{padding:140px 0 0;text-align:center;background:#fff}
-.scope__tit{margin-bottom:48px;font-size:40px;line-height:1.4;font-weight:700;letter-spacing:-.03em}
-.marquee--chips .marquee__track{gap:16px;animation-name:mq-chips}
-.marquee--chips li{padding:18px 36px;border-radius:999px;border:1px solid var(--line);font-size:26px;font-weight:700;letter-spacing:-.02em;color:var(--tx-2);white-space:nowrap}
-.marquee--chips li:nth-child(3n+2){background:var(--bg-gray);border-color:var(--bg-gray)}
-@keyframes mq-chips{to{transform:translateX(calc(-50% - 8px))}}
-
-/* 6. method */
-.method{background:#fff}
-.steps{max-width:880px;margin:0 auto;display:grid;gap:64px}
-.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:24px}
-.step__num{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--ac);color:#fff;font-size:19px;font-weight:700}
-.step__key{margin-bottom:4px;font-size:14px;font-weight:800;letter-spacing:.14em;color:var(--ac)}
-.step__tit{margin-bottom:14px;font-size:30px;line-height:1.4;font-weight:700;letter-spacing:-.03em}
-.step__desc{font-size:18px;color:var(--tx-2)}
-.step__desc b{color:var(--tx)}
-
-/* 7. who */
-.who{background:var(--bg-gray)}
-.who__list{display:grid;gap:24px;max-width:960px;margin:0 auto}
-.who-card{display:grid;grid-template-columns:280px minmax(0,1fr);gap:48px;padding:48px 52px;border-radius:var(--r-lg);background:#fff}
-.who-card__tag{display:inline-block;margin-bottom:20px;padding:6px 14px;border-radius:999px;background:var(--ac-tint);color:var(--ac);font-size:14px;font-weight:700}
-.who-card__q{font-size:32px;line-height:1.4;font-weight:700;letter-spacing:-.03em}
-.who-card__lead{margin-bottom:14px;font-size:23px;line-height:1.5;font-weight:700;letter-spacing:-.025em}
-.who-card__body>p:not(.who-card__lead){font-size:17px;color:var(--tx-2)}
-.who-card__pts{display:grid;gap:10px;margin:24px 0 36px}
-.who-card__pts li{position:relative;padding-left:30px;font-size:16px;font-weight:600}
-.who-card__pts li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--ac-tint) var(--check) center/11px no-repeat}
-
-/* 8. why */
-.why{background:var(--bg-soft);text-align:center}
-.why__body{display:grid;gap:36px;font-size:20px;line-height:1.85;color:var(--tx-2)}
-.why__body b{color:var(--tx)}
-.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:80px;text-align:left}
-.vs__col{padding:36px 40px 28px;border-radius:var(--r-lg);background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
-.vs__col.is-us{background:var(--ink-900);color:#fff;box-shadow:none}
-.vs__h{margin-bottom:16px;font-size:15px;font-weight:700;color:var(--tx-3)}
-.is-us .vs__h{color:var(--ac-on-dark)}
-.vs li{display:flex;align-items:center;gap:12px;padding:14px 0;border-top:1px solid var(--line);font-size:18px;font-weight:600;color:var(--tx-3)}
-.vs li::before{content:"";flex:none;width:12px;height:2px;margin:0 4px;background:#C4C9D4}
-.is-us li{border-color:var(--ink-line);color:#fff}
-.is-us li::before{width:20px;height:20px;margin:0;border-radius:50%;background:var(--ac) var(--check-w) center/11px no-repeat}
-
-/* manifesto: 스크롤에 따라 단어가 밝아짐 */
-.mani{position:relative;overflow:hidden;padding:180px 0}
-.mani::before{content:"";position:absolute;inset:-20%;background:radial-gradient(40% 50% at 20% 30%,rgba(51,85,255,.35),transparent 70%),radial-gradient(35% 45% at 85% 80%,rgba(140,160,255,.18),transparent 70%);animation:flow 18s ease-in-out infinite alternate;pointer-events:none}
-@keyframes flow{to{transform:translate(6%,-4%) rotate(8deg)}}
-.mani__txt{position:relative;font-size:clamp(26px,3.4vw,44px);line-height:1.55;font-weight:700;letter-spacing:-.03em}
-.mani__txt .w{color:rgba(255,255,255,.18);transition:color .35s}
-.mani__txt .w.on{color:#fff}
-.mani__txt em{font-style:normal}
-.mani__txt em .w.on{color:var(--ac-on-dark)}
-
-/* 9. principle */
-.principle{background:#fff}
-.prin{display:grid;gap:48px}
-.prin li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:24px;padding-bottom:48px;border-bottom:1px solid var(--line)}
-.prin li:last-child{padding-bottom:0;border-bottom:0}
-.prin__n{font-size:30px;line-height:1.3;font-weight:800;letter-spacing:-.03em;color:var(--ac)}
-.prin h3{margin-bottom:10px;font-size:28px;line-height:1.35;font-weight:700;letter-spacing:-.03em}
-.prin div p{font-size:18px;color:var(--tx-2)}
-
-/* 10. tools */
-.tools-sec{background:linear-gradient(135deg,#2343E8,#3355FF 55%,#6A82FF);color:#fff;padding:140px 0}
-.tools-sec .sh__eye{color:rgba(255,255,255,.72)}
-.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.tool{padding:32px 28px;border-radius:var(--r-lg);background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);transition:background .25s,transform .25s var(--ease)}
-.tool:hover{background:rgba(255,255,255,.16);transform:translateY(-4px)}
-.tool i{display:grid;place-items:center;width:52px;height:52px;border-radius:12px;font-style:normal;font-size:20px;font-weight:800;margin-bottom:22px}
-.tool b{display:block;font-size:21px;letter-spacing:-.02em}
-.tool p{margin-top:6px;font-size:15px;color:rgba(255,255,255,.75)}
-
-.ai-tools{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:16px}
-.ai-tool{display:flex;flex-direction:column;align-items:flex-start;gap:16px;padding:22px 20px;border-radius:var(--r-md);background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);transition:background .25s,transform .25s var(--ease)}
-.ai-tool:hover{background:rgba(255,255,255,.16);transform:translateY(-4px)}
-.ai-tool i{display:grid;place-items:center;width:44px;height:44px;border-radius:11px;font-style:normal;font-size:15px;font-weight:800;color:#fff;letter-spacing:-.02em}
-.ai-tool b{font-size:16px;letter-spacing:-.02em;line-height:1.3}
-@media (max-width:1180px){.ai-tools{grid-template-columns:repeat(4,1fr)}}
-@media (max-width:768px){.ai-tools{margin-top:10px}.ai-tools{grid-template-columns:repeat(2,1fr);gap:10px}.ai-tool{flex-direction:row;align-items:center;gap:12px;padding:14px}.ai-tool i{width:38px;height:38px;font-size:13px}.ai-tool b{font-size:15px}}
-
-/* 11. faq */
-.faq-sec{background:#fff}
-.faq-list{max-width:880px;margin:0 auto;border-top:2px solid var(--tx)}
-.faq{border-bottom:1px solid var(--line)}
-.faq__q{width:100%;display:flex;align-items:center;gap:16px;padding:28px 8px;text-align:left;font-size:20px;font-weight:700;letter-spacing:-.02em}
-.faq__q::before{content:"Q";flex:none;color:var(--ac);font-weight:800;font-size:22px}
-.faq__ico{margin-left:auto;flex:none;position:relative;width:18px;height:18px}
-.faq__ico::before,.faq__ico::after{content:"";position:absolute;left:0;top:8px;width:18px;height:2px;background:var(--tx-3);transition:transform .3s var(--ease)}
-.faq__ico::after{transform:rotate(90deg)}
-.faq.is-open .faq__ico::after{transform:rotate(0)}
-.faq__a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s var(--ease)}
-.faq.is-open .faq__a{grid-template-rows:1fr}
-.faq__a>div{overflow:hidden}
-.faq__a p{padding:0 8px 28px 46px;font-size:17px;color:var(--tx-2)}
-
-/* 12. contact */
-.contact{position:relative;overflow:hidden;text-align:center;padding:180px 0}
-.contact::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 70% at 50% 120%,rgba(51,85,255,.5),transparent 70%);pointer-events:none}
-.contact .wrap{position:relative}
-.contact__tit{font-size:clamp(32px,4.4vw,56px);line-height:1.35;font-weight:700;letter-spacing:-.035em}
-.contact__desc{margin-top:28px;font-size:20px;color:rgba(255,255,255,.7)}
-.contact .btns{justify-content:center;margin-top:48px}
-.contact__info{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 28px;margin-top:40px;font-size:15px;color:rgba(255,255,255,.55)}
-.contact__info b{color:#fff;font-weight:600;margin-left:6px}
-
-.ft{background:#070A12;color:rgba(255,255,255,.5);font-size:14px;padding:48px 0}
-.ft .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.ft .logo{color:#fff;font-size:22px}
-
-.fab{position:fixed;right:24px;bottom:24px;z-index:40;display:inline-flex;align-items:center;gap:10px;background:var(--ink-900);color:#fff;font-weight:700;font-size:15px;padding:14px 22px;border-radius:999px;box-shadow:0 12px 30px rgba(11,15,26,.3);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s var(--ease)}
-.fab.is-show{opacity:1;transform:none;pointer-events:auto}
-.fab__dot{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
-
-/* lightbox */
-.lb{position:fixed;inset:0;z-index:100;background:rgba(7,10,18,.94);display:none;overflow-y:auto;padding:64px 16px}
-.lb.on{display:block}
-.lb img{margin:0 auto;max-width:min(1000px,100%);border-radius:10px}
-.lb video{margin:8vh auto 0;width:min(1200px,100%);border-radius:10px}
-.lb-x{position:fixed;top:14px;right:18px;width:48px;height:48px;color:#fff;font-size:34px;line-height:1;z-index:2}
-
-/* intro — 검은 장막 프리로더 (정중앙 슬롯 단어 + 0→100) */
-.pre{position:fixed;inset:0;z-index:95;display:none;background:#05070D;color:#fff;transition:transform 1.1s cubic-bezier(.76,0,.24,1)}
+/* ===== intro ===== */
+.pre{position:fixed;inset:0;z-index:95;display:none;background:var(--ink);color:#fff;transition:transform 1.1s cubic-bezier(.76,0,.24,1)}
 .is-intro .pre{display:block}
 .pre.up{transform:translateY(-101%)}
-.pre__slot{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);font-size:clamp(56px,11vw,180px);font-weight:800;letter-spacing:-.055em;line-height:1.05;text-align:center;white-space:nowrap}
-.pre__slot .is-ac{color:var(--ac-on-dark)}
-.pre__slot{transition:opacity .2s}
-.pre__flip{position:absolute;left:50%;top:50%;width:clamp(180px,19vw,290px);aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:#141A2A;box-shadow:0 30px 70px rgba(0,0,0,.55);opacity:0;transform:translate(-50%,-50%) scale(.86);transition:opacity .25s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.pre__slot{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);font-size:clamp(56px,11vw,180px);font-weight:800;letter-spacing:-.055em;line-height:1.05;text-align:center;white-space:nowrap;transition:opacity .2s}
+.pre__slot .is-ac{color:var(--lime)}
+.pre__flip{position:absolute;left:50%;top:50%;width:clamp(180px,19vw,290px);aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:#222;box-shadow:0 30px 70px rgba(0,0,0,.55);opacity:0;transform:translate(-50%,-50%) scale(.86);transition:opacity .25s,transform .45s cubic-bezier(.2,.8,.2,1)}
 .pre__flip img{width:100%;height:100%;object-fit:cover}
 .pre.is-flip .pre__flip{opacity:1;transform:translate(-50%,-50%) scale(1)}
 .pre.is-flip .pre__slot{opacity:0}
-.pre__pct{position:absolute;right:48px;bottom:40px;font-size:clamp(32px,4.4vw,64px);font-weight:800;letter-spacing:-.04em;line-height:1;color:#fff;font-variant-numeric:tabular-nums}
+.pre__pct{position:absolute;right:48px;bottom:40px;font-size:clamp(32px,4.4vw,64px);font-weight:800;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
 .pre__skip{position:absolute;right:24px;top:24px;padding:8px 16px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:rgba(255,255,255,.7);font-size:12px;font-weight:700;letter-spacing:.14em}
 .pre__skip:hover{color:#fff;border-color:#fff}
-.is-intro .hd,.is-intro .fab{opacity:0!important;pointer-events:none}
+.is-intro .hd,.is-intro .dock,.is-intro .rail{opacity:0!important;pointer-events:none}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
 .lenis.lenis-stopped{overflow:hidden}
-@media (max-width:768px){.pre__pct{right:20px;bottom:28px}}
+
+/* ===== header / nav ===== */
+.hd{position:fixed;top:0;left:0;right:0;z-index:90;height:var(--hd-h);display:flex;align-items:center;justify-content:space-between;padding:0 var(--gut);transition:background .35s,opacity .4s}
+.hd.is-solid{background:rgba(246,245,240,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.hd.is-open{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+.logo{display:inline-flex;align-items:center;gap:4px;font-size:20px;font-weight:800;letter-spacing:-.04em}
+.logo i{width:8px;height:8px;border-radius:50%;background:var(--ink);margin-top:8px}
+.hd__r{display:flex;align-items:center;gap:18px}
+.hd__since{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink-2)}
+.menu{position:relative;width:52px;height:52px;border-radius:50%;background:var(--ink);transition:background .3s}
+.menu span{position:absolute;left:16px;right:16px;height:1.5px;background:#fff;transition:transform .45s var(--ease),top .45s var(--ease)}
+.menu span:nth-child(1){top:21px}.menu span:nth-child(2){top:29px}
+.hd.is-open .menu span:nth-child(1){top:25px;transform:rotate(45deg)}
+.hd.is-open .menu span:nth-child(2){top:25px;transform:rotate(-45deg)}
+.nav{position:fixed;inset:0;z-index:85;background:var(--grad);display:flex;flex-direction:column;justify-content:center;padding:calc(var(--hd-h) + 20px) var(--gut) 40px;clip-path:circle(0 at calc(100% - var(--gut) - 26px) 36px);transition:clip-path .9s cubic-bezier(.76,0,.24,1);visibility:hidden}
+.nav.on{clip-path:circle(150% at calc(100% - var(--gut) - 26px) 36px);visibility:visible}
+.nav>a{display:flex;align-items:baseline;gap:18px;font-family:var(--serif);font-weight:300;font-size:clamp(44px,7.4vw,112px);line-height:1.04;letter-spacing:-.02em;width:max-content;max-width:100%}
+.nav>a small{font-family:var(--sans);font-size:15px;font-weight:600;letter-spacing:-.01em;color:var(--deep)}
+.nav>a:hover{font-style:italic}
+.nav__foot a:hover{text-decoration:underline}
+.nav__foot{margin-top:48px;display:flex;flex-wrap:wrap;gap:12px 28px;font-size:15px;font-weight:600}
+
+/* dock + rail */
+.dock{position:fixed;right:var(--gut);bottom:24px;z-index:60;display:flex;gap:8px;transition:opacity .4s}
+.dock a{display:inline-flex;align-items:center;gap:10px;height:54px;border-radius:999px;font-size:15px;font-weight:700;box-shadow:0 14px 34px rgba(20,30,0,.16)}
+.dock__tel{padding:0 22px 0 8px;background:#fff;letter-spacing:.02em}
+.dock__tel i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--lime)}
+.dock__cta{padding:0 8px 0 24px;background:var(--ink);color:#fff;outline:1px solid rgba(255,255,255,.16);outline-offset:-1px}
+.dock__cta i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--lime);color:var(--ink);font-style:normal;transition:transform .35s var(--ease)}
+.dock__cta:hover i{transform:rotate(45deg)}
+.rail{position:fixed;right:18px;top:50%;z-index:30;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font-family:var(--serif);font-style:italic;font-size:15px;color:var(--ink-3);letter-spacing:.04em;pointer-events:none}
+
+/* ===== 1. hero ===== */
+.hero{position:relative;height:250vh;height:250svh}
+.hero__stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--bg)}
+.hero__grad{position:absolute;inset:0;background:var(--grad);clip-path:circle(0px at 50% 50%);will-change:clip-path}
+.hero__grad::before{content:"";position:absolute;left:50%;top:50%;width:140vmax;height:140vmax;margin:-70vmax 0 0 -70vmax;background:conic-gradient(from 0deg,rgba(255,255,255,0),rgba(255,255,255,.55),rgba(255,255,255,0) 30%,rgba(120,190,40,.35) 55%,rgba(255,255,255,0) 75%);filter:blur(60px);animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.fl{position:absolute;left:0;top:0;z-index:2;width:var(--w);will-change:transform,opacity}
+.fl button{display:block;width:100%;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 22px 50px rgba(30,40,10,.18);cursor:zoom-in;opacity:0;transform:scale(.6);transition:opacity .9s var(--ease),transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.fl img{width:100%;height:auto}
+.hero.is-ready .fl button{opacity:1;transform:none}
+.fl button:hover{box-shadow:0 26px 60px rgba(30,40,10,.28)}
+.hero__word{position:absolute;inset:0;z-index:3;display:grid;place-items:center;margin:0;pointer-events:none;font-weight:300}
+.hw{grid-area:1/1;font-family:var(--serif);font-weight:300;font-size:clamp(44px,14.5vw,250px);line-height:.9;letter-spacing:-.035em;white-space:nowrap;will-change:transform,opacity}
+.hw em{font-style:italic}
+.hw--a>span{display:inline-block;opacity:0;transform:translateY(30%);transition:opacity 1.1s var(--ease) .15s,transform 1.3s cubic-bezier(.2,.8,.2,1) .15s}
+.hero.is-ready .hw--a>span{opacity:1;transform:none}
+.hw--b{opacity:0}
+.hc{position:absolute;left:50%;top:calc(50% + clamp(62px,8.4vw,150px));z-index:3;width:min(92vw,640px);transform:translateX(-50%);text-align:center;font-size:clamp(15px,1.25vw,18px);line-height:1.7;color:var(--ink-2)}
+.hc b{color:var(--ink);font-weight:700}
+.hc--a{opacity:0;transition:opacity 1s var(--ease) .5s}
+.hero.is-ready .hc--a{opacity:1}
+.hc--b{opacity:0;pointer-events:none}
+.hc--b.on{pointer-events:auto}
+.hc__chips{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.hc__chips span{padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid rgba(18,18,18,.1);font-size:14px;font-weight:700;color:var(--ink)}
+.hc__chips span:last-child{background:var(--ink);color:var(--lime);border-color:var(--ink)}
+.hero__label{position:absolute;left:var(--gut);top:calc(var(--hd-h) + 28px);z-index:3;font-size:14px;font-weight:600;line-height:1.6;color:var(--ink-2)}
+.hero__cue{position:absolute;left:var(--gut);bottom:30px;z-index:3;display:flex;align-items:center;gap:12px;font-family:var(--serif);font-style:italic;font-size:18px}
+.hero__cue::after{content:"";width:48px;height:1px;background:var(--ink);transform-origin:left;animation:cue 2.2s var(--ease) infinite}
+@keyframes cue{0%{transform:scaleX(0)}55%{transform:scaleX(1)}100%{transform:scaleX(1);opacity:0}}
+
+/* ===== 2. record (proof) ===== */
+.rec{position:relative;padding-bottom:clamp(100px,12vw,170px)}
+.rec__stage{position:relative;height:clamp(560px,100vh,960px);overflow:hidden}
+.rec__word{position:absolute;left:0;right:0;top:50%;transform:translateY(-58%);text-align:center;font-family:var(--serif);font-weight:300;font-size:clamp(84px,21vw,360px);line-height:.85;letter-spacing:-.04em;white-space:nowrap;margin:0}
+.rec__word em{font-style:italic}
+.rc{position:absolute;left:var(--x);top:var(--y);width:var(--w);z-index:2;transform:translate(-50%,-50%) translateY(var(--ty,0px)) rotate(var(--rot,0deg));will-change:transform}
+.rc a{display:block;border-radius:12px;overflow:hidden;box-shadow:0 24px 50px rgba(20,20,10,.16);background:#ddd;transition:transform .5s var(--ease)}
+.rc a:hover{transform:scale(1.04)}
+.rc img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.rc--s img{aspect-ratio:9/16}
+.rec__pill{position:absolute;left:50%;top:calc(50% + clamp(50px,7vw,120px));z-index:3;transform:translateX(-50%);display:flex;align-items:center;gap:14px;padding:8px 8px 8px 24px;border-radius:999px;background:#fff;box-shadow:0 18px 40px rgba(20,20,10,.12);white-space:nowrap}
+.rec__pill>span{font-family:var(--serif);font-style:italic;font-size:20px}
+.rec__pill b{padding:6px 18px;border-radius:999px;background:var(--lime);font-size:22px;font-weight:800;letter-spacing:-.03em}
+.rec__head{text-align:center;margin:clamp(40px,5vw,72px) auto clamp(56px,6vw,90px)}
+.rec__head .tit{margin-top:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.stats li{padding:30px 24px 0 0}
+.stats li+li{padding-left:24px;border-left:1px solid var(--line)}
+.stats strong{display:block;font-family:var(--serif);font-weight:300;font-size:clamp(54px,6.6vw,108px);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stats strong small{font-family:var(--sans);font-size:.3em;font-weight:700;letter-spacing:-.02em;margin-left:4px}
+.stats p{margin-top:14px;font-size:15px;color:var(--ink-2)}
+.rec__note{margin-top:40px;font-size:15px;color:var(--ink-3)}
+
+/* ===== clips / marquee ===== */
+.marquee{overflow:hidden}
+.marquee__track{display:flex;width:max-content;animation:mq var(--dur,40s) linear infinite}
+.marquee__track>li{flex:none;padding-right:20px}
+.marquee[data-dir="right"] .marquee__track{animation-direction:reverse}
+.marquee:hover .marquee__track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.clip{display:block;width:clamp(250px,24vw,340px)}
+.clip--short{width:clamp(150px,13vw,196px)}
+.clip__media{position:relative;display:block;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#E2E2DC}
+.clip--short .clip__media{aspect-ratio:9/16}
+.clip__img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.clip:hover .clip__img{transform:scale(1.05)}
+.clip__rank{position:absolute;left:10px;top:10px;padding:3px 10px;border-radius:999px;background:var(--lime);font-size:11px;font-weight:800;letter-spacing:.04em}
+.clip__dur{position:absolute;right:10px;bottom:10px;padding:2px 7px;border-radius:6px;background:rgba(0,0,0,.72);color:#fff;font-size:11px;font-weight:700}
+.clip__go{position:absolute;inset:0;display:grid;place-items:center;background:rgba(18,18,18,.42);color:#fff;font-size:13px;font-weight:700;opacity:0;transition:opacity .3s}
+.clip:hover .clip__go,.clip:focus-visible .clip__go{opacity:1}
+.clip__info{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:12px}
+.clip__views{font-size:22px;font-weight:800;letter-spacing:-.03em}
+.clip__views small{font-size:13px;font-weight:600;color:var(--ink-2);margin-left:2px}
+.clip__fmt{font-size:12px;color:var(--ink-3)}
+
+/* ===== 3. channel ===== */
+.chn{padding-top:0}
+.roll{display:grid;gap:18px}
+.roll__label{display:flex;align-items:center;gap:14px;padding:0 var(--gut);font-family:var(--serif);font-style:italic;font-size:20px;color:var(--ink-2)}
+.roll__label::after{content:"";flex:1;height:1px;background:var(--line)}
+.roll__label+.marquee{margin-bottom:34px}
+.chn__foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:24px;font-size:15px;color:var(--ink-3)}
+.chn__foot a{color:var(--ink);font-weight:700}
+
+/* ===== 4. featured results ===== */
+.feats{border-bottom:1px solid var(--line)}
+.feat{display:grid;grid-template-columns:5fr 6fr;gap:clamp(36px,6vw,110px);align-items:center;padding:clamp(56px,7vw,104px) 0;border-top:1px solid var(--line)}
+.feat:nth-child(even) .feat__media{order:-1}
+.feat__meta{display:flex;flex-wrap:wrap;gap:6px}
+.feat__meta li{padding:5px 12px;border-radius:999px;border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--ink-2)}
+.feat__meta li:first-child{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.feat__en{margin-top:22px;font-family:var(--serif);font-weight:300;font-size:clamp(52px,6.4vw,104px);line-height:.95;letter-spacing:-.03em}
+.feat__en em{font-style:italic}
+.feat h3{margin-top:18px;font-size:clamp(22px,2vw,28px);font-weight:700;letter-spacing:-.04em;line-height:1.35}
+.feat__desc{margin-top:12px;color:var(--ink-2)}
+.feat__chart{margin-top:30px;padding:22px 24px 16px;border-radius:20px;background:var(--paper)}
+.feat__label{font-size:13px;font-weight:600;color:var(--ink-3)}
+.feat__big{font-size:30px;font-weight:800;letter-spacing:-.04em;line-height:1.3}
+.feat__big small{font-size:15px;font-weight:700;margin-left:2px}
+.chart{width:100%;height:auto;margin-top:10px}
+.ch-base{stroke:var(--line)}
+.ch-bar{fill:var(--ink)}
+.ch-bar--tint{fill:var(--lime-2)}
+.ch-bar--muted{fill:#E4E4DE}
+.ch-val{fill:var(--ink);font-size:12px;font-weight:800;font-family:var(--sans)}
+.ch-val--muted{fill:var(--ink-3);font-weight:600}
+.ch-axis{fill:var(--ink-3);font-size:11px;font-family:var(--sans)}
+.feat__media{display:flex;justify-content:center}
+.feat__media .clip{width:100%}
+.feat__media .clip--short{width:min(56%,300px)}
+.feat__media .clip__media{border-radius:22px}
+.cases__note{margin-top:24px;font-size:14px;color:var(--ink-3)}
+
+/* ===== 5. works ===== */
+.works{background:var(--paper);border-radius:clamp(28px,4vw,56px)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:44px}
+.tab{height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--line);font-size:15px;font-weight:700;color:var(--ink-2);transition:all .3s}
+.tab:hover{border-color:var(--ink);color:var(--ink)}
+.tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.panel{display:none}
+.panel.on{display:block;animation:fade .6s var(--ease)}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+.vid-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,40px)}
+.vthumb{position:relative;display:block;width:100%;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#111}
+.vthumb img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.vthumb:hover img{transform:scale(1.04)}
+.play{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:var(--lime);display:grid;place-items:center;transition:transform .4s var(--ease)}
+.play span{width:0;height:0;margin-left:4px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent var(--ink)}
+.vthumb:hover .play{transform:scale(1.1)}
+.vbody{padding-top:24px}
+.tag{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--ink-3)}
+.vbody h3{margin-top:6px;font-size:24px;font-weight:700;letter-spacing:-.04em}
+.vbody p{margin-top:10px;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.chips span{padding:5px 12px;border-radius:999px;background:var(--bg);font-size:13px;font-weight:600;color:var(--ink-2)}
+.series-hd{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px;margin-bottom:24px}
+.series-hd h3{font-size:22px;font-weight:700;letter-spacing:-.03em}
+.series-hd p{color:var(--ink-3);font-size:15px}
+.bn-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.bn{display:block;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#eee}
+.bn img{width:100%;height:auto;transition:transform .6s var(--ease)}
+.bn:hover img{transform:scale(1.04)}
+.ev-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,28px)}
+.ev{display:block;text-align:left;cursor:zoom-in}
+.ev .shot{display:block;aspect-ratio:3/4;border-radius:18px;overflow:hidden;background:#eee}
+.ev .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s var(--ease)}
+.ev:hover .shot img{transform:scale(1.04)}
+.ev h4{margin-top:16px;font-size:18px;font-weight:700;letter-spacing:-.03em}
+.ev p{font-size:14px;color:var(--ink-3)}
+
+/* ===== 6. services ===== */
+.svc-hd{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:56px}
+.svc-hd .tit{margin-top:22px}
+.svc-hd p{color:var(--ink-2);max-width:460px;justify-self:end}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);column-gap:clamp(20px,3vw,48px);border-top:1px solid var(--ink)}
+.svc li{display:flex;align-items:baseline;gap:18px;padding:26px 0;border-bottom:1px solid var(--line);font-size:clamp(18px,1.6vw,22px);font-weight:500;letter-spacing:-.03em;transition:padding .4s var(--ease)}
+.svc li span{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--ink-3);min-width:36px}
+.svc li:hover{padding-left:10px}
+
+/* ===== 7. method ===== */
+.method{background:var(--ink);color:#fff;border-radius:clamp(28px,4vw,56px)}
+.method .eye{color:rgba(255,255,255,.7)}
+.method .tit .hl{background:linear-gradient(transparent 62%,rgba(212,242,92,.45) 62%)}
+.mt{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(40px,5vw,64px) 0;border-top:1px solid rgba(255,255,255,.14)}
+.mt__k{display:flex;align-items:baseline;gap:20px;font-family:var(--serif);font-weight:300;font-size:clamp(70px,10vw,170px);line-height:.9;letter-spacing:-.03em}
+.mt__k span{font-size:20px;font-style:italic;color:rgba(255,255,255,.5);letter-spacing:0}
+.mt:nth-child(2) .mt__k em{color:var(--lime)}
+.mt__k em{font-style:italic}
+.mt h3{font-size:clamp(22px,2vw,28px);font-weight:700;letter-spacing:-.04em}
+.mt p{margin-top:12px;color:rgba(255,255,255,.66)}
+.mt p b{display:block;margin-top:10px;color:#fff}
+
+/* ===== 8. who ===== */
+.who-row{display:grid;grid-template-columns:1fr 1.35fr;gap:clamp(24px,4vw,64px);padding:clamp(40px,5vw,60px) 0;border-top:1px solid var(--line)}
+.who-row:last-child{border-bottom:1px solid var(--line)}
+.who-row__tag{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--ink-3)}
+.who-row__q{margin-top:8px;font-size:clamp(28px,3vw,40px);font-weight:300;letter-spacing:-.05em;line-height:1.25}
+.who-row__q b{font-weight:700}
+.who-row__lead{font-size:20px;font-weight:700;letter-spacing:-.03em}
+.who-row__body>p+p{margin-top:10px;color:var(--ink-2)}
+.pts{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 26px}
+.pts li{padding:6px 14px;border-radius:999px;background:var(--paper);font-size:14px;font-weight:600}
+
+/* ===== 9. why ===== */
+.why__body{display:grid;gap:22px;font-size:clamp(19px,1.7vw,23px);font-weight:300;letter-spacing:-.03em;line-height:1.65;color:var(--ink-2)}
+.why__body b{color:var(--ink);font-weight:700}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px}
+.vs__col{padding:36px;border-radius:26px;background:var(--paper)}
+.vs__col.is-us{background:var(--grad)}
+.vs__h{font-family:var(--serif);font-style:italic;font-size:24px;margin-bottom:18px}
+.vs__col li{position:relative;padding:12px 0 12px 26px;border-top:1px solid var(--line);font-weight:500}
+.vs__col li::before{content:"–";position:absolute;left:2px;color:var(--ink-3)}
+.vs__col.is-us li{font-weight:700}
+.vs__col.is-us li::before{content:"✓";color:var(--ink)}
+
+/* ===== 10. principle ===== */
+.prin li{display:grid;grid-template-columns:160px 1fr;gap:24px;padding:36px 0;border-top:1px solid var(--line)}
+.prin li:last-child{border-bottom:1px solid var(--line)}
+.prin__n{font-family:var(--serif);font-style:italic;font-size:32px;line-height:1.1}
+.prin h3{font-size:clamp(22px,2vw,28px);font-weight:700;letter-spacing:-.04em}
+.prin p{margin-top:8px;color:var(--ink-2)}
+
+/* ===== 11. tools ===== */
+.tools-sec{padding:0 0 clamp(110px,13vw,190px)}
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tool{padding:28px 24px;border-radius:22px;background:var(--paper)}
+.tool i,.ai-tool i{display:grid;place-items:center;width:52px;height:52px;border-radius:13px;font-style:normal;font-weight:800;font-size:19px;margin-bottom:22px;color:#fff}
+.tool b{display:block;font-size:19px;letter-spacing:-.03em}
+.tool p{margin-top:4px;font-size:14px;color:var(--ink-3)}
+.ai-tools{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:14px}
+.ai-tool{display:flex;flex-direction:column;align-items:center;padding:24px 10px;border-radius:22px;background:var(--paper);text-align:center}
+.ai-tool i{width:48px;height:48px;font-size:15px;margin-bottom:14px}
+.ai-tool b{font-size:14px;letter-spacing:-.02em}
+
+/* ===== 12. faq ===== */
+.faq-wrap{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(32px,6vw,100px);align-items:start}
+.faq-wrap .sh{position:sticky;top:120px;margin-bottom:0}
+.faq{border-top:1px solid var(--line)}
+.faq:last-child{border-bottom:1px solid var(--line)}
+.faq__q{display:flex;justify-content:space-between;align-items:center;gap:24px;width:100%;padding:28px 0;text-align:left;font-size:clamp(17px,1.5vw,20px);font-weight:700;letter-spacing:-.03em}
+.faq__ico{position:relative;flex:none;width:36px;height:36px;border-radius:50%;background:var(--paper);transition:background .3s,transform .4s var(--ease)}
+.faq__ico::before,.faq__ico::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;margin:-.75px 0 0 -6px;background:var(--ink)}
+.faq__ico::after{transform:rotate(90deg)}
+.faq.is-open .faq__ico{background:var(--lime);transform:rotate(45deg)}
+.faq__a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.faq__a>div{overflow:hidden}
+.faq__a p{padding:0 60px 28px 0;color:var(--ink-2)}
+.faq.is-open .faq__a{grid-template-rows:1fr}
+
+/* ===== band ===== */
+.band{padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.band li{display:flex;align-items:center;gap:40px;padding-right:40px!important;font-family:var(--serif);font-weight:300;font-size:clamp(52px,8vw,132px);line-height:1.05;letter-spacing:-.03em;white-space:nowrap}
+.band li em{font-style:italic}
+.band li::after{content:"✦";font-size:.4em;color:var(--lime-2)}
+
+/* ===== 13. contact ===== */
+.ct{position:relative;overflow:hidden;background:var(--grad);padding:clamp(120px,14vw,200px) 0 clamp(90px,10vw,140px)}
+.ct::before{content:"";position:absolute;left:50%;top:50%;width:140vmax;height:140vmax;margin:-70vmax 0 0 -70vmax;background:conic-gradient(from 90deg,rgba(255,255,255,0),rgba(255,255,255,.5),rgba(255,255,255,0) 35%,rgba(120,190,40,.3) 60%,rgba(255,255,255,0) 80%);filter:blur(70px);animation:spin 22s linear infinite;pointer-events:none}
+.ct .wrap{position:relative}
+.ct__word{font-family:var(--serif);font-weight:300;font-size:clamp(90px,17vw,300px);line-height:.85;letter-spacing:-.04em}
+.ct__word em{font-style:italic}
+.ct__grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;margin-top:clamp(40px,5vw,70px)}
+.ct__tit{font-size:clamp(28px,3.6vw,50px);font-weight:300;letter-spacing:-.05em;line-height:1.28}
+.ct__tit b{font-weight:700}
+.ct__desc{margin-top:18px;font-size:18px;color:var(--deep)}
+.ct .btns{margin-top:32px}
+.ct .btn{border-color:var(--ink)}
+.ct__info{display:grid;gap:0;border-top:1px solid rgba(18,18,18,.25)}
+.ct__info li{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid rgba(18,18,18,.25);font-size:15px;color:var(--deep)}
+.ct__info b{color:var(--ink);font-size:17px}
+
+.ft{padding:36px 0 110px}
+.ft .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--ink-3)}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;display:none;overflow:auto;padding:64px 20px;background:rgba(12,12,10,.92)}
+.lb.on{display:block}
+#lbc img,#lbc video{margin:0 auto;max-width:min(1100px,100%);border-radius:12px}
+#lbc video{max-height:84vh;background:#000}
+.lb-x{position:fixed;right:20px;top:16px;width:48px;height:48px;border-radius:50%;background:var(--lime);font-size:26px;line-height:1;color:var(--ink)}
 
 /* reveal */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
 .reveal.is-in{opacity:1;transform:none}
 .no-js .reveal{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.marquee__track,.mock,.mani::before{animation:none}}
 
-/* responsive */
-@media (max-width:1180px){
-  .case{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);padding:44px}
-  .case__clip{display:none}
-  .who-card{grid-template-columns:280px minmax(0,1fr);gap:48px;padding:48px}
-  .tools{grid-template-columns:repeat(2,1fr)}
-}
-@media (max-width:1024px){
-  .who-card{grid-template-columns:1fr;gap:28px}
-  .who-card__q br{display:none}
-  .vid-grid{grid-template-columns:1fr}
-  .bn-grid{grid-template-columns:repeat(3,1fr)}
-  .bn-grid.four,.ev-grid{grid-template-columns:repeat(2,1fr)}
+@media (max-width:1100px){
+  .rail,.hd__since{display:none}
+  .ai-tools{grid-template-columns:repeat(4,1fr)}
+  .svc{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:860px){
-  :root{--hd-h:64px}
-  .gnb{position:fixed;inset:var(--hd-h) 0 auto;flex-direction:column;align-items:stretch;gap:0;padding:12px var(--gutter) 28px;background:#fff;color:var(--tx);box-shadow:0 20px 40px rgba(17,24,48,.08);opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .25s,transform .25s var(--ease),visibility 0s .25s}
-  .hd.is-open .gnb{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s var(--ease)}
-  .gnb a{padding:16px 4px;font-size:18px;border-bottom:1px solid var(--line);opacity:1}
-  .gnb .gnb__cta{margin-top:20px;padding:16px;text-align:center}
-  .hd__menu{display:grid;place-content:center;gap:7px;width:44px;height:44px;margin-right:-10px}
-  .hd__menu span{display:block;width:22px;height:2px;border-radius:2px;background:currentColor;transition:transform .3s var(--ease)}
-  .hd.is-open .hd__menu span:first-child{transform:translateY(4.5px) rotate(45deg)}
-  .hd.is-open .hd__menu span:last-child{transform:translateY(-4.5px) rotate(-45deg)}
-  .case{grid-template-columns:1fr;gap:28px}
-  .case__chart{padding-left:0;border-left:0;padding-top:28px;border-top:1px solid var(--line)}
-  .vs{grid-template-columns:1fr}
+  .feat,.who-row,.mt,.svc-hd,.faq-wrap,.ct__grid{grid-template-columns:1fr}
+  .feat:nth-child(even) .feat__media{order:0}
+  .svc-hd p{justify-self:start}
+  .faq-wrap .sh{position:static}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats li:nth-child(3){padding-left:0;border-left:0}
+  .stats li:nth-child(n+3){margin-top:28px}
+  .bn-grid{grid-template-columns:repeat(3,1fr)}
+  .ev-grid{grid-template-columns:1fr 1fr}
+  .tools{grid-template-columns:1fr 1fr}
+  .prin li{grid-template-columns:1fr;gap:8px}
 }
-@media (max-width:768px){
-  :root{--gutter:16px}
+@media (max-width:640px){
+  :root{--hd-h:64px}
   body{font-size:16px}
   .pc{display:none}
-  .sec{padding:96px 0}
-  .sh{margin-bottom:52px}
-  .sh__eye{font-size:14px;margin-bottom:10px}
-  .sh__tit{font-size:28px}
-  .sh__desc{margin-top:18px;font-size:16px}
-  .btn{height:52px;font-size:16px;padding:0 18px 0 22px}
-  .logo{font-size:22px}
-  .hero__scroll{display:none}
-  .stats{grid-template-columns:1fr 1fr}
-  .stats li{padding:32px 12px}
-  .stats li:nth-child(3){border-left:0}
-  .stats li:nth-child(n+3){border-top:1px solid var(--line)}
-  .stats strong{font-size:34px}
-  .stats p{font-size:14px}
-  .proof__note{margin-top:40px;font-size:16px}
-  .clip{width:256px}.clip--short{width:160px}
-  .marquee__track{gap:12px}
-  .marquee+.roll__label{margin-top:56px}
-  .work__foot{margin-top:40px;font-size:14px}
-  .case{padding:32px 24px}
-  .case__name{font-size:24px}
-  .case__desc{font-size:16px}
-  .case__big{font-size:38px}
-  .tabs{margin:-12px 0 36px}
-  .tab{padding:10px 18px;font-size:15px}
-  .vbody{padding:22px 22px 26px}
-  .vbody h3{font-size:20px}
-  .bn-grid{grid-template-columns:repeat(2,1fr);gap:10px}
-  .ev-grid{gap:14px}
-  .scope{padding:96px 0 0}
-  .scope__tit{font-size:26px;margin-bottom:32px}
-  .marquee--chips li{padding:12px 24px;font-size:18px}
-  .steps{gap:44px}
-  .step{grid-template-columns:36px minmax(0,1fr);gap:16px}
-  .step__num{width:36px;height:36px;font-size:16px}
-  .step__tit{font-size:22px}
-  .step__desc{font-size:16px}
-  .who-card{padding:32px 24px}
-  .who-card__q{font-size:24px}
-  .who-card__lead{font-size:19px}
-  .why__body{font-size:17px;gap:24px}
-  .vs{margin-top:52px}
-  .vs__col{padding:28px 24px 20px}
-  .vs li{font-size:16px}
-  .mani{padding:110px 0}
-  .prin li{grid-template-columns:1fr;gap:6px;padding-bottom:36px}
-  .prin{gap:36px}
-  .prin h3{font-size:22px}
-  .prin div p{font-size:16px}
-  .tools-sec{padding:96px 0}
-  .tools{gap:10px}
-  .tool{padding:22px 18px}
-  .tool i{width:44px;height:44px;font-size:17px;margin-bottom:16px}
-  .tool b{font-size:17px}
-  .tool p{font-size:13px}
-  .faq__q{font-size:17px;padding:22px 4px}
-  .faq__a p{padding:0 4px 22px 42px;font-size:15px}
-  .contact{padding:120px 0}
-  .contact__desc{font-size:16px}
-  .fab{right:16px;bottom:16px}
+  .menu{width:46px;height:46px}
+  .menu span{left:14px;right:14px}.menu span:nth-child(1){top:18px}.menu span:nth-child(2){top:26px}
+  .hd.is-open .menu span:nth-child(1),.hd.is-open .menu span:nth-child(2){top:22px}
+  .pre__pct{right:20px;bottom:28px}
+  .hc{top:calc(50% + 58px)}
+  .hero__label{display:none}
+  .fl{width:calc(var(--w) * .68)}
+  .rec__pill span{font-size:17px}.rec__pill b{font-size:18px}
+  .vid-grid,.svc,.vs{grid-template-columns:1fr}
+  .bn-grid{grid-template-columns:1fr 1fr}
+  .ai-tools{grid-template-columns:repeat(3,1fr)}
+  .desc{font-size:16px}
+  .vs__col{padding:28px 24px}
+  .faq__a p{padding-right:0}
+  .dock{right:16px;bottom:16px}
+  .dock a{height:50px}
+  .dock__tel{padding:0 6px;width:50px;justify-content:center}
+  .dock__tel span{display:none}
+  .ft{padding-bottom:96px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 </style>
 </head>
@@ -503,90 +442,107 @@ html.lenis,html.lenis body{height:auto}
 </div>
 
 <header class="hd" id="hd">
-  <div class="hd__in">
-    <a class="logo" href="#top" aria-label="임재욱 홈">임재욱<span class="logo__dot" aria-hidden="true"></span></a>
-    <nav class="gnb" id="gnb" aria-label="주요 메뉴">
-      <a href="#proof">기록</a>
-      <a href="#channel">채널 작업</a>
-      <a href="#works">포트폴리오</a>
-      <a href="#method">일하는 방식</a>
-      <a href="#faq">Q&amp;A</a>
-      <a class="gnb__cta" href="#contact">연락하기</a>
-    </nav>
-    <button class="hd__menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="gnb"><span></span><span></span></button>
+  <a class="logo" href="#top" aria-label="임재욱 홈">임재욱<i aria-hidden="true"></i></a>
+  <div class="hd__r">
+    <span class="hd__since">Video · Motion · Design</span>
+    <button class="menu" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
   </div>
-  <div class="hd__progress" aria-hidden="true"><i id="progress"></i></div>
 </header>
+
+<nav class="nav" id="nav" aria-label="주요 메뉴">
+  <a href="#proof">Record<small>기록</small></a>
+  <a href="#channel">Channel<small>채널 작업</small></a>
+  <a href="#result">Result<small>성과</small></a>
+  <a href="#works">Works<small>포트폴리오</small></a>
+  <a href="#method">Method<small>일하는 방식</small></a>
+  <a href="#contact">Contact<small>연락하기</small></a>
+  <div class="nav__foot"><a href="mailto:dreamddal@naver.com">dreamddal@naver.com</a><a href="tel:010-5223-9992">010-5223-9992</a><a href="https://www.youtube.com/@ddal" target="_blank" rel="noopener">YouTube ‘알려드림’ ↗</a></div>
+</nav>
+
+<div class="dock" id="dock">
+  <a class="dock__tel" href="tel:010-5223-9992" aria-label="전화하기 010-5223-9992"><i aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></i><span>010. 5223. 9992</span></a>
+  <a class="dock__cta" href="#contact">Contact<i aria-hidden="true">↗</i></a>
+</div>
+<p class="rail" aria-hidden="true">Since 2019 — Portfolio 2026</p>
 
 <main id="main">
 
-  <!-- 1. HERO : 숫자 · AI 강조 -->
+  <!-- 1. HERO : 흩어진 작업물 + 거대한 얇은 글자 → 라임 그라데이션 -->
   <section class="hero" id="top">
-    <div class="hero__in">
-      <div class="hero__top">
-        <p class="hero__label">영상편집 · 모션그래픽<br>콘텐츠 기획 · 디자인</p>
-        <div class="hero__side">
-          <p class="hero__hook"><b>컷편집 잘 하는 디자이너는 많습니다.</b><br>끝까지 보게 만드는 사람은 드뭅니다.</p>
-          <p class="hero__sub"><strong>1억 뷰</strong>를 만든 사람이 어떻게 일하는지<br><a class="ul" href="#proof">3분이면 확인할 수 있습니다.</a></p>
-        </div>
-      </div>
-      <h1 class="hero__big">
-        <span class="ln"><span>1억 뷰<small>를 만든</small></span></span>
-        <span class="ln"><span>14.6만<small> 구독자 채널의</small></span></span>
-        <span class="ln"><span><span class="hero__ai">AI</span> 편집자.</span></span>
+    <div class="hero__stick">
+      <div class="hero__grad" aria-hidden="true"></div>
+      <p class="hero__label">영상편집 · 모션그래픽<br>콘텐츠 기획 · 디자인</p>
+      <ul class="hero__floats">
+        <li class="fl" data-x="9" data-y="33" data-r="-7" data-z="1.2" style="--w:clamp(96px,11vw,190px)"><button type="button" data-img="assets/banner/type-1.jpg" aria-label="배너 작업물 크게 보기"><img src="assets/banner/type-1.jpg" alt=""></button></li>
+        <li class="fl" data-x="28" data-y="13" data-r="5" data-z=".8" style="--w:clamp(84px,9vw,160px)"><button type="button" data-img="assets/event/sungsimdang.jpg" aria-label="성심당 이벤트 페이지 크게 보기"><img src="assets/event/sungsimdang-thumb.jpg" alt=""></button></li>
+        <li class="fl" data-x="52" data-y="11" data-r="-3" data-z="1" style="--w:clamp(130px,15vw,250px)"><button type="button" data-video="assets/idol-motion.mp4" aria-label="모션그래픽 영상 재생"><img src="assets/idol-motion.jpg" alt=""></button></li>
+        <li class="fl" data-x="76" data-y="15" data-r="8" data-z="1.3" style="--w:clamp(90px,10vw,176px)"><button type="button" data-img="assets/banner/type-3.jpg" aria-label="배너 작업물 크게 보기"><img src="assets/banner/type-3.jpg" alt=""></button></li>
+        <li class="fl" data-x="93" data-y="38" data-r="-6" data-z=".9" style="--w:clamp(84px,9vw,160px)"><button type="button" data-img="assets/event/chanel.jpg" aria-label="샤넬 이벤트 페이지 크게 보기"><img src="assets/event/chanel-thumb.jpg" alt=""></button></li>
+        <li class="fl" data-x="88" data-y="72" data-r="6" data-z="1.15" style="--w:clamp(96px,11vw,190px)"><button type="button" data-img="assets/banner/type-2.jpg" aria-label="배너 작업물 크게 보기"><img src="assets/banner/type-2.jpg" alt=""></button></li>
+        <li class="fl" data-x="68" data-y="90" data-r="-4" data-z=".85" style="--w:clamp(130px,15vw,250px)"><button type="button" data-video="assets/ai-ad.mp4" aria-label="AI 광고 영상 재생"><img src="assets/ai-ad.jpg" alt=""></button></li>
+        <li class="fl" data-x="40" data-y="92" data-r="5" data-z="1.1" style="--w:clamp(84px,9vw,160px)"><button type="button" data-img="assets/event/gentlemonster.jpg" aria-label="젠틀몬스터 이벤트 페이지 크게 보기"><img src="assets/event/gentlemonster-thumb.jpg" alt=""></button></li>
+        <li class="fl" data-x="15" data-y="80" data-r="-8" data-z="1.25" style="--w:clamp(96px,11vw,190px)"><button type="button" data-img="assets/banner/type-4.jpg" aria-label="배너 작업물 크게 보기"><img src="assets/banner/type-4.jpg" alt=""></button></li>
+        <li class="fl" data-x="4" data-y="52" data-r="4" data-z=".8" style="--w:clamp(84px,9vw,160px)"><button type="button" data-img="assets/event/clashroyale.jpg" aria-label="클래시 로얄 이벤트 페이지 크게 보기"><img src="assets/event/clashroyale-thumb.jpg" alt=""></button></li>
+        <li class="fl" data-x="97" data-y="94" data-r="-5" data-z="1" style="--w:clamp(80px,8vw,150px)"><button type="button" data-img="assets/banner/type-5.jpg" aria-label="배너 작업물 크게 보기"><img src="assets/banner/type-5.jpg" alt=""></button></li>
+      </ul>
+      <h1 class="hero__word">
+        <span class="hw hw--a" aria-hidden="true"><span>Unskippable<em>.</em></span></span>
+        <span class="hw hw--b" aria-hidden="true">100M <em>views</em></span>
+        <span class="sr">1억 뷰를 만든 14.6만 구독자 채널의 AI 편집자, 임재욱</span>
       </h1>
+      <p class="hc hc--a"><b>컷편집 잘 하는 디자이너는 많습니다.</b><br>끝까지 보게 만드는 사람은 드뭅니다.</p>
+      <div class="hc hc--b">
+        <div class="hc__chips"><span>1억 뷰</span><span>14.6만 구독자</span><span>AI 편집자</span></div>
+        <p><b>1억 뷰</b>를 만든 사람이 어떻게 일하는지<br><a class="ul" href="#proof">3분이면 확인할 수 있습니다.</a></p>
+      </div>
+      <p class="hero__cue" aria-hidden="true">Scroll</p>
     </div>
-    <div class="hero__strip marquee" data-speed="55">
-      <ul class="marquee__track">
-        <li><button class="hs" type="button" data-img="assets/banner/type-1.jpg" aria-label="작업물 크게 보기"><img src="assets/banner/type-1.jpg" alt="" loading="eager" decoding="async"></button></li>
-        <li><button class="hs" type="button" data-img="assets/event/sungsimdang.jpg" aria-label="작업물 크게 보기"><img src="assets/event/sungsimdang-thumb.jpg" alt="" loading="eager" decoding="async"></button></li>
-        <li><button class="hs" type="button" data-video="assets/idol-motion.mp4" aria-label="작업물 크게 보기"><img src="assets/idol-motion.jpg" alt="" loading="eager" decoding="async"></button></li>
-        <li><button class="hs" type="button" data-img="assets/banner/type-3.jpg" aria-label="작업물 크게 보기"><img src="assets/banner/type-3.jpg" alt="" loading="eager" decoding="async"></button></li>
-        <li><button class="hs" type="button" data-img="assets/event/chanel.jpg" aria-label="작업물 크게 보기"><img src="assets/event/chanel-thumb.jpg" alt="" loading="eager" decoding="async"></button></li>
-        <li><button class="hs" type="button" data-img="assets/banner/type-2.jpg" aria-label="작업물 크게 보기"><img src="assets/banner/type-2.jpg" alt="" loading="eager" decoding="async"></button></li>
-        <li><button class="hs" type="button" data-video="assets/ai-ad.mp4" aria-label="작업물 크게 보기"><img src="assets/ai-ad.jpg" alt="" loading="eager" decoding="async"></button></li>
-        <li><button class="hs" type="button" data-img="assets/event/gentlemonster.jpg" aria-label="작업물 크게 보기"><img src="assets/event/gentlemonster-thumb.jpg" alt="" loading="eager" decoding="async"></button></li>
-        <li><button class="hs" type="button" data-img="assets/banner/type-4.jpg" aria-label="작업물 크게 보기"><img src="assets/banner/type-4.jpg" alt="" loading="eager" decoding="async"></button></li>
-        <li><button class="hs" type="button" data-img="assets/event/clashroyale.jpg" aria-label="작업물 크게 보기"><img src="assets/event/clashroyale-thumb.jpg" alt="" loading="eager" decoding="async"></button></li>
-        <li><button class="hs" type="button" data-img="assets/banner/type-5.jpg" aria-label="작업물 크게 보기"><img src="assets/banner/type-5.jpg" alt="" loading="eager" decoding="async"></button></li>
-      </ul>
-    </div>
-    <a class="hero__scroll" href="#proof" aria-label="아래로 스크롤">SCROLL</a>
   </section>
 
-  <!-- 2. PROOF : 숫자 증거 -->
-  <section class="sec proof" id="proof">
+  <!-- 2. RECORD : 숫자 증거 -->
+  <section class="rec" id="proof">
+    <div class="rec__stage">
+      <h2 class="rec__word" aria-label="Record">Rec<em>o</em>rd</h2>
+      <div class="rc" data-sp=".22" style="--x:12%;--y:20%;--w:clamp(150px,19vw,300px);--rot:-6deg"><a href="https://www.youtube.com/watch?v=-xFPLRHWN44" target="_blank" rel="noopener" aria-label="316만 회 영상 보기"><img src="https://i.ytimg.com/vi/-xFPLRHWN44/hqdefault.jpg" alt="" loading="lazy"></a></div>
+      <div class="rc rc--s" data-sp="-.18" style="--x:33%;--y:84%;--w:clamp(80px,9vw,150px);--rot:5deg"><a href="https://www.youtube.com/shorts/pSB4R7lo8_g" target="_blank" rel="noopener" aria-label="829만 회 숏츠 보기"><img src="https://i.ytimg.com/vi/pSB4R7lo8_g/oar1.jpg" alt="" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/pSB4R7lo8_g/hqdefault.jpg'"></a></div>
+      <div class="rc" data-sp=".14" style="--x:47%;--y:12%;--w:clamp(120px,14vw,230px);--rot:3deg"><a href="https://www.youtube.com/watch?v=jw722HO_Euc" target="_blank" rel="noopener" aria-label="170만 회 영상 보기"><img src="https://i.ytimg.com/vi/jw722HO_Euc/hqdefault.jpg" alt="" loading="lazy"></a></div>
+      <div class="rc" data-sp=".26" style="--x:82%;--y:18%;--w:clamp(150px,18vw,290px);--rot:7deg"><a href="https://www.youtube.com/watch?v=mamxEDGmm1w" target="_blank" rel="noopener" aria-label="168만 회 영상 보기"><img src="https://i.ytimg.com/vi/mamxEDGmm1w/hqdefault.jpg" alt="" loading="lazy"></a></div>
+      <div class="rc" data-sp="-.22" style="--x:88%;--y:78%;--w:clamp(140px,17vw,270px);--rot:-5deg"><a href="https://www.youtube.com/watch?v=d5aZ_sdBy-U" target="_blank" rel="noopener" aria-label="161만 회 영상 보기"><img src="https://i.ytimg.com/vi/d5aZ_sdBy-U/hqdefault.jpg" alt="" loading="lazy"></a></div>
+      <div class="rc rc--s" data-sp=".2" style="--x:66%;--y:86%;--w:clamp(80px,9vw,150px);--rot:-7deg"><a href="https://www.youtube.com/shorts/yFNCp4qZvOo" target="_blank" rel="noopener" aria-label="729만 회 숏츠 보기"><img src="https://i.ytimg.com/vi/yFNCp4qZvOo/oar1.jpg" alt="" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/yFNCp4qZvOo/hqdefault.jpg'"></a></div>
+      <div class="rc" data-sp="-.12" style="--x:8%;--y:74%;--w:clamp(130px,15vw,240px);--rot:4deg"><a href="https://www.youtube.com/watch?v=ObfopTJBzJU" target="_blank" rel="noopener" aria-label="157만 회 영상 보기"><img src="https://i.ytimg.com/vi/ObfopTJBzJU/hqdefault.jpg" alt="" loading="lazy"></a></div>
+      <p class="rec__pill"><span>Total views</span><b><span data-count="1.06" data-decimals="2">1.06</span>억</b></p>
+    </div>
     <div class="wrap">
-      <header class="sh reveal">
-        <p class="sh__eye">Proof</p>
-        <h2 class="sh__tit"><span class="nw">남의 채널로</span> <span class="nw">연습하지 않았습니다.</span><br><span class="ac">제 채널</span>로 먼저 증명했습니다.</h2>
+      <header class="rec__head reveal">
+        <p class="eye">Proof</p>
+        <h2 class="tit">남의 채널로 연습하지 않았습니다.<br><b>제 채널로 먼저 증명했습니다.</b></h2>
       </header>
-      <ul class="stats stagger">
-        <li class="reveal"><strong><span data-count="14.6" data-decimals="1">14.6</span>만</strong><p>직접 키운 채널 구독자</p></li>
-        <li class="reveal"><strong><span data-count="1.06" data-decimals="2">1.06</span>억</strong><p>누적 조회수</p></li>
-        <li class="reveal"><strong><span data-count="30">30</span>편</strong><p>100만 회 넘은 영상<br class="pc"> (롱폼 11 · 숏츠 19)</p></li>
-        <li class="reveal"><strong><span data-count="829">829</span>만</strong><p>단일 영상 최고 조회수</p></li>
+      <ul class="stats">
+        <li class="reveal"><strong><span data-count="14.6" data-decimals="1">14.6</span><small>만</small></strong><p>직접 키운 채널 구독자</p></li>
+        <li class="reveal"><strong><span data-count="1.06" data-decimals="2">1.06</span><small>억</small></strong><p>누적 조회수</p></li>
+        <li class="reveal"><strong><span data-count="30">30</span><small>편</small></strong><p>100만 회 넘은 영상 (롱폼 11 · 숏츠 19)</p></li>
+        <li class="reveal"><strong><span data-count="829">829</span><small>만</small></strong><p>단일 영상 최고 조회수</p></li>
       </ul>
-      <p class="proof__note reveal">2019년 채널을 열고 영상 125편을 혼자 기획하고, 쓰고, 편집했습니다.</p>
+      <p class="rec__note reveal">2019년 채널을 열고 영상 125편을 혼자 기획하고, 쓰고, 편집했습니다.</p>
     </div>
   </section>
 
-  <!-- 3. CHANNEL WORK : 결과물 먼저 -->
-  <section class="sec work dark" id="channel">
+  <!-- 3. CHANNEL -->
+  <section class="sec chn" id="channel">
     <div class="wrap">
       <header class="sh reveal">
-        <p class="sh__eye">Channel</p>
-        <h2 class="sh__tit">잘 만든다는 말은 아껴두겠습니다.<br><span class="ac">조회수</span>부터 보세요.</h2>
-        <p class="sh__desc">롱폼은 58편 중 <b>32편이 30만 회</b>, 숏츠는 <b>19편이 100만 회</b>를 넘었습니다.<br class="pc"> 기획 · 원고 · 컷 편집 · 자막 · 썸네일까지 모두 직접 만들었습니다.</p>
+        <p class="eye">Channel</p>
+        <h2 class="tit">잘 만든다는 말은 아껴두겠습니다.<br><b><span class="hl">조회수</span>부터 보세요.</b></h2>
+        <p class="desc">롱폼은 58편 중 <b>32편이 30만 회</b>, 숏츠는 <b>19편이 100만 회</b>를 넘었습니다.<br class="pc"> 기획 · 원고 · 컷 편집 · 자막 · 썸네일까지 모두 직접 만들었습니다.</p>
       </header>
     </div>
     <div class="roll">
-      <p class="roll__label reveal"><span>롱폼 100만+ 조회</span></p>
+      <p class="roll__label">Long-form, 1M+</p>
       <div class="marquee" data-speed="40"><ul class="marquee__track" data-clips="top" data-rank-from="1"></ul></div>
-      <p class="roll__label reveal"><span>숏츠 100만+ 조회</span></p>
+      <p class="roll__label">Shorts, 1M+</p>
       <div class="marquee" data-dir="right" data-speed="36"><ul class="marquee__track" data-clips="shorts"></ul></div>
     </div>
-    <div class="wrap work__foot reveal">
+    <div class="wrap chn__foot">
       <p>카드를 누르면 유튜브 원본으로 이동합니다. 조회수는 2026년 11월 기준입니다.</p>
       <a class="ul" href="https://www.youtube.com/@ddal" target="_blank" rel="noopener">알려드림 채널에서 전체 영상 보기 ↗</a>
     </div>
@@ -624,123 +580,127 @@ html.lenis,html.lenis body{height:auto}
     </script>
   </section>
 
-  <!-- 4. RESULT : 운이 아니라 반복 -->
-  <section class="sec cases" id="result">
+  <!-- 4. RESULT : 대표 성과 -->
+  <section class="sec" id="result" style="padding-top:0">
     <div class="wrap">
       <header class="sh reveal">
-        <p class="sh__eye">Result</p>
-        <h2 class="sh__tit">한 편 터진 건 운입니다.<br><span class="ac">계속 터지는 건</span> 기획입니다.</h2>
-        <p class="sh__desc">조회수 한 번이 아니라, 같은 결과를 반복하는 능력으로 이야기하겠습니다.</p>
+        <p class="eye">Result</p>
+        <h2 class="tit">한 편 터진 건 운입니다.<br><b><span class="hl">계속 터지는 건</span> 기획입니다.</b></h2>
+        <p class="desc">조회수 한 번이 아니라, 같은 결과를 반복하는 능력으로 이야기하겠습니다.</p>
       </header>
-      <div class="case-list">
-        <article class="case reveal">
+      <div class="feats">
+        <article class="feat reveal">
           <div>
-            <ul class="case__ch"><li>롱폼</li><li>인물 탐구 포맷</li></ul>
-            <h3 class="case__name">100만 조회,<br>한 번이 아니라 11번</h3>
-            <p class="case__desc">‘N가지 사실’ 포맷 하나를 계속 다듬었습니다.<br>롱폼 58편 중 32편이 30만 회를 넘었습니다.</p>
+            <ul class="feat__meta"><li>롱폼</li><li>인물 탐구 포맷</li></ul>
+            <p class="feat__en">Eleven <em>times</em></p>
+            <h3>100만 조회, 한 번이 아니라 11번</h3>
+            <p class="feat__desc">‘N가지 사실’ 포맷 하나를 계속 다듬었습니다. 롱폼 58편 중 32편이 30만 회를 넘었습니다.</p>
+            <div class="feat__chart">
+              <p class="feat__label">100만 회 이상 영상</p>
+              <p class="feat__big">11<small>편</small></p>
+              <svg class="chart" viewBox="0 0 320 150" role="img" aria-label="롱폼 58편 조회수 분포: 10만 미만 10편, 10~29만 16편, 30~49만 10편, 50~99만 11편, 100만 이상 11편">
+                <line class="ch-base" x1="10" y1="120" x2="310" y2="120"/>
+                <rect class="ch-bar ch-bar--muted" x="24" y="57.5" width="36" height="62.5" rx="6"/>
+                <rect class="ch-bar ch-bar--muted" x="82" y="20" width="36" height="100" rx="6"/>
+                <rect class="ch-bar ch-bar--tint" x="140" y="57.5" width="36" height="62.5" rx="6"/>
+                <rect class="ch-bar ch-bar--tint" x="198" y="51.3" width="36" height="68.7" rx="6"/>
+                <rect class="ch-bar" x="256" y="51.3" width="36" height="68.7" rx="6"/>
+                <text class="ch-val ch-val--muted" x="42" y="50" text-anchor="middle">10편</text>
+                <text class="ch-val ch-val--muted" x="100" y="13" text-anchor="middle">16편</text>
+                <text class="ch-val ch-val--muted" x="158" y="50" text-anchor="middle">10편</text>
+                <text class="ch-val ch-val--muted" x="216" y="44" text-anchor="middle">11편</text>
+                <text class="ch-val" x="274" y="44" text-anchor="middle">11편</text>
+                <text class="ch-axis" x="42" y="140" text-anchor="middle">10만↓</text>
+                <text class="ch-axis" x="100" y="140" text-anchor="middle">10~29만</text>
+                <text class="ch-axis" x="158" y="140" text-anchor="middle">30~49만</text>
+                <text class="ch-axis" x="216" y="140" text-anchor="middle">50~99만</text>
+                <text class="ch-axis" x="274" y="140" text-anchor="middle">100만+</text>
+              </svg>
+            </div>
           </div>
-          <div class="case__chart">
-            <p class="case__label">100만 회 이상 영상</p>
-            <p class="case__big">11<small>편</small></p>
-            <svg class="chart chart--v" viewBox="0 0 320 150" role="img" aria-label="롱폼 58편 조회수 분포: 10만 미만 10편, 10~29만 16편, 30~49만 10편, 50~99만 11편, 100만 이상 11편">
-              <line class="ch-base" x1="10" y1="120" x2="310" y2="120"/>
-              <rect class="ch-bar ch-bar--muted" x="24" y="57.5" width="36" height="62.5" rx="6"/>
-              <rect class="ch-bar ch-bar--muted" x="82" y="20" width="36" height="100" rx="6"/>
-              <rect class="ch-bar ch-bar--tint" x="140" y="57.5" width="36" height="62.5" rx="6"/>
-              <rect class="ch-bar ch-bar--tint" x="198" y="51.3" width="36" height="68.7" rx="6"/>
-              <rect class="ch-bar" x="256" y="51.3" width="36" height="68.7" rx="6"/>
-              <text class="ch-val ch-val--muted" x="42" y="50" text-anchor="middle">10편</text>
-              <text class="ch-val ch-val--muted" x="100" y="13" text-anchor="middle">16편</text>
-              <text class="ch-val ch-val--muted" x="158" y="50" text-anchor="middle">10편</text>
-              <text class="ch-val ch-val--muted" x="216" y="44" text-anchor="middle">11편</text>
-              <text class="ch-val" x="274" y="44" text-anchor="middle">11편</text>
-              <text class="ch-axis" x="42" y="140" text-anchor="middle">10만↓</text>
-              <text class="ch-axis" x="100" y="140" text-anchor="middle">10~29만</text>
-              <text class="ch-axis" x="158" y="140" text-anchor="middle">30~49만</text>
-              <text class="ch-axis" x="216" y="140" text-anchor="middle">50~99만</text>
-              <text class="ch-axis" x="274" y="140" text-anchor="middle">100만+</text>
-            </svg>
-          </div>
-          <a class="clip t3 case__clip" href="https://www.youtube.com/watch?v=mamxEDGmm1w" target="_blank" rel="noopener" aria-label="조회수 3위 영상, 168만 회 (유튜브에서 열기)"><span class="clip__media"><img class="clip__img" src="https://i.ytimg.com/vi/mamxEDGmm1w/sddefault.jpg" data-fb="https://i.ytimg.com/vi/mamxEDGmm1w/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute('data-fb')}else{this.remove()}"><span class="clip__rank">TOP 03</span><span class="clip__dur">3:55</span><span class="clip__go" aria-hidden="true">YouTube에서 보기 ↗</span></span><span class="clip__info"><span class="clip__views">168<small>만 회</small></span><span class="clip__fmt">인물 탐구</span></span></a>
+          <div class="feat__media"><a class="clip" href="https://www.youtube.com/watch?v=mamxEDGmm1w" target="_blank" rel="noopener" aria-label="조회수 3위 영상, 168만 회 (유튜브에서 열기)"><span class="clip__media"><img class="clip__img" src="https://i.ytimg.com/vi/mamxEDGmm1w/sddefault.jpg" data-fb="https://i.ytimg.com/vi/mamxEDGmm1w/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute('data-fb')}else{this.remove()}"><span class="clip__rank">TOP 03</span><span class="clip__dur">3:55</span><span class="clip__go" aria-hidden="true">YouTube에서 보기 ↗</span></span><span class="clip__info"><span class="clip__views">168<small>만 회</small></span><span class="clip__fmt">인물 탐구</span></span></a></div>
         </article>
 
-        <article class="case reveal">
+        <article class="feat reveal">
           <div>
-            <ul class="case__ch"><li>롱폼</li><li>TOP 5</li></ul>
-            <h3 class="case__name">6분 37초로 316만 회</h3>
-            <p class="case__desc">롱폼 최고 조회수 영상입니다.<br>상위 5편이 모두 150만 회를 넘었습니다.</p>
+            <ul class="feat__meta"><li>롱폼</li><li>TOP 5</li></ul>
+            <p class="feat__en">3.16 <em>million</em></p>
+            <h3>6분 37초로 316만 회</h3>
+            <p class="feat__desc">롱폼 최고 조회수 영상입니다. 상위 5편이 모두 150만 회를 넘었습니다.</p>
+            <div class="feat__chart">
+              <p class="feat__label">롱폼 최고 조회수</p>
+              <p class="feat__big">316<small>만</small></p>
+              <svg class="chart" viewBox="0 0 320 140" role="img" aria-label="조회수 상위 5편: 316만, 170만, 168만, 161만, 157만">
+                <text class="ch-axis" x="0" y="23">1위</text><text class="ch-axis" x="0" y="49">2위</text><text class="ch-axis" x="0" y="75">3위</text><text class="ch-axis" x="0" y="101">4위</text><text class="ch-axis" x="0" y="127">5위</text>
+                <rect class="ch-bar" x="32" y="10" width="220" height="18" rx="5"/>
+                <rect class="ch-bar ch-bar--tint" x="32" y="36" width="118.4" height="18" rx="5"/>
+                <rect class="ch-bar ch-bar--tint" x="32" y="62" width="117" height="18" rx="5"/>
+                <rect class="ch-bar ch-bar--tint" x="32" y="88" width="112.1" height="18" rx="5"/>
+                <rect class="ch-bar ch-bar--tint" x="32" y="114" width="109.3" height="18" rx="5"/>
+                <text class="ch-val" x="260" y="24">316만</text><text class="ch-val ch-val--muted" x="158" y="50">170만</text><text class="ch-val ch-val--muted" x="157" y="76">168만</text><text class="ch-val ch-val--muted" x="152" y="102">161만</text><text class="ch-val ch-val--muted" x="149" y="128">157만</text>
+              </svg>
+            </div>
           </div>
-          <div class="case__chart">
-            <p class="case__label">롱폼 최고 조회수</p>
-            <p class="case__big">316<small>만</small></p>
-            <svg class="chart chart--h" viewBox="0 0 320 140" role="img" aria-label="조회수 상위 5편: 316만, 170만, 168만, 161만, 157만">
-              <text class="ch-axis" x="0" y="23">1위</text><text class="ch-axis" x="0" y="49">2위</text><text class="ch-axis" x="0" y="75">3위</text><text class="ch-axis" x="0" y="101">4위</text><text class="ch-axis" x="0" y="127">5위</text>
-              <rect class="ch-bar" x="32" y="10" width="220" height="18" rx="5"/>
-              <rect class="ch-bar ch-bar--tint" x="32" y="36" width="118.4" height="18" rx="5"/>
-              <rect class="ch-bar ch-bar--tint" x="32" y="62" width="117" height="18" rx="5"/>
-              <rect class="ch-bar ch-bar--tint" x="32" y="88" width="112.1" height="18" rx="5"/>
-              <rect class="ch-bar ch-bar--tint" x="32" y="114" width="109.3" height="18" rx="5"/>
-              <text class="ch-val" x="260" y="24">316만</text><text class="ch-val ch-val--muted" x="158" y="50">170만</text><text class="ch-val ch-val--muted" x="157" y="76">168만</text><text class="ch-val ch-val--muted" x="152" y="102">161만</text><text class="ch-val ch-val--muted" x="149" y="128">157만</text>
-            </svg>
-          </div>
-          <a class="clip t1 case__clip" href="https://www.youtube.com/watch?v=-xFPLRHWN44" target="_blank" rel="noopener" aria-label="조회수 1위 영상, 316만 회 (유튜브에서 열기)"><span class="clip__media"><img class="clip__img" src="https://i.ytimg.com/vi/-xFPLRHWN44/sddefault.jpg" data-fb="https://i.ytimg.com/vi/-xFPLRHWN44/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute('data-fb')}else{this.remove()}"><span class="clip__rank">TOP 01</span><span class="clip__dur">6:37</span><span class="clip__go" aria-hidden="true">YouTube에서 보기 ↗</span></span><span class="clip__info"><span class="clip__views">316<small>만 회</small></span><span class="clip__fmt">인물 탐구</span></span></a>
+          <div class="feat__media"><a class="clip" href="https://www.youtube.com/watch?v=-xFPLRHWN44" target="_blank" rel="noopener" aria-label="조회수 1위 영상, 316만 회 (유튜브에서 열기)"><span class="clip__media"><img class="clip__img" src="https://i.ytimg.com/vi/-xFPLRHWN44/sddefault.jpg" data-fb="https://i.ytimg.com/vi/-xFPLRHWN44/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute('data-fb')}else{this.remove()}"><span class="clip__rank">TOP 01</span><span class="clip__dur">6:37</span><span class="clip__go" aria-hidden="true">YouTube에서 보기 ↗</span></span><span class="clip__info"><span class="clip__views">316<small>만 회</small></span><span class="clip__fmt">인물 탐구</span></span></a></div>
         </article>
 
-        <article class="case reveal">
+        <article class="feat reveal">
           <div>
-            <ul class="case__ch"><li>롱폼</li><li>러닝타임</li></ul>
-            <h3 class="case__name">평균 5분 31초,<br>끝까지 가는 길이</h3>
-            <p class="case__desc">길게 늘리지 않습니다.<br>롱폼 58편 중 45편을 3~8분 안에 끝냈습니다.</p>
+            <ul class="feat__meta"><li>롱폼</li><li>러닝타임</li></ul>
+            <p class="feat__en">5′ 31″</p>
+            <h3>평균 5분 31초, 끝까지 가는 길이</h3>
+            <p class="feat__desc">길게 늘리지 않습니다. 롱폼 58편 중 45편을 3~8분 안에 끝냈습니다.</p>
+            <div class="feat__chart">
+              <p class="feat__label">롱폼 평균 러닝타임</p>
+              <p class="feat__big">5<small>분</small> 31<small>초</small></p>
+              <svg class="chart" viewBox="0 0 320 150" role="img" aria-label="롱폼 58편 길이 분포: 3분 미만 4편, 3~5분 25편, 5~8분 20편, 8분 이상 9편">
+                <line class="ch-base" x1="10" y1="120" x2="310" y2="120"/>
+                <rect class="ch-bar ch-bar--muted" x="30" y="104" width="44" height="16" rx="6"/>
+                <rect class="ch-bar" x="102" y="20" width="44" height="100" rx="6"/>
+                <rect class="ch-bar" x="174" y="40" width="44" height="80" rx="6"/>
+                <rect class="ch-bar ch-bar--muted" x="246" y="84" width="44" height="36" rx="6"/>
+                <text class="ch-val ch-val--muted" x="52" y="97" text-anchor="middle">4편</text><text class="ch-val" x="124" y="13" text-anchor="middle">25편</text><text class="ch-val" x="196" y="33" text-anchor="middle">20편</text><text class="ch-val ch-val--muted" x="268" y="77" text-anchor="middle">9편</text>
+                <text class="ch-axis" x="52" y="140" text-anchor="middle">3분 미만</text><text class="ch-axis" x="124" y="140" text-anchor="middle">3~5분</text><text class="ch-axis" x="196" y="140" text-anchor="middle">5~8분</text><text class="ch-axis" x="268" y="140" text-anchor="middle">8분 이상</text>
+              </svg>
+            </div>
           </div>
-          <div class="case__chart">
-            <p class="case__label">롱폼 평균 러닝타임</p>
-            <p class="case__big">5<small>분</small> 31<small>초</small></p>
-            <svg class="chart chart--v" viewBox="0 0 320 150" role="img" aria-label="롱폼 58편 길이 분포: 3분 미만 4편, 3~5분 25편, 5~8분 20편, 8분 이상 9편">
-              <line class="ch-base" x1="10" y1="120" x2="310" y2="120"/>
-              <rect class="ch-bar ch-bar--muted" x="30" y="104" width="44" height="16" rx="6"/>
-              <rect class="ch-bar" x="102" y="20" width="44" height="100" rx="6"/>
-              <rect class="ch-bar" x="174" y="40" width="44" height="80" rx="6"/>
-              <rect class="ch-bar ch-bar--muted" x="246" y="84" width="44" height="36" rx="6"/>
-              <text class="ch-val ch-val--muted" x="52" y="97" text-anchor="middle">4편</text><text class="ch-val" x="124" y="13" text-anchor="middle">25편</text><text class="ch-val" x="196" y="33" text-anchor="middle">20편</text><text class="ch-val ch-val--muted" x="268" y="77" text-anchor="middle">9편</text>
-              <text class="ch-axis" x="52" y="140" text-anchor="middle">3분 미만</text><text class="ch-axis" x="124" y="140" text-anchor="middle">3~5분</text><text class="ch-axis" x="196" y="140" text-anchor="middle">5~8분</text><text class="ch-axis" x="268" y="140" text-anchor="middle">8분 이상</text>
-            </svg>
-          </div>
-          <a class="clip t4 case__clip" href="https://www.youtube.com/watch?v=d5aZ_sdBy-U" target="_blank" rel="noopener" aria-label="조회수 4위 영상, 161만 회 (유튜브에서 열기)"><span class="clip__media"><img class="clip__img" src="https://i.ytimg.com/vi/d5aZ_sdBy-U/sddefault.jpg" data-fb="https://i.ytimg.com/vi/d5aZ_sdBy-U/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute('data-fb')}else{this.remove()}"><span class="clip__rank">TOP 04</span><span class="clip__dur">3:32</span><span class="clip__go" aria-hidden="true">YouTube에서 보기 ↗</span></span><span class="clip__info"><span class="clip__views">161<small>만 회</small></span><span class="clip__fmt">인물 탐구</span></span></a>
+          <div class="feat__media"><a class="clip" href="https://www.youtube.com/watch?v=d5aZ_sdBy-U" target="_blank" rel="noopener" aria-label="조회수 4위 영상, 161만 회 (유튜브에서 열기)"><span class="clip__media"><img class="clip__img" src="https://i.ytimg.com/vi/d5aZ_sdBy-U/sddefault.jpg" data-fb="https://i.ytimg.com/vi/d5aZ_sdBy-U/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute('data-fb')}else{this.remove()}"><span class="clip__rank">TOP 04</span><span class="clip__dur">3:32</span><span class="clip__go" aria-hidden="true">YouTube에서 보기 ↗</span></span><span class="clip__info"><span class="clip__views">161<small>만 회</small></span><span class="clip__fmt">인물 탐구</span></span></a></div>
         </article>
 
-        <article class="case reveal">
+        <article class="feat reveal">
           <div>
-            <ul class="case__ch"><li>숏츠</li><li>TOP 5</li></ul>
-            <h3 class="case__name">숏츠 한 편으로<br>829만 회</h3>
-            <p class="case__desc">100만 회를 넘은 숏츠만 19편입니다.<br>롱폼에서 다듬은 훅을 1분 안에 압축합니다.</p>
+            <ul class="feat__meta"><li>숏츠</li><li>TOP 5</li></ul>
+            <p class="feat__en">8.29 <em>million</em></p>
+            <h3>숏츠 한 편으로 829만 회</h3>
+            <p class="feat__desc">100만 회를 넘은 숏츠만 19편입니다. 롱폼에서 다듬은 훅을 1분 안에 압축합니다.</p>
+            <div class="feat__chart">
+              <p class="feat__label">숏츠 최고 조회수</p>
+              <p class="feat__big">829<small>만</small></p>
+              <svg class="chart" viewBox="0 0 320 140" role="img" aria-label="숏츠 조회수 상위 5편: 829만, 729만, 539만, 494만, 450만">
+                <text class="ch-axis" x="0" y="23">1위</text><text class="ch-axis" x="0" y="49">2위</text><text class="ch-axis" x="0" y="75">3위</text><text class="ch-axis" x="0" y="101">4위</text><text class="ch-axis" x="0" y="127">5위</text>
+                <rect class="ch-bar" x="32" y="10" width="220" height="18" rx="5"/>
+                <rect class="ch-bar ch-bar--tint" x="32" y="36" width="193.5" height="18" rx="5"/>
+                <rect class="ch-bar ch-bar--tint" x="32" y="62" width="143" height="18" rx="5"/>
+                <rect class="ch-bar ch-bar--tint" x="32" y="88" width="131.1" height="18" rx="5"/>
+                <rect class="ch-bar ch-bar--tint" x="32" y="114" width="119.4" height="18" rx="5"/>
+                <text class="ch-val" x="260" y="24">829만</text><text class="ch-val ch-val--muted" x="233" y="50">729만</text><text class="ch-val ch-val--muted" x="183" y="76">539만</text><text class="ch-val ch-val--muted" x="171" y="102">494만</text><text class="ch-val ch-val--muted" x="159" y="128">450만</text>
+              </svg>
+            </div>
           </div>
-          <div class="case__chart">
-            <p class="case__label">숏츠 최고 조회수</p>
-            <p class="case__big">829<small>만</small></p>
-            <svg class="chart chart--h" viewBox="0 0 320 140" role="img" aria-label="숏츠 조회수 상위 5편: 829만, 729만, 539만, 494만, 450만">
-              <text class="ch-axis" x="0" y="23">1위</text><text class="ch-axis" x="0" y="49">2위</text><text class="ch-axis" x="0" y="75">3위</text><text class="ch-axis" x="0" y="101">4위</text><text class="ch-axis" x="0" y="127">5위</text>
-              <rect class="ch-bar" x="32" y="10" width="220" height="18" rx="5"/>
-              <rect class="ch-bar ch-bar--tint" x="32" y="36" width="193.5" height="18" rx="5"/>
-              <rect class="ch-bar ch-bar--tint" x="32" y="62" width="143" height="18" rx="5"/>
-              <rect class="ch-bar ch-bar--tint" x="32" y="88" width="131.1" height="18" rx="5"/>
-              <rect class="ch-bar ch-bar--tint" x="32" y="114" width="119.4" height="18" rx="5"/>
-              <text class="ch-val" x="260" y="24">829만</text><text class="ch-val ch-val--muted" x="233" y="50">729만</text><text class="ch-val ch-val--muted" x="183" y="76">539만</text><text class="ch-val ch-val--muted" x="171" y="102">494만</text><text class="ch-val ch-val--muted" x="159" y="128">450만</text>
-            </svg>
-          </div>
-          <a class="clip clip--short t6 case__clip" href="https://www.youtube.com/shorts/pSB4R7lo8_g" target="_blank" rel="noopener" aria-label="숏츠 조회수 1위, 829만 회 (유튜브에서 열기)"><span class="clip__media"><img class="clip__img" src="https://i.ytimg.com/vi/pSB4R7lo8_g/oar1.jpg" data-fb="https://i.ytimg.com/vi/pSB4R7lo8_g/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute('data-fb')}else{this.remove()}"><span class="clip__rank">TOP 01</span><span class="clip__go" aria-hidden="true">YouTube에서 보기 ↗</span></span><span class="clip__info"><span class="clip__views">829<small>만 회</small></span><span class="clip__fmt">Shorts</span></span></a>
+          <div class="feat__media"><a class="clip clip--short" href="https://www.youtube.com/shorts/pSB4R7lo8_g" target="_blank" rel="noopener" aria-label="숏츠 조회수 1위, 829만 회 (유튜브에서 열기)"><span class="clip__media"><img class="clip__img" src="https://i.ytimg.com/vi/pSB4R7lo8_g/oar1.jpg" data-fb="https://i.ytimg.com/vi/pSB4R7lo8_g/hqdefault.jpg" alt="" loading="lazy" decoding="async" onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute('data-fb')}else{this.remove()}"><span class="clip__rank">TOP 01</span><span class="clip__go" aria-hidden="true">YouTube에서 보기 ↗</span></span><span class="clip__info"><span class="clip__views">829<small>만 회</small></span><span class="clip__fmt">Shorts</span></span></a></div>
         </article>
       </div>
       <p class="cases__note">* 유튜브 채널 ‘알려드림’ 공개 데이터(2026년 11월) 기준입니다.</p>
     </div>
   </section>
 
-  <!-- 5. WORKS : 채널 밖 작업물 -->
+  <!-- 5. WORKS -->
   <section class="sec works" id="works">
     <div class="wrap">
       <header class="sh reveal">
-        <p class="sh__eye">Portfolio</p>
-        <h2 class="sh__tit">채널 밖에서도<br><span class="ac">같은 기준</span>으로 만듭니다.</h2>
-        <p class="sh__desc">모션그래픽, AI 광고 영상, SNS 배너, 이벤트 페이지까지 직접 만든 작업물입니다.</p>
+        <p class="eye">Works</p>
+        <h2 class="tit">채널 밖에서도<br><b><span class="hl">같은 기준</span>으로 만듭니다.</b></h2>
+        <p class="desc">모션그래픽, AI 광고 영상, SNS 배너, 이벤트 페이지까지 직접 만든 작업물입니다.</p>
       </header>
       <div class="tabs reveal" role="tablist" aria-label="작업물 분류">
         <button class="tab on" type="button" role="tab" aria-selected="true" data-tab="video">영상 · 모션그래픽</button>
@@ -749,26 +709,20 @@ html.lenis,html.lenis body{height:auto}
       </div>
 
       <div class="panel on" id="p-video" role="tabpanel">
-        <div class="vid-grid stagger">
-          <article class="vcard reveal">
-            <button class="vthumb" type="button" data-video="assets/idol-motion.mp4" aria-label="케이팝 데몬 헌터스 모션그래픽 재생" style="width:100%">
-              <img src="assets/idol-motion.jpg" alt="" loading="lazy">
-              <span class="play"><span></span></span>
-            </button>
+        <div class="vid-grid">
+          <article>
+            <button class="vthumb" type="button" data-video="assets/idol-motion.mp4" aria-label="케이팝 데몬 헌터스 모션그래픽 재생"><img src="assets/idol-motion.jpg" alt="" loading="lazy"><span class="play"><span></span></span></button>
             <div class="vbody">
-              <span class="tag">MOTION GRAPHIC · 1:08</span>
+              <span class="tag">Motion graphic · 1:08</span>
               <h3>케이팝 데몬 헌터스 키네틱 타이포</h3>
               <p>비트에 맞춰 가사가 튀어나오는 키네틱 타이포그래피입니다. 음악의 강약을 글자 크기, 컷, 컬러로 바꿨습니다.</p>
               <div class="chips"><span>키네틱 타이포</span><span>비트 싱크</span><span>컬러 그레이딩</span></div>
             </div>
           </article>
-          <article class="vcard reveal">
-            <button class="vthumb" type="button" data-video="assets/ai-ad.mp4" aria-label="AI 광고 영상 재생" style="width:100%">
-              <img src="assets/ai-ad.jpg" alt="" loading="lazy">
-              <span class="play"><span></span></span>
-            </button>
+          <article>
+            <button class="vthumb" type="button" data-video="assets/ai-ad.mp4" aria-label="AI 광고 영상 재생"><img src="assets/ai-ad.jpg" alt="" loading="lazy"><span class="play"><span></span></span></button>
             <div class="vbody">
-              <span class="tag">AI AD FILM · 0:20</span>
+              <span class="tag">AI ad film · 0:20</span>
               <h3>에브리타임 AI 광고 영상</h3>
               <p>생성형 AI로 장면을 만들고, 카피와 타이포 모션으로 20초 안에 제품까지 연결한 광고 영상입니다.</p>
               <div class="chips"><span>AI 영상 생성</span><span>광고 카피</span><span>타이포 모션</span></div>
@@ -778,104 +732,108 @@ html.lenis,html.lenis body{height:auto}
       </div>
 
       <div class="panel" id="p-banner" role="tabpanel">
-        <div class="series">
-          <div class="series-hd"><h3>AMOS PROFESSIONAL · 빅타이포 시리즈</h3><p>한 단어로 멈추게 하는 SNS 배너</p></div>
-          <div class="bn-grid">
-            <button class="bn" type="button" data-img="assets/banner/type-1.jpg"><img src="assets/banner/type-1.jpg" alt="AMOS 리페어 샴푸 PICK 배너" loading="lazy"></button>
-            <button class="bn" type="button" data-img="assets/banner/type-2.jpg"><img src="assets/banner/type-2.jpg" alt="AMOS 녹차실감 샴푸 SALE 배너" loading="lazy"></button>
-            <button class="bn" type="button" data-img="assets/banner/type-3.jpg"><img src="assets/banner/type-3.jpg" alt="AMOS 컬링 에센스 NEW 배너" loading="lazy"></button>
-            <button class="bn" type="button" data-img="assets/banner/type-4.jpg"><img src="assets/banner/type-4.jpg" alt="AMOS 퓨어스마트 샴푸 No.1 배너" loading="lazy"></button>
-            <button class="bn" type="button" data-img="assets/banner/type-5.jpg"><img src="assets/banner/type-5.jpg" alt="AMOS 장마대비 헤어 꿀템 배너" loading="lazy"></button>
-          </div>
+        <div class="series-hd"><h3>AMOS PROFESSIONAL · 빅타이포 시리즈</h3><p>한 단어로 멈추게 하는 SNS 배너</p></div>
+        <div class="bn-grid">
+          <button class="bn" type="button" data-img="assets/banner/type-1.jpg"><img src="assets/banner/type-1.jpg" alt="AMOS 리페어 샴푸 PICK 배너" loading="lazy"></button>
+          <button class="bn" type="button" data-img="assets/banner/type-2.jpg"><img src="assets/banner/type-2.jpg" alt="AMOS 녹차실감 샴푸 SALE 배너" loading="lazy"></button>
+          <button class="bn" type="button" data-img="assets/banner/type-3.jpg"><img src="assets/banner/type-3.jpg" alt="AMOS 컬링 에센스 NEW 배너" loading="lazy"></button>
+          <button class="bn" type="button" data-img="assets/banner/type-4.jpg"><img src="assets/banner/type-4.jpg" alt="AMOS 퓨어스마트 샴푸 No.1 배너" loading="lazy"></button>
+          <button class="bn" type="button" data-img="assets/banner/type-5.jpg"><img src="assets/banner/type-5.jpg" alt="AMOS 장마대비 헤어 꿀템 배너" loading="lazy"></button>
         </div>
       </div>
 
       <div class="panel" id="p-event" role="tabpanel">
         <div class="ev-grid">
-          <button class="ev" type="button" data-img="assets/event/sungsimdang.jpg"><span class="shot" style="display:block"><img src="assets/event/sungsimdang-thumb.jpg" alt="" loading="lazy"></span><h4>성심당</h4><p>발레리나 케이크 출시 이벤트</p></button>
-          <button class="ev" type="button" data-img="assets/event/chanel.jpg"><span class="shot" style="display:block"><img src="assets/event/chanel-thumb.jpg" alt="" loading="lazy"></span><h4>BLEU DE CHANEL</h4><p>샘플링 · 리뷰 이벤트</p></button>
-          <button class="ev" type="button" data-img="assets/event/gentlemonster.jpg"><span class="shot" style="display:block"><img src="assets/event/gentlemonster-thumb.jpg" alt="" loading="lazy"></span><h4>GENTLE MONSTER</h4><p>선글라스 사은품 이벤트</p></button>
-          <button class="ev" type="button" data-img="assets/event/clashroyale.jpg"><span class="shot" style="display:block"><img src="assets/event/clashroyale-thumb.jpg" alt="" loading="lazy"></span><h4>클래시 로얄</h4><p>9주년 시즌 이벤트</p></button>
+          <button class="ev" type="button" data-img="assets/event/sungsimdang.jpg"><span class="shot"><img src="assets/event/sungsimdang-thumb.jpg" alt="" loading="lazy"></span><h4>성심당</h4><p>발레리나 케이크 출시 이벤트</p></button>
+          <button class="ev" type="button" data-img="assets/event/chanel.jpg"><span class="shot"><img src="assets/event/chanel-thumb.jpg" alt="" loading="lazy"></span><h4>BLEU DE CHANEL</h4><p>샘플링 · 리뷰 이벤트</p></button>
+          <button class="ev" type="button" data-img="assets/event/gentlemonster.jpg"><span class="shot"><img src="assets/event/gentlemonster-thumb.jpg" alt="" loading="lazy"></span><h4>GENTLE MONSTER</h4><p>선글라스 사은품 이벤트</p></button>
+          <button class="ev" type="button" data-img="assets/event/clashroyale.jpg"><span class="shot"><img src="assets/event/clashroyale-thumb.jpg" alt="" loading="lazy"></span><h4>클래시 로얄</h4><p>9주년 시즌 이벤트</p></button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SCOPE : 범위 -->
-  <section class="scope" aria-label="작업 범위">
-    <div class="wrap"><h2 class="scope__tit reveal">이 공식, <span class="ac">장르</span>가 바뀌어도 통합니다.</h2></div>
-    <div class="marquee marquee--chips" data-speed="46">
-      <ul class="marquee__track">
-        <li>인물 탐구</li><li>랭킹 · N가지</li><li>작품 리뷰</li><li>쇼츠 · 릴스</li><li>모션그래픽</li><li>키네틱 타이포</li><li>AI 광고</li><li>SNS 배너</li><li>이벤트 페이지</li><li>썸네일</li><li>유튜브 원고</li><li>채널 기획</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 6. METHOD -->
-  <section class="sec method" id="method">
+  <!-- 6. SERVICES : 범위 -->
+  <section class="sec" aria-labelledby="svc-t">
     <div class="wrap">
-      <header class="sh reveal">
-        <p class="sh__eye">Method</p>
-        <h2 class="sh__tit">끝까지 보는 영상은 감이 아니라 <span class="ac">구조</span>입니다.<br>저는 편집 전에 세 가지를 먼저 정합니다.</h2>
-      </header>
-      <ol class="steps">
-        <li class="step reveal"><span class="step__num">1</span><div><p class="step__key">VIEW</p><h3 class="step__tit">첫 3초에 멈추게 합니다</h3><p class="step__desc">썸네일, 제목, 오프닝 3초를 한 세트로 설계합니다. 터진 영상을 분석해 될 주제만 남기고, 가장 궁금한 장면부터 보여줍니다.<br><b>누른 이유가 3초 안에 확인돼야 시청자가 남습니다.</b></p></div></li>
-        <li class="step reveal"><span class="step__num">2</span><div><p class="step__key">SCRIPT</p><h3 class="step__tit">다음이 궁금하게 원고와 컷을 엮습니다</h3><p class="step__desc">정보를 순서대로 나열하지 않습니다. 훅, 반전, 카운트다운까지 검증한 플롯 공식으로 원고를 쓰고, 자막·효과음·모션으로 리듬을 만듭니다.<br><b>지루한 3초는 자르고, 궁금한 3초는 늘립니다.</b></p></div></li>
-        <li class="step reveal"><span class="step__num">3</span><div><p class="step__key">LOOP</p><h3 class="step__tit">이탈 구간을 보고 다음 편을 고칩니다</h3><p class="step__desc">업로드 뒤 시청 지속률 그래프에서 시청자가 빠져나간 지점을 찾고, 그 원인을 다음 편에 반영합니다.<br><b>한 편이 끝나야 다음 편이 더 좋아집니다.</b></p></div></li>
+      <div class="svc-hd reveal">
+        <div><p class="eye">Scope</p><h2 class="tit" id="svc-t">이 공식,<br><b><span class="hl">장르</span>가 바뀌어도 통합니다.</b></h2></div>
+        <p>기획부터 원고, 편집, 모션, 디자인까지 한 사람이 처음부터 끝까지 맡을 수 있는 범위입니다.</p>
+      </div>
+      <ol class="svc reveal">
+        <li><span>(01)</span>인물 탐구</li><li><span>(02)</span>랭킹 · N가지</li><li><span>(03)</span>작품 리뷰</li>
+        <li><span>(04)</span>쇼츠 · 릴스</li><li><span>(05)</span>모션그래픽</li><li><span>(06)</span>키네틱 타이포</li>
+        <li><span>(07)</span>AI 광고</li><li><span>(08)</span>SNS 배너</li><li><span>(09)</span>이벤트 페이지</li>
+        <li><span>(10)</span>썸네일</li><li><span>(11)</span>유튜브 원고</li><li><span>(12)</span>채널 기획</li>
       </ol>
     </div>
   </section>
 
-  <!-- 7. WHO? -->
-  <section class="sec who" id="who">
+  <!-- 7. METHOD -->
+  <section class="sec method" id="method">
     <div class="wrap">
       <header class="sh reveal">
-        <p class="sh__eye">Who?</p>
-        <h2 class="sh__tit">제가 할 수 있는 일은 명확합니다.<br><span class="ac">어떤 팀</span>의 담당자이신가요?</h2>
+        <p class="eye">Method</p>
+        <h2 class="tit">끝까지 보는 영상은 감이 아니라 <b><span class="hl">구조</span></b>입니다.<br>저는 편집 전에 세 가지를 먼저 정합니다.</h2>
       </header>
-      <div class="who__list">
-        <article class="who-card reveal">
-          <div><p class="who-card__tag">영상 · 모션</p><h3 class="who-card__q">영상 편집팀 <br>담당자이신가요?</h3></div>
-          <div class="who-card__body">
-            <p class="who-card__lead">원본만 주시면, 끝까지 보게 만들어 드립니다.</p>
+      <ol>
+        <li class="mt reveal"><p class="mt__k"><span>(01)</span><em>V</em>iew</p><div><h3>첫 3초에 멈추게 합니다</h3><p>썸네일, 제목, 오프닝 3초를 한 세트로 설계합니다. 터진 영상을 분석해 될 주제만 남기고, 가장 궁금한 장면부터 보여줍니다.<b>누른 이유가 3초 안에 확인돼야 시청자가 남습니다.</b></p></div></li>
+        <li class="mt reveal"><p class="mt__k"><span>(02)</span><em>S</em>cript</p><div><h3>다음이 궁금하게 원고와 컷을 엮습니다</h3><p>정보를 순서대로 나열하지 않습니다. 훅, 반전, 카운트다운까지 검증한 플롯 공식으로 원고를 쓰고, 자막·효과음·모션으로 리듬을 만듭니다.<b>지루한 3초는 자르고, 궁금한 3초는 늘립니다.</b></p></div></li>
+        <li class="mt reveal"><p class="mt__k"><span>(03)</span><em>L</em>oop</p><div><h3>이탈 구간을 보고 다음 편을 고칩니다</h3><p>업로드 뒤 시청 지속률 그래프에서 시청자가 빠져나간 지점을 찾고, 그 원인을 다음 편에 반영합니다.<b>한 편이 끝나야 다음 편이 더 좋아집니다.</b></p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 8. WHO? -->
+  <section class="sec" id="who">
+    <div class="wrap narrow">
+      <header class="sh reveal">
+        <p class="eye">Who?</p>
+        <h2 class="tit">제가 할 수 있는 일은 명확합니다.<br><b><span class="hl">어떤 팀</span>의 담당자이신가요?</b></h2>
+      </header>
+      <div>
+        <article class="who-row reveal">
+          <div><p class="who-row__tag">Video · Motion</p><h3 class="who-row__q"><b>영상 편집팀</b><br>담당자이신가요?</h3></div>
+          <div class="who-row__body">
+            <p class="who-row__lead">원본만 주시면, 끝까지 보게 만들어 드립니다.</p>
             <p>롱폼 컷 편집부터 숏츠 재가공, 자막·효과음·모션그래픽까지. 매주 2편을 같은 품질로 내 온 속도로 팀의 업로드 일정을 지킵니다.</p>
-            <ul class="who-card__pts"><li>롱폼 · 숏츠 편집</li><li>모션그래픽 · 키네틱 타이포</li><li>AI 영상 소재 제작</li></ul>
-            <div class="btns"><a class="btn btn--line" href="#works" data-go="video">영상 작업물 보기</a><a class="btn" href="#contact">연락하기</a></div>
+            <ul class="pts"><li>롱폼 · 숏츠 편집</li><li>모션그래픽 · 키네틱 타이포</li><li>AI 영상 소재 제작</li></ul>
+            <div class="btns"><a class="btn" href="#works" data-go="video">영상 작업물 보기</a><a class="btn btn--fill" href="#contact">연락하기</a></div>
           </div>
         </article>
-        <article class="who-card reveal">
-          <div><p class="who-card__tag">콘텐츠 기획</p><h3 class="who-card__q">콘텐츠 기획팀 <br>담당자이신가요?</h3></div>
-          <div class="who-card__body">
-            <p class="who-card__lead">조회수는 기획 단계에서 대부분 결정됩니다.</p>
+        <article class="who-row reveal">
+          <div><p class="who-row__tag">Planning</p><h3 class="who-row__q"><b>콘텐츠 기획팀</b><br>담당자이신가요?</h3></div>
+          <div class="who-row__body">
+            <p class="who-row__lead">조회수는 기획 단계에서 대부분 결정됩니다.</p>
             <p>아웃라이어 분석으로 주제를 고르고, 제목·썸네일을 먼저 정하고, 플롯 공식으로 원고를 씁니다. 14.6만 채널을 그렇게 키웠습니다.</p>
-            <ul class="who-card__pts"><li>주제 발굴 · 아웃라이어 분석</li><li>제목 · 썸네일 패키징</li><li>롱폼 · 숏츠 원고</li></ul>
-            <div class="btns"><a class="btn btn--line" href="#result">채널 성과 보기</a><a class="btn" href="#contact">연락하기</a></div>
+            <ul class="pts"><li>주제 발굴 · 아웃라이어 분석</li><li>제목 · 썸네일 패키징</li><li>롱폼 · 숏츠 원고</li></ul>
+            <div class="btns"><a class="btn" href="#result">채널 성과 보기</a><a class="btn btn--fill" href="#contact">연락하기</a></div>
           </div>
         </article>
-        <article class="who-card reveal">
-          <div><p class="who-card__tag">디자인</p><h3 class="who-card__q">디자인팀 <br>담당자이신가요?</h3></div>
-          <div class="who-card__body">
-            <p class="who-card__lead">멈추게 하는 디자인은 카피에서 시작합니다.</p>
+        <article class="who-row reveal">
+          <div><p class="who-row__tag">Design</p><h3 class="who-row__q"><b>디자인팀</b><br>담당자이신가요?</h3></div>
+          <div class="who-row__body">
+            <p class="who-row__lead">멈추게 하는 디자인은 카피에서 시작합니다.</p>
             <p>SNS 배너, 이벤트 페이지, 썸네일까지. 한 단어로 시선을 잡는 빅타이포부터 질문형 카피로 설득하는 레이아웃까지 직접 만듭니다.</p>
-            <ul class="who-card__pts"><li>SNS · 프로모션 배너</li><li>이벤트 · 상세 페이지</li><li>유튜브 썸네일</li></ul>
-            <div class="btns"><a class="btn btn--line" href="#works" data-go="banner">디자인 작업물 보기</a><a class="btn" href="#contact">연락하기</a></div>
+            <ul class="pts"><li>SNS · 프로모션 배너</li><li>이벤트 · 상세 페이지</li><li>유튜브 썸네일</li></ul>
+            <div class="btns"><a class="btn" href="#works" data-go="banner">디자인 작업물 보기</a><a class="btn btn--fill" href="#contact">연락하기</a></div>
           </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- 8. WHY? -->
-  <section class="sec why" id="why">
+  <!-- 9. WHY? -->
+  <section class="sec" id="why" style="padding-top:0">
     <div class="wrap narrow">
       <header class="sh reveal">
-        <p class="sh__eye">Why?</p>
-        <h2 class="sh__tit">왜 ‘편집만 하는 사람’이 아니라<br><span class="ac">‘기획하는 편집자’</span>인가요?</h2>
+        <p class="eye">Why?</p>
+        <h2 class="tit">왜 ‘편집만 하는 사람’이 아니라<br><b><span class="hl">‘기획하는 편집자’</span>인가요?</b></h2>
       </header>
       <div class="why__body">
         <p class="reveal">편집만 하는 사람은 받은 원본을 이어 붙입니다.<br>컷은 깔끔한데, 이상하게 끝까지 보게 되지는 않죠.</p>
         <p class="reveal"><b>기획하는 편집자는 조회수를 설계합니다.</b></p>
-        <p class="reveal">썸네일을 누른 이유가 오프닝에서 바로 확인되는지,<br>어느 구간에서 시청자가 나가는지. 영상마다 같은 질문을 던집니다.</p>
+        <p class="reveal">썸네일을 누른 이유가 오프닝에서 바로 확인되는지,<br class="pc">어느 구간에서 시청자가 나가는지. 영상마다 같은 질문을 던집니다.</p>
       </div>
       <div class="vs reveal">
         <div class="vs__col"><p class="vs__h">일반적인 편집자</p><ul><li>받은 원본 그대로 컷 편집</li><li>썸네일 · 제목은 다른 사람이</li><li>납품하면 끝</li><li>디자인은 디자이너에게</li></ul></div>
@@ -884,45 +842,45 @@ html.lenis,html.lenis body{height:auto}
     </div>
   </section>
 
-  <!-- 9. PRINCIPLE -->
-  <section class="sec principle" id="principle">
+  <!-- 10. PRINCIPLE -->
+  <section class="sec" id="principle" style="padding-top:0">
     <div class="wrap narrow">
-      <header class="sh reveal"><p class="sh__eye">Principle</p><h2 class="sh__tit">일할 때 지키는 원칙</h2></header>
+      <header class="sh reveal"><p class="eye">Principle</p><h2 class="tit"><b>일할 때 지키는 원칙</b></h2></header>
       <ol class="prin">
-        <li class="reveal"><p class="prin__n">첫째,</p><div><h3>‘느낌’이 아니라 숫자로 말합니다.</h3><p>조회수, 클릭률, 시청 지속 시간으로 판단하고 다음 영상에 바로 반영합니다.</p></div></li>
-        <li class="reveal"><p class="prin__n">둘째,</p><div><h3>마감은 약속입니다.</h3><p>유튜브에서는 업로드 요일이 곧 신뢰입니다. 매주 금·토 정해진 시간에 올려 왔고, 일정이 밀릴 것 같으면 먼저 말합니다.</p></div></li>
-        <li class="reveal"><p class="prin__n">셋째,</p><div><h3>피드백은 다음 버전으로 답합니다.</h3><p>수정 요청은 변명 대신 결과물로 돌려드립니다. 같은 피드백은 두 번 받지 않습니다.</p></div></li>
+        <li class="reveal"><p class="prin__n">First,</p><div><h3>‘느낌’이 아니라 숫자로 말합니다.</h3><p>조회수, 클릭률, 시청 지속 시간으로 판단하고 다음 영상에 바로 반영합니다.</p></div></li>
+        <li class="reveal"><p class="prin__n">Second,</p><div><h3>마감은 약속입니다.</h3><p>유튜브에서는 업로드 요일이 곧 신뢰입니다. 매주 금·토 정해진 시간에 올려 왔고, 일정이 밀릴 것 같으면 먼저 말합니다.</p></div></li>
+        <li class="reveal"><p class="prin__n">Third,</p><div><h3>피드백은 다음 버전으로 답합니다.</h3><p>수정 요청은 변명 대신 결과물로 돌려드립니다. 같은 피드백은 두 번 받지 않습니다.</p></div></li>
       </ol>
     </div>
   </section>
 
-  <!-- 10. TOOLS -->
+  <!-- 11. TOOLS -->
   <section class="tools-sec" aria-label="사용 툴">
     <div class="wrap">
-      <header class="sh reveal"><p class="sh__eye">Tools</p><h2 class="sh__tit">이 도구들로 만듭니다.</h2></header>
-      <div class="tools stagger">
-        <div class="tool reveal"><i style="background:#00005B;color:#9999FF">Pr</i><b>Premiere Pro</b><p>롱폼 · 숏츠 컷 편집, 자막</p></div>
-        <div class="tool reveal"><i style="background:#00005B;color:#D291FF">Ae</i><b>After Effects</b><p>모션그래픽, 키네틱 타이포</p></div>
-        <div class="tool reveal"><i style="background:#001E36;color:#31A8FF">Ps</i><b>Photoshop</b><p>썸네일, 배너, 이벤트 페이지</p></div>
-        <div class="tool reveal"><i style="background:#330000;color:#FF9A00">Ai</i><b>Illustrator</b><p>타이포 · 그래픽 요소</p></div>
+      <header class="sh reveal"><p class="eye">Tools</p><h2 class="tit"><b>이 도구들로 만듭니다.</b></h2></header>
+      <div class="tools reveal">
+        <div class="tool"><i style="background:#00005B;color:#9999FF">Pr</i><b>Premiere Pro</b><p>롱폼 · 숏츠 컷 편집, 자막</p></div>
+        <div class="tool"><i style="background:#00005B;color:#D291FF">Ae</i><b>After Effects</b><p>모션그래픽, 키네틱 타이포</p></div>
+        <div class="tool"><i style="background:#001E36;color:#31A8FF">Ps</i><b>Photoshop</b><p>썸네일, 배너, 이벤트 페이지</p></div>
+        <div class="tool"><i style="background:#330000;color:#FF9A00">Ai</i><b>Illustrator</b><p>타이포 · 그래픽 요소</p></div>
       </div>
-      <div class="ai-tools stagger">
-        <div class="ai-tool reveal"><i style="background:#10A37F">GPT</i><b>ChatGPT</b></div>
-        <div class="ai-tool reveal"><i style="background:#000">Cx</i><b>Codex</b></div>
-        <div class="ai-tool reveal"><i style="background:#000">Gk</i><b>Grok</b></div>
-        <div class="ai-tool reveal"><i style="background:#1A1A1A;color:#9AA4B2">GB</i><b>Grok Bot</b></div>
-        <div class="ai-tool reveal"><i style="background:#D97757">Cl</i><b>Claude</b></div>
-        <div class="ai-tool reveal"><i style="background:#1F1E1D;color:#D97757">CC</i><b>Claude Code</b></div>
-        <div class="ai-tool reveal"><i style="background:#0F0F0F">Cu</i><b>Cursor</b></div>
+      <div class="ai-tools reveal">
+        <div class="ai-tool"><i style="background:#10A37F">GPT</i><b>ChatGPT</b></div>
+        <div class="ai-tool"><i style="background:#000">Cx</i><b>Codex</b></div>
+        <div class="ai-tool"><i style="background:#000">Gk</i><b>Grok</b></div>
+        <div class="ai-tool"><i style="background:#1A1A1A;color:#9AA4B2">GB</i><b>Grok Bot</b></div>
+        <div class="ai-tool"><i style="background:#D97757">Cl</i><b>Claude</b></div>
+        <div class="ai-tool"><i style="background:#1F1E1D;color:#D97757">CC</i><b>Claude Code</b></div>
+        <div class="ai-tool"><i style="background:#0F0F0F">Cu</i><b>Cursor</b></div>
       </div>
     </div>
   </section>
 
-  <!-- 11. Q&A -->
-  <section class="sec faq-sec" id="faq">
-    <div class="wrap">
-      <header class="sh reveal"><p class="sh__eye">Q&amp;A</p><h2 class="sh__tit">궁금한 점이 있으신가요?</h2></header>
-      <div class="faq-list reveal">
+  <!-- 12. Q&A -->
+  <section class="sec" id="faq" style="padding-top:0">
+    <div class="wrap faq-wrap">
+      <header class="sh reveal"><p class="eye">Q&amp;A</p><h2 class="tit">궁금한 점이<br><b>있으신가요?</b></h2></header>
+      <div class="reveal">
         <div class="faq"><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa1" id="fq1">영상 한 편을 만드는 데 얼마나 걸리나요?<span class="faq__ico" aria-hidden="true"></span></button><div class="faq__a" id="fa1" role="region" aria-labelledby="fq1"><div><p>5~8분 롱폼 기준으로 기획·원고·편집·썸네일까지 혼자 매주 2편을 만들고 있습니다. 편집만 맡으면 그보다 훨씬 빠르게 낼 수 있습니다.</p></div></div></div>
         <div class="faq"><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa2" id="fq2">입사하면 채널 운영은 어떻게 하나요?<span class="faq__ico" aria-hidden="true"></span></button><div class="faq__a" id="fa2" role="region" aria-labelledby="fq2"><div><p>회사 업무가 우선입니다. 채널은 업무 시간 밖에서만 운영하고, 필요하면 업로드 주기를 줄이겠습니다. 회사와 겹치거나 경쟁이 되는 활동은 하지 않습니다. 채널을 키우며 얻은 기획·분석 노하우는 회사 콘텐츠에 그대로 쓰겠습니다.</p></div></div></div>
         <div class="faq"><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa3" id="fq3">언제부터 출근할 수 있나요?<span class="faq__ico" aria-hidden="true"></span></button><div class="faq__a" id="fa3" role="region" aria-labelledby="fq3"><div><p>합격 통보를 받으면 바로 출근할 수 있습니다. 정확한 날짜는 회사 일정에 맞춰 조율하겠습니다.</p></div></div></div>
@@ -932,33 +890,40 @@ html.lenis,html.lenis body{height:auto}
     </div>
   </section>
 
-  <!-- 12. CONTACT : 부드러운 CTA -->
-  <section class="contact dark" id="contact">
+  <!-- BAND -->
+  <div class="band marquee" data-speed="70" aria-hidden="true">
+    <ul class="marquee__track"><li>Keep <em>watching</em></li><li>till the <em>end</em></li><li>Keep <em>watching</em></li><li>till the <em>end</em></li></ul>
+  </div>
+
+  <!-- 13. CONTACT -->
+  <section class="ct" id="contact">
     <div class="wrap">
-      <p class="sh__eye reveal">Contact</p>
-      <h2 class="contact__tit reveal">급할 것 없습니다.<br><span class="ac">영상 한 편</span>만 끝까지 보세요.</h2>
-      <p class="contact__desc reveal">그게 가장 확실한 자기소개서입니다.<br>다 보셨는데도 같이 일하고 싶으시다면, 그때 연락 주세요.</p>
-      <div class="btns reveal">
-        <a class="btn btn--white" href="mailto:dreamddal@naver.com">dreamddal@naver.com</a>
-        <a class="btn btn--ghost" href="tel:010-5223-9992">010-5223-9992</a>
+      <p class="ct__word reveal">Cont<em>a</em>ct</p>
+      <div class="ct__grid">
+        <div class="reveal">
+          <h2 class="ct__tit">급할 것 없습니다.<br><b>영상 한 편만 끝까지 보세요.</b></h2>
+          <p class="ct__desc">그게 가장 확실한 자기소개서입니다.<br class="pc"> 다 보셨는데도 같이 일하고 싶으시다면, 그때 연락 주세요.</p>
+          <div class="btns">
+            <a class="btn btn--fill" href="mailto:dreamddal@naver.com">dreamddal@naver.com</a>
+            <a class="btn" href="tel:010-5223-9992">010-5223-9992</a>
+          </div>
+        </div>
+        <ul class="ct__info reveal">
+          <li>이름<b>임재욱</b></li>
+          <li>회신<b>24시간 이내</b></li>
+          <li>채널<b><a class="ul" href="https://www.youtube.com/@ddal" target="_blank" rel="noopener">유튜브 ‘알려드림’ ↗</a></b></li>
+        </ul>
       </div>
-      <ul class="contact__info reveal">
-        <li>이름<b>임재욱</b></li>
-        <li>회신<b>24시간 이내</b></li>
-        <li>채널<b><a href="https://www.youtube.com/@ddal" target="_blank" rel="noopener">유튜브 ‘알려드림’ ↗</a></b></li>
-      </ul>
     </div>
   </section>
 </main>
 
 <footer class="ft">
   <div class="wrap">
-    <a class="logo" href="#top">임재욱<span class="logo__dot" aria-hidden="true"></span></a>
+    <a class="logo" href="#top">임재욱<i aria-hidden="true"></i></a>
     <span>영상편집 · 모션그래픽 · 콘텐츠 기획 · 디자인 &nbsp;|&nbsp; © 2026 임재욱</span>
   </div>
 </footer>
-
-<a class="fab" href="#contact" id="fab"><span class="fab__dot" aria-hidden="true"></span>채용 문의</a>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="작업물 크게 보기" data-lenis-prevent><button class="lb-x" id="lbx" type="button" aria-label="닫기">×</button><div id="lbc"></div></div>
 
@@ -969,7 +934,7 @@ html.lenis,html.lenis body{height:auto}
   const root = document.documentElement;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const hero = document.querySelector('.hero');
-  hero.querySelectorAll('.hero__strip li').forEach((li, i) => { li.style.transitionDelay = (0.25 + (i % 11) * 0.07) + 's'; });
+  hero.querySelectorAll('.fl button').forEach((b, i) => { b.style.transitionDelay = (0.2 + i * 0.07) + 's'; });
   const ready = () => hero.classList.add('is-ready');
 
   let lenis = null;
@@ -978,17 +943,17 @@ html.lenis,html.lenis body{height:auto}
     window.vkLenis = lenis;
     const loop = (t) => { lenis.raf(t); requestAnimationFrame(loop); };
     requestAnimationFrame(loop);
-    document.addEventListener('click', (e) => {
-      const a = e.target.closest('a[href^="#"]');
-      if (!a) return;
-      const hash = a.getAttribute('href');
-      const target = hash.length > 1 && document.querySelector(hash);
-      if (!target) return;
-      e.preventDefault();
-      const hd = document.getElementById('hd');
-      lenis.scrollTo(target, { offset: hash === '#top' ? 0 : -((hd && hd.offsetHeight) || 0) + 1, duration: 1.4 });
-    });
   }
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    const hash = a.getAttribute('href');
+    const target = hash.length > 1 && document.querySelector(hash);
+    if (!target) return;
+    e.preventDefault();
+    const y = hash === '#top' ? 0 : target.getBoundingClientRect().top + scrollY - (hash === '#proof' ? 0 : 60);
+    if (lenis) lenis.scrollTo(y, { duration: 1.4 }); else scrollTo({ top: y, behavior: 'smooth' });
+  });
 
   if (!root.classList.contains('is-intro')) { requestAnimationFrame(ready); return; }
 
@@ -1021,7 +986,6 @@ html.lenis,html.lenis body{height:auto}
     if (p < 1) raf = requestAnimationFrame(step);
   };
   raf = requestAnimationFrame(step);
-  // 0.2초마다 단어를 바로 바꿈 → 로딩이 끝날 때 '임재욱.'에서 멈춤
   const flipImg = document.getElementById('preFlip');
   const FLIPS = ['assets/banner/type-1.jpg', 'assets/event/sungsimdang-thumb.jpg', 'assets/idol-motion.jpg', 'assets/banner/type-3.jpg', 'assets/event/chanel-thumb.jpg', 'assets/banner/type-2.jpg', 'assets/ai-ad.jpg', 'assets/event/gentlemonster-thumb.jpg', 'assets/banner/type-4.jpg', 'assets/event/clashroyale-thumb.jpg', 'assets/banner/type-5.jpg'];
   FLIPS.forEach((src) => { const im = new Image(); im.src = src; });
@@ -1032,6 +996,7 @@ html.lenis,html.lenis body{height:auto}
     FLIPS.forEach((src, i) => timers.push(setTimeout(() => { flipImg.src = src; }, i * 95)));
     timers.push(setTimeout(finish, FLIPS.length * 95 + 180));
   };
+  // 0.2초마다 단어를 바로 바꿈 → 로딩이 끝날 때 '임재욱.'에서 멈춤
   const TICK = 200, LAST = WORDS.length - 1;
   const ticks = Math.floor(DUR / TICK);
   for (let k = 1; k <= ticks; k++) {
@@ -1046,6 +1011,59 @@ html.lenis,html.lenis body{height:auto}
   setTimeout(() => SKIP.forEach((ev) => addEventListener(ev, finish, { passive: true })), 500);
 })();
 
+/* ===== hero: 떠다니는 작업물 → 스크롤하면 라임 원이 퍼지고 글자 교체 ===== */
+(() => {
+  const hero = document.querySelector('.hero');
+  const grad = hero.querySelector('.hero__grad');
+  const cards = [...hero.querySelectorAll('.fl')].map((el, i) => ({ el, x: +el.dataset.x / 100, y: +el.dataset.y / 100, r: +el.dataset.r, z: +el.dataset.z, ph: i * 1.7 }));
+  const wa = hero.querySelector('.hw--a'), wb = hero.querySelector('.hw--b');
+  const ca = hero.querySelector('.hc--a'), cb = hero.querySelector('.hc--b');
+  const cue = hero.querySelector('.hero__cue'), label = hero.querySelector('.hero__label');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+  const sm = (p, a, b) => { const t = clamp((p - a) / (b - a)); return t * t * (3 - 2 * t); };
+  let mx = 0, my = 0, tx = 0, ty = 0;
+  addEventListener('pointermove', (e) => { tx = e.clientX / innerWidth - .5; ty = e.clientY / innerHeight - .5; }, { passive: true });
+  const frame = (t) => {
+    requestAnimationFrame(frame);
+    const rect = hero.getBoundingClientRect();
+    if (rect.bottom < -50) return;
+    const W = innerWidth, H = innerHeight;
+    const p = clamp(-rect.top / Math.max(1, rect.height - H));
+    mx += (tx - mx) * .06; my += (ty - my) * .06;
+    const g = sm(p, .14, .56);
+    grad.style.clipPath = `circle(${(g * Math.hypot(W, H) * .56).toFixed(1)}px at 50% 50%)`;
+    const out = sm(p, .1, .62);
+    const fade = 1 - sm(p, .42, .7);
+    const s = t / 1000;
+    for (const c of cards) {
+      const cx = c.x * W, cy = c.y * H;
+      const vx = cx - W / 2, vy = cy - H / 2;
+      const bob = reduce ? 0 : Math.sin(s * .9 + c.ph) * 9 * c.z;
+      const sway = reduce ? 0 : Math.cos(s * .7 + c.ph) * 5 * c.z;
+      const X = cx + vx * out * .8 * c.z + mx * 30 * c.z + sway;
+      const Y = cy + vy * out * .8 * c.z - out * H * .12 * c.z + my * 22 * c.z + bob;
+      c.el.style.transform = `translate3d(${X.toFixed(1)}px,${Y.toFixed(1)}px,0) translate(-50%,-50%) rotate(${(c.r * (1 + out * 1.4)).toFixed(2)}deg) scale(${(1 - out * .18).toFixed(3)})`;
+      c.el.style.opacity = fade.toFixed(3);
+      c.el.style.pointerEvents = fade < .3 ? 'none' : '';
+    }
+    const a = sm(p, .2, .42), b = sm(p, .4, .62);
+    wa.style.opacity = (1 - a).toFixed(3);
+    wa.style.transform = `translateY(${(-a * 40).toFixed(1)}px)`;
+    ca.style.transform = `translate(-50%,${(-a * 30).toFixed(1)}px)`;
+    if (hero.classList.contains('is-ready')) ca.style.opacity = (1 - a).toFixed(3);
+    wb.style.opacity = b.toFixed(3);
+    wb.style.transform = `translateY(${((1 - b) * 40).toFixed(1)}px) scale(${(.94 + b * .06).toFixed(3)})`;
+    const bc = sm(p, .5, .7);
+    cb.style.opacity = bc.toFixed(3);
+    cb.style.transform = `translate(-50%,${((1 - bc) * 24).toFixed(1)}px)`;
+    cb.classList.toggle('on', bc > .5);
+    cue.style.opacity = (1 - sm(p, 0, .08)).toFixed(3);
+    label.style.opacity = (1 - sm(p, .05, .2)).toFixed(3);
+  };
+  requestAnimationFrame(frame);
+})();
+
 /* ===== interactions ===== */
 (() => {
   const root = document.documentElement;
@@ -1054,32 +1072,33 @@ html.lenis,html.lenis body{height:auto}
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* header · progress · fab */
-  const hd = $('#hd'), bar = $('#progress'), hero = $('.hero'), fab = $('#fab'), contact = $('#contact');
+  /* header solid + record 패럴랙스 */
+  const hd = $('#hd'), hero = $('.hero'), rcs = $$('.rc');
   let ticking = false;
   const update = () => {
-    const y = scrollY, max = root.scrollHeight - innerHeight;
-    hd.classList.toggle('is-solid', y > hero.offsetHeight - hd.offsetHeight);
-    bar.style.transform = `scaleX(${max > 0 ? Math.min(1, y / max) : 0})`;
-    const ct = contact.getBoundingClientRect().top;
-    fab.classList.toggle('is-show', y > innerHeight * .8 && ct > innerHeight * .6);
+    hd.classList.toggle('is-solid', scrollY > hero.offsetHeight - innerHeight * .5);
+    if (!reduce) rcs.forEach((el) => {
+      const r = el.parentElement.getBoundingClientRect();
+      const d = (r.top + r.height / 2) - innerHeight / 2;
+      el.style.setProperty('--ty', (d * +el.dataset.sp).toFixed(1) + 'px');
+    });
     ticking = false;
   };
   addEventListener('scroll', () => { if (!ticking) { requestAnimationFrame(update); ticking = true; } }, { passive: true });
   addEventListener('resize', update); update();
 
-  /* mobile menu */
-  const menuBtn = $('.hd__menu');
+  /* menu */
+  const menuBtn = $('.menu'), nav = $('#nav');
   const setMenu = (open) => {
     hd.classList.toggle('is-open', open);
+    nav.classList.toggle('on', open);
     menuBtn.setAttribute('aria-expanded', String(open));
     menuBtn.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
     document.body.classList.toggle('lock', open);
     if (window.vkLenis) open ? window.vkLenis.stop() : window.vkLenis.start();
   };
-  menuBtn.addEventListener('click', () => setMenu(!hd.classList.contains('is-open')));
-  $$('.gnb a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
-  matchMedia('(min-width: 861px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
+  menuBtn.addEventListener('click', () => setMenu(!nav.classList.contains('on')));
+  $$('.nav a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
 
   /* clip cards (채널 데이터) */
   const clipData = $('#clips');
@@ -1096,11 +1115,11 @@ html.lenis,html.lenis body{height:auto}
       track.innerHTML = (data[key] || []).map((row, i) => {
         if (key === 'shorts') {
           const [id, v, thumb, r] = row;
-          return `<li><a class="clip clip--short t${(i % 8) + 1}" href="https://www.youtube.com/shorts/${id}" target="_blank" rel="noopener" aria-label="숏츠 조회수 ${pad(r)}위, ${v} 회 (유튜브에서 열기)"><span class="clip__media">${img(yt(id, thumb), yt(id, 'hqdefault'))}<span class="clip__rank">TOP ${pad(r)}</span>${go}</span><span class="clip__info">${views(v)}<span class="clip__fmt">Shorts</span></span></a></li>`;
+          return `<li><a class="clip clip--short" href="https://www.youtube.com/shorts/${id}" target="_blank" rel="noopener" aria-label="숏츠 조회수 ${pad(r)}위, ${v} 회 (유튜브에서 열기)"><span class="clip__media">${img(yt(id, thumb), yt(id, 'hqdefault'))}<span class="clip__rank">TOP ${pad(r)}</span>${go}</span><span class="clip__info">${views(v)}<span class="clip__fmt">Shorts</span></span></a></li>`;
         }
         const [id, v, dur, age, fmt, r] = row;
         const rank = pad(r || from + i);
-        return `<li><a class="clip t${((from + i - 1) % 8) + 1}" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener" aria-label="롱폼 조회수 ${rank}위, ${v} 회, 길이 ${dur} (유튜브에서 열기)"><span class="clip__media">${img(yt(id, 'sddefault'), yt(id, 'hqdefault'))}<span class="clip__rank">TOP ${rank}</span><span class="clip__dur">${dur}</span>${go}</span><span class="clip__info">${views(v)}<span class="clip__fmt">${FORMAT[fmt] || '롱폼'}</span></span></a></li>`;
+        return `<li><a class="clip" href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener" aria-label="롱폼 조회수 ${rank}위, ${v} 회, 길이 ${dur} (유튜브에서 열기)"><span class="clip__media">${img(yt(id, 'sddefault'), yt(id, 'hqdefault'))}<span class="clip__rank">TOP ${rank}</span><span class="clip__dur">${dur}</span>${go}</span><span class="clip__info">${views(v)}<span class="clip__fmt">${FORMAT[fmt] || '롱폼'}</span></span></a></li>`;
       }).join('');
     });
   }
@@ -1123,52 +1142,23 @@ html.lenis,html.lenis body{height:auto}
     requestAnimationFrame(tick);
   };
 
-  /* reveal (stagger 지연 포함) + 백업 체크 */
-  $$('.stagger').forEach((g) => $$(':scope > .reveal', g).forEach((el, i) => { el.style.transitionDelay = `${i * 90}ms`; }));
+  /* reveal + 백업 체크 */
   const show = (el) => { if (el.classList.contains('is-in')) return; el.classList.add('is-in'); $$('[data-count]', el).forEach(countUp); };
-  if (reduce || !('IntersectionObserver' in window)) { $$('.reveal').forEach(show); }
+  const targets = [...$$('.reveal'), $('.rec__pill')];
+  if (reduce || !('IntersectionObserver' in window)) { targets.forEach(show); }
   else {
     $$('[data-count]').forEach((el) => { el.textContent = fmt(0, +(el.dataset.decimals || 0)); });
     const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: .12 });
-    $$('.reveal').forEach((el) => io.observe(el));
-    const sweep = () => $$('.reveal:not(.is-in)').forEach((el) => { const r = el.getBoundingClientRect(); if (r.top < innerHeight * .92 && r.bottom > 0 && el.offsetParent !== null) show(el); });
+    targets.forEach((el) => io.observe(el));
+    const sweep = () => targets.forEach((el) => { if (el.classList.contains('is-in')) return; const r = el.getBoundingClientRect(); if (r.top < innerHeight * .92 && r.bottom > 0 && el.offsetParent !== null) show(el); });
     let q = 0; addEventListener('scroll', () => { if (!q) q = requestAnimationFrame(() => { q = 0; sweep(); }); }, { passive: true });
     addEventListener('load', sweep);
   }
-
-  /* 단어별로 밝아지는 문단 */
-  $$('[data-words]').forEach((el) => {
-    const split = (node) => [...node.childNodes].forEach((n) => {
-      if (n.nodeType === 3) {
-        const frag = document.createDocumentFragment();
-        n.textContent.split(/(\s+)/).forEach((part) => {
-          if (!part) return;
-          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
-          const s = document.createElement('span'); s.className = 'w'; s.textContent = part; frag.appendChild(s);
-        });
-        n.replaceWith(frag);
-      } else if (n.nodeType === 1) split(n);
-    });
-    split(el);
-    const words = $$('.w', el);
-    if (reduce) { words.forEach((w) => w.classList.add('on')); return; }
-    let queued = false;
-    const paint = () => {
-      queued = false;
-      const r = el.getBoundingClientRect(), start = innerHeight * .88, end = innerHeight * .38;
-      const p = Math.min(1, Math.max(0, (start - r.top) / (r.height + start - end)));
-      const lit = Math.round(p * words.length);
-      words.forEach((w, i) => w.classList.toggle('on', i < lit));
-    };
-    addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(paint); } }, { passive: true });
-    addEventListener('resize', paint); paint();
-  });
 
   /* tabs */
   const showTab = (k) => {
     $$('.tab').forEach((t) => { const on = t.dataset.tab === k; t.classList.toggle('on', on); t.setAttribute('aria-selected', String(on)); });
     $$('.panel').forEach((p) => p.classList.toggle('on', p.id === 'p-' + k));
-    $$('#p-' + k + ' .reveal').forEach(show);
   };
   $$('.tab').forEach((t) => t.addEventListener('click', () => showTab(t.dataset.tab)));
   $$('[data-go]').forEach((a) => a.addEventListener('click', () => showTab(a.dataset.go)));
