@@ -332,6 +332,18 @@ a.clip:hover .clip__go,a.clip:focus-visible .clip__go{opacity:1;transform:transl
 .tool b{display:block;font-size:21px;letter-spacing:-.02em}
 .tool p{margin-top:6px;font-size:15px;color:rgba(255,255,255,.75)}
 
+.ai{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:48px;align-items:center;margin-top:16px;padding:44px 48px;border-radius:var(--r-lg);background:rgba(11,15,26,.28);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.ai__eye{font-size:14px;font-weight:800;letter-spacing:.14em;color:rgba(255,255,255,.7)}
+.ai__tit{margin-top:8px;font-size:28px;line-height:1.4;font-weight:700;letter-spacing:-.03em}
+.ai__desc{margin-top:14px;font-size:16px;color:rgba(255,255,255,.78)}
+.ai__list{display:flex;flex-wrap:wrap;gap:10px}
+.ai__list li{display:flex;flex-direction:column;padding:14px 18px;border-radius:14px;background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);transition:background .25s,transform .25s var(--ease)}
+.ai__list li:hover{background:rgba(255,255,255,.18);transform:translateY(-3px)}
+.ai__list b{font-size:17px;letter-spacing:-.02em}
+.ai__list span{font-size:13px;color:rgba(255,255,255,.7)}
+@media (max-width:1024px){.ai{grid-template-columns:1fr;gap:28px}}
+@media (max-width:768px){.ai{padding:28px 22px;margin-top:10px}.ai__tit{font-size:22px}.ai__desc{font-size:15px}.ai__list{gap:8px}.ai__list li{padding:10px 14px}.ai__list b{font-size:15px}}
+
 /* 11. faq */
 .faq-sec{background:#fff}
 .faq-list{max-width:880px;margin:0 auto;border-top:2px solid var(--tx)}
@@ -576,7 +588,7 @@ html.lenis,html.lenis body{height:auto}
         <li class="reveal"><strong><span data-count="30">30</span>편</strong><p>100만 회 넘은 영상<br class="pc"> (롱폼 11 · 숏츠 19)</p></li>
         <li class="reveal"><strong><span data-count="829">829</span>만</strong><p>단일 영상 최고 조회수</p></li>
       </ul>
-      <p class="proof__note reveal">2019년 채널을 열고 영상 125편을 혼자 기획하고, 쓰고, 편집했습니다.<br><b>매주 금·토 저녁 8시 30분, 지금도 직접 만들어 올립니다.</b></p>
+      <p class="proof__note reveal">2019년 채널을 열고 영상 125편을 혼자 기획하고, 쓰고, 편집했습니다.</p>
     </div>
   </section>
 
@@ -893,13 +905,6 @@ html.lenis,html.lenis body{height:auto}
     </div>
   </section>
 
-  <!-- MANIFESTO -->
-  <section class="mani dark" aria-label="한 문장">
-    <div class="wrap narrow">
-      <p class="mani__txt" data-words>깔끔한 컷 100개보다 <em>다음이 궁금한 컷 하나</em>가 영상을 끝까지 끌고 갑니다. 저는 그 한 컷을 찾기 위해 원고를 쓰고, 썸네일을 그리고, 타임라인을 다시 엽니다.</p>
-    </div>
-  </section>
-
   <!-- 9. PRINCIPLE -->
   <section class="sec principle" id="principle">
     <div class="wrap narrow">
@@ -921,6 +926,22 @@ html.lenis,html.lenis body{height:auto}
         <div class="tool reveal"><i style="background:#00005B;color:#D291FF">Ae</i><b>After Effects</b><p>모션그래픽, 키네틱 타이포</p></div>
         <div class="tool reveal"><i style="background:#001E36;color:#31A8FF">Ps</i><b>Photoshop</b><p>썸네일, 배너, 이벤트 페이지</p></div>
         <div class="tool reveal"><i style="background:#330000;color:#FF9A00">Ai</i><b>Illustrator</b><p>타이포 · 그래픽 요소</p></div>
+      </div>
+      <div class="ai reveal">
+        <div class="ai__copy">
+          <p class="ai__eye">+ AI</p>
+          <h3 class="ai__tit">반복 작업은 AI에게, 시간은 기획에.</h3>
+          <p class="ai__desc">리서치, 원고 초안, 자막 정리, 반복 작업 자동화까지 AI로 처리하고, 남는 시간은 기획과 디테일에 씁니다. 이 포트폴리오 사이트도 AI와 함께 직접 만들었습니다.</p>
+        </div>
+        <ul class="ai__list">
+          <li><b>ChatGPT</b><span>리서치 · 카피</span></li>
+          <li><b>Codex</b><span>코드 · 자동화</span></li>
+          <li><b>Grok</b><span>트렌드 리서치</span></li>
+          <li><b>Grok Bot</b><span>자료 수집</span></li>
+          <li><b>Claude</b><span>원고 · 기획</span></li>
+          <li><b>Claude Code</b><span>웹 · 자동화</span></li>
+          <li><b>Cursor</b><span>코드 편집</span></li>
+        </ul>
       </div>
     </div>
   </section>
