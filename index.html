@@ -60,14 +60,19 @@ h1,h2,h3,p{margin:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 /* ===== Jiyu-style first screen ===== */
-.site-head{position:fixed;top:0;left:0;right:0;z-index:40;background:transparent;transition:transform .45s var(--ease-out)}
-.site-head.nav-hide{transform:translateY(-110%);pointer-events:none}
-.nav-jk{display:flex;justify-content:flex-end;align-items:start;gap:16px;max-width:var(--max-intro);margin:0 auto;padding:20px var(--edge);font-family:var(--nav-font);font-size:12px;line-height:16px;letter-spacing:.04em;text-transform:uppercase;color:var(--nav-c)}
-@media (min-width:1180px){.nav-jk{max-width:1120px;padding-left:0;padding-right:0}}
-.menu-jk{display:flex;flex-direction:column;align-items:flex-start;gap:0;list-style:none;margin:0;padding:0;justify-self:end}
-.menu-jk a.top,.menu-jk button.top{display:flex;align-items:center;height:16px;padding:0;border:0;background:none;font-family:var(--nav-font);font-size:12px;font-weight:400;letter-spacing:.04em;text-transform:uppercase;color:var(--nav-c);cursor:pointer}
-.menu-jk a.top:hover,.menu-jk button.top:hover{color:rgba(0,0,0,.85)}
-.menu-jk li{position:relative}
+.site-head{position:fixed;top:14px;left:24px;right:24px;z-index:40;display:flex;align-items:center;height:54px;padding:0 10px 0 20px;background:rgba(255,255,255,.94);border:1px solid rgba(17,17,17,.12);border-radius:999px;box-shadow:0 8px 28px rgba(17,17,17,.06);backdrop-filter:blur(12px);transition:transform .45s var(--ease-out)}
+.site-head.nav-hide{transform:translateY(calc(-100% - 28px));pointer-events:none}
+.brand{margin-right:auto;font-family:var(--intro-sans);font-size:18px;font-weight:900;letter-spacing:-.06em;line-height:1;color:#111}
+.brand span{color:#0094FF}
+.nav-jk{display:flex;align-items:center;gap:2px;margin:0;padding:0}
+.nav-jk a{display:inline-flex;align-items:center;height:38px;padding:0 12px;border-radius:999px;font-family:var(--intro-sans);font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#111}
+.nav-jk a:hover{background:rgba(17,17,17,.05)}
+.nav-jk a.cta{margin-left:4px;background:#0094FF;color:#fff}
+.nav-jk a.cta:hover{background:#007ad4}
+@media (max-width:760px){
+  .site-head{top:10px;left:12px;right:12px;height:48px;padding:0 6px 0 14px}
+  .nav-jk a{height:32px;padding:0 8px;font-size:11px;letter-spacing:.04em}
+}
 .drop{text-transform:none;font-family:var(--intro-sans);letter-spacing:-.01em;position:absolute;right:0;top:calc(100% + 8px);z-index:20;min-width:260px;padding:6px;background:#fff;border:1px solid #ececec;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.08);opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .15s,transform .15s,visibility .15s}
 .menu-jk li:hover>.drop,.menu-jk li:focus-within>.drop{opacity:1;visibility:visible;transform:none}
 .drop a{display:flex;align-items:center;gap:12px;padding:8px;border-radius:8px;color:#111}
@@ -98,7 +103,6 @@ body.badge-grabbing,body.badge-grabbing *{cursor:grabbing!important;user-select:
 /* 히어로 훅 문구: 데스크톱은 카드 왼쪽 빈 자리, 좁은 화면은 아래(큰 단어 자리) */
 .hero-copy{position:absolute;z-index:4;left:max(5vw,calc((100% - 1440px) / 2 + 48px));top:24%;margin:0;font-family:var(--intro-sans);font-size:clamp(30px,3.9vw,60px);line-height:1.22;font-weight:700;letter-spacing:-.045em;color:#111;text-align:left;pointer-events:none}
 .hero-copy em{font-style:normal;color:#0094FF}
-@media (min-width:1001px){.orb--sphere{top:58%;left:7%}}
 @media (max-width:1000px){.hero-copy{top:auto;bottom:clamp(24px,5vh,48px);left:24px;right:24px;font-size:clamp(28px,7vw,44px)}.bigname{display:none}}
 
 /* ===== Sangmin-style after intro ===== */
@@ -778,18 +782,7 @@ html.bgfx-on body,html.bgfx-on .v2,html.bgfx-on #proof,html.bgfx-on #result,html
 .v2 .why__body .w2{color:rgba(22,24,29,.20);transition:color .3s}
 .v2 .why__body .w2.on{color:var(--tx)}
 .v2 .why__body b .w2.on{color:var(--ac)}
-/* ===== liqium E: 유리 플로팅 오브젝트 ===== */
-.glass-orbs{position:absolute;inset:0;z-index:3;pointer-events:none}
-.orb{position:absolute;border:1px solid rgba(150,180,255,.55);background:radial-gradient(120% 120% at 28% 22%,rgba(255,255,255,.9),rgba(190,210,255,.20) 42%,rgba(120,160,255,.30) 78%,rgba(255,120,80,.20));-webkit-backdrop-filter:blur(6px) saturate(160%);backdrop-filter:blur(6px) saturate(160%);box-shadow:inset 0 0 24px rgba(255,255,255,.4),inset -10px -12px 28px rgba(80,120,255,.28),0 24px 44px rgba(20,30,80,.20);will-change:transform}
-.orb--sphere{left:9%;top:27%;width:148px;height:148px;border-radius:50%}
-.orb--disc{right:8%;top:19%;width:172px;height:172px;border-radius:50%;background:radial-gradient(closest-side,transparent 58%,rgba(255,255,255,.5) 60%,rgba(160,190,255,.14) 82%,rgba(255,255,255,.55));animation:orbSpin 26s linear infinite}
-.orb--cube{right:14%;bottom:13%;width:104px;height:104px;border-radius:24px;animation:orbSpin 34s linear infinite reverse}
-.orb--sphere{animation:orbFloat 7s ease-in-out infinite alternate}
-@keyframes orbFloat{from{margin-top:0}to{margin-top:-20px}}
-@keyframes orbSpin{from{rotate:0deg}to{rotate:360deg}}
-@media (max-width:900px){.orb--sphere{width:104px;height:104px}.orb--disc{width:120px;height:120px}.orb--cube{width:72px;height:72px;border-radius:18px}}
-@media (max-width:560px){.glass-orbs{display:none}}
-@media (prefers-reduced-motion:reduce){.v2 .lm-in{transform:none;transition:none}.orb{animation:none}}
+@media (prefers-reduced-motion:reduce){.v2 .lm-in{transform:none;transition:none}}
 /* ===== MrBeast식 재구성 ===== */
 /* ===== Channel 정리: 왼쪽 제목 · 가운데 카드(썸네일만) · 오른쪽 조회수 ===== */
 .v2 #channel .stack__head .sh__eye,.v2 #channel .stack__label,.v2 #channel .stack__head .sh__desc{display:none !important}
@@ -984,7 +977,7 @@ html.bgfx-on body,html.bgfx-on .v2,html.bgfx-on #proof,html.bgfx-on #result,html
 /* ===== Proof: 화면 고정 → 가운데 큰 0이 스크롤 따라 커지며 1.06억까지 → 왼쪽 자리로 이동하며 나머지 내용 등장 ===== */
 .v2 .pbig{display:none}
 .v2 .proof.is-pin{padding:0}
-.v2 .proof.is-pin .pstage{position:relative;height:calc(18.4 * 55vh + 100vh)}
+.v2 .proof.is-pin .pstage{position:relative;height:calc(21.5 * 55vh + 100vh)}
 .v2 .proof.is-pin .pstage__pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;overflow:hidden}
 .v2 .proof.is-pin .pstage__pin > .wrap{width:100%}
 .v2 .proof.is-pin .pbig{display:flex;align-items:baseline;position:absolute;left:50%;top:50%;z-index:3;white-space:nowrap;font-size:clamp(90px,10vw,170px);line-height:1.15;font-weight:800;letter-spacing:-.035em;color:var(--tx);pointer-events:none;transform-origin:50% 50%;will-change:transform}
@@ -1016,17 +1009,22 @@ html.bgfx-on body,html.bgfx-on .v2,html.bgfx-on #proof,html.bgfx-on #result,html
 .pflip{position:absolute;inset:0;z-index:4;overflow:hidden;pointer-events:none;opacity:0;visibility:hidden}
 .pflip__intro{position:absolute;left:4vw;right:4vw;top:50%;z-index:3;transform:translateY(-50%);transform-origin:50% 0%}
 .pflip__line{position:relative;margin:0;font-size:clamp(52px,7.4vw,112px);font-weight:800;letter-spacing:-.06em;line-height:.92;text-align:center}
+.pflip__rest,.pflip__un{display:inline-block;vertical-align:baseline}
+.pflip__un{transform-origin:50% 50%}
+.pflip__line .pflip__rest:first-child{padding-right:.25em}
 .pflip__pepe{position:absolute;left:50%;bottom:calc(100% + 16px);width:auto;height:clamp(120px,14vw,176px);opacity:0;transform:translateX(-50%);transform-origin:50% 100%;pointer-events:none}
 .pflip__col{position:absolute;right:0;top:0;bottom:0;width:50%;overflow:hidden;opacity:0;z-index:1;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent)}
 .pflip__rail{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;align-items:center;gap:36px;will-change:transform}
 .pflip__card{display:flex;flex-direction:column;align-items:center;gap:10px;width:min(340px,44vw)}
 .v2 .pflip__views{font-size:20px}
 .pflip__count{position:absolute;z-index:2;display:flex;align-items:center;justify-content:center;margin:0;font-weight:800;letter-spacing:-.07em;line-height:.9;white-space:nowrap;opacity:0}
-.pflip__roll{display:inline-block;line-height:.86;color:var(--ac,#0094FF);font-variant-numeric:tabular-nums}
+.pflip__roll{display:inline-block;line-height:.86;color:#111}
 .pflip__track{display:block}
-.pflip__ask{font-size:1em;font-weight:800;letter-spacing:-.06em;color:#111;opacity:0;max-width:0;overflow:hidden;white-space:nowrap}
-.pflip__strip{position:absolute;left:0;right:0;top:58%;z-index:2;display:flex;justify-content:center;align-items:flex-start;gap:6px;padding:0 2.2vw;box-sizing:border-box}
-.pflip__mini{display:flex;flex-direction:column;align-items:center;gap:5px;flex:1 1 0;min-width:0;opacity:0}
+.pflip__ask{font-size:1em;font-weight:800;letter-spacing:-.06em;color:#111;opacity:0;max-width:0;overflow:hidden;white-space:nowrap;padding-right:.22em;box-sizing:content-box}
+.pflip__fact{position:relative;z-index:3;margin:0;font-size:clamp(28px,3.5vw,56px);font-weight:800;letter-spacing:-.06em;line-height:1.15;text-align:center;color:#111;white-space:nowrap;opacity:0}
+.pflip__strip{position:absolute;left:0;right:0;top:50%;z-index:2;display:flex;flex-direction:column;align-items:center;gap:28px;padding:0 2.2vw;box-sizing:border-box;transform:translateY(-50%)}
+.pflip__row{display:flex;justify-content:center;align-items:flex-start;gap:8px;width:100%}
+.pflip__mini{display:flex;flex-direction:column;align-items:center;gap:5px;width:calc((100% - 11 * 8px) / 12);flex:none;min-width:0;opacity:0}
 .pflip__mini .pflip__shot{width:100%;aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:#161616}
 .v2 .pflip__mini .pflip__views{font-size:11px;font-weight:800;letter-spacing:-.04em}
 @media (max-width:760px),(prefers-reduced-motion:reduce){
@@ -1040,7 +1038,6 @@ html.bgfx-on body,html.bgfx-on .v2,html.bgfx-on #proof,html.bgfx-on #result,html
 .v2 .pbig__l{position:absolute;left:50%;top:100%;transform:translateX(-50%);margin-top:.1em;font-size:max(18px,.2em);font-weight:600;letter-spacing:-.02em;color:var(--tx-2);white-space:nowrap}
 .v2 #channel .sinfo__item{transition:opacity .12s linear,transform .12s linear}
 .v2 #channel .sinfo__item.is-on{transition:opacity .35s var(--ease) .12s,transform .35s var(--ease) .12s}
-.menu-jk a.top,.menu-jk button.top{height:auto;min-height:44px;font-size:13px}
 .contact-links{gap:12px}
 .contact-links a{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border:1.5px solid rgba(255,255,255,.55) !important;border-radius:999px;font-size:16px;font-weight:700}
 .contact-links a:first-child{background:#fff;color:var(--ac,#0094FF) !important;border-color:#fff !important}
@@ -1067,19 +1064,12 @@ html .v2 .tag,html .v2 .chips span,html .v2 .clip__rank,html .v2 .clip__dur,html
 <a class="skip" href="#top">본문으로 건너뛰기</a>
 
 <header class="site-head" id="site-head">
+  <a class="brand" href="#top">J<span>.</span></a>
   <nav class="nav-jk" aria-label="Main">
-    <ul class="menu-jk">
-      <li><a class="top" href="#works">Work</a></li>
-      <li><a class="top" href="#channel">Channel</a></li>
-      <li>
-        <button class="top" type="button" aria-expanded="false">Contact</button>
-        <div class="drop">
-          <a href="mailto:dreamddal@naver.com"><span><span class="t">Email</span><span class="s">dreamddal@naver.com</span></span></a>
-          <a href="tel:010-5223-9992"><span><span class="t">Phone</span><span class="s">010-5223-9992</span></span></a>
-          <a href="https://www.youtube.com/@ddal" target="_blank" rel="noopener"><span><span class="t">YouTube</span><span class="s">알려드림 · @ddal</span></span></a>
-        </div>
-      </li>
-    </ul>
+    <a href="#channel">Channel</a>
+    <a href="#works">Work</a>
+    <a href="#who">About</a>
+    <a class="cta" href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -1089,11 +1079,6 @@ html .v2 .tag,html .v2 .chips span,html .v2 .clip__rank,html .v2 .clip__dur,html
     <h1 class="hero-copy">혼자 만든 영상<br>125편이<br><em>1억 번</em> 재생됐습니다.</h1>
     <p class="bigname" id="bigname" aria-hidden="true"><span>Video Editor</span></p>
     <canvas id="badge-canvas" aria-hidden="true"></canvas>
-    <div class="glass-orbs" id="glassOrbs" aria-hidden="true">
-      <span class="orb orb--sphere" data-depth="18"></span>
-      <span class="orb orb--disc" data-depth="-26"></span>
-      <span class="orb orb--cube" data-depth="12"></span>
-    </div>
     <div class="badge-fallback" aria-hidden="true">
       <div class="bn">JAEUK<br>LIM</div>
       <div>
@@ -1126,11 +1111,13 @@ html .v2 .tag,html .v2 .chips span,html .v2 .clip__rank,html .v2 .clip__dur,html
     <div class="pflip" id="pflip">
       <div class="pflip__intro" id="pflipIntro">
         <img class="pflip__pepe" id="pflipPepe" src="assets/pepe2.png" width="399" height="386" alt="" aria-hidden="true">
-        <p class="pflip__line" id="pflipLine">1편 터진 건 운입니다.</p>
+        <p class="pflip__line" id="pflipLine"><span class="pflip__rest">1편 터진 건</span><span class="pflip__un" id="pflipUn">운</span><span class="pflip__rest">입니다.</span></p>
       </div>
       <div class="pflip__col" id="pflipCol"><div class="pflip__rail" id="pflipRow"></div></div>
-      <p class="pflip__count" id="pflipCount"><span class="pflip__roll"><span class="pflip__track" id="pflipTrack"><i>0</i></span></span><span class="pflip__ask" id="pflipAsk">번은요?</span></p>
-      <div class="pflip__strip" id="pflipStrip"></div>
+      <p class="pflip__count" id="pflipCount"><span class="pflip__roll"><span class="pflip__track" id="pflipTrack">일</span></span><span class="pflip__ask" id="pflipAsk">편은요?</span></p>
+      <div class="pflip__strip" id="pflipStrip">
+        <p class="pflip__fact" id="pflipFact">100만 회 넘은 영상은 <span class="ac">30</span>편입니다.</p>
+      </div>
     </div>
     </div>
    </div>
@@ -1655,26 +1642,6 @@ html .v2 .tag,html .v2 .chips span,html .v2 .clip__rank,html .v2 .clip__dur,html
     addEventListener('scroll', () => { if (!pTick) { pTick = true; requestAnimationFrame(updParallax); } }, { passive: true });
     addEventListener('resize', updParallax);
     updParallax();
-  }
-
-  /* liqium E: 유리 오브젝트 마우스 패럴랙스 */
-  const orbsBox = $('#glassOrbs');
-  if (orbsBox && !reduce) {
-    const badge = $('#badge');
-    const orbs = $$('.orb', orbsBox);
-    let tx = 0, ty = 0, cx = 0, cy = 0;
-    addEventListener('pointermove', (e) => {
-      const r = badge.getBoundingClientRect();
-      if (r.bottom < 0 || r.top > innerHeight) return;
-      tx = e.clientX / innerWidth - 0.5;
-      ty = e.clientY / innerHeight - 0.5;
-    }, { passive: true });
-    (function animOrbs() {
-      cx += (tx - cx) * 0.055;
-      cy += (ty - cy) * 0.055;
-      orbs.forEach((o) => { const d = +o.dataset.depth || 14; o.style.translate = `${(cx * d).toFixed(1)}px ${(cy * d).toFixed(1)}px`; });
-      requestAnimationFrame(animOrbs);
-    })();
   }
 
   /* tabs */
@@ -2796,18 +2763,22 @@ function round(g, x, y, w, h, r) {
   var flip = document.getElementById('pflip');
   var flipIntro = document.getElementById('pflipIntro');
   var flipLine = document.getElementById('pflipLine');
+  var flipUn = document.getElementById('pflipUn');
+  var flipRests = flipLine ? [].slice.call(flipLine.querySelectorAll('.pflip__rest')) : [];
   var flipPepe = document.getElementById('pflipPepe');
   var flipCount = document.getElementById('pflipCount');
   var flipTrack = document.getElementById('pflipTrack');
   var flipAsk = document.getElementById('pflipAsk');
+  var flipFact = document.getElementById('pflipFact');
+  var KO = ['일','이','삼','사','오','육','칠','팔','구','십','십일','십이','십삼','십사','십오','십육','십칠','십팔','십구','이십','이십일','이십이','이십삼','이십사','이십오','이십육','이십칠','이십팔','이십구','삼십'];
   var flipCol = document.getElementById('pflipCol');
   var flipRow = document.getElementById('pflipRow');
   var flipThumbs = [];
   var target = lis[1].querySelector('strong');
   var mq = window.matchMedia('(min-width:1025px) and (min-height:680px) and (prefers-reduced-motion:no-preference)');
-  var U = 18.4, ticking = false, ORDER = { 3: 0.25, 2: 0.38, 0: 0.52, 1: 0.65 };
+  var U = 21.5, ticking = false, ORDER = { 3: 0.25, 2: 0.38, 0: 0.52, 1: 0.65 };
   var flipStrip = document.getElementById('pflipStrip');
-  var stripThumbs = [];
+  var stripThumbs = [], stripTop = [], stripBot = [];
   function makeCard(a, cls) {
     var link = document.createElement('a');
     link.className = cls;
@@ -2836,13 +2807,23 @@ function round(g, x, y, w, h, r) {
     return link;
   }
   if (flipRow) {
-    [].forEach.call(document.querySelectorAll('#stackCh .scard'), function (a) {
+    var scards = [].slice.call(document.querySelectorAll('#stackCh .scard'));
+    var half = Math.ceil(scards.length / 2);
+    var rowA = null, rowB = null;
+    if (flipStrip) {
+      rowA = document.createElement('div'); rowA.className = 'pflip__row';
+      rowB = document.createElement('div'); rowB.className = 'pflip__row';
+      if (flipFact) flipStrip.insertBefore(rowA, flipFact); else flipStrip.appendChild(rowA);
+      flipStrip.appendChild(rowB);
+    }
+    scards.forEach(function (a, i) {
       var link = makeCard(a, 'pflip__card');
       flipRow.appendChild(link);
       flipThumbs.push(link);
       if (flipStrip) {
         var mini = makeCard(a, 'pflip__mini');
-        flipStrip.appendChild(mini);
+        (i < half ? rowA : rowB).appendChild(mini);
+        (i < half ? stripTop : stripBot).push(mini);
         stripThumbs.push(mini);
       }
     });
@@ -2864,10 +2845,13 @@ function round(g, x, y, w, h, r) {
     flip.style.opacity = '0'; flip.style.visibility = 'hidden'; flip.style.filter = ''; flip.style.transform = '';
     if (flipIntro) { flipIntro.style.opacity = ''; flipIntro.style.transform = ''; flipIntro.style.filter = ''; }
     if (flipLine) { flipLine.style.opacity = ''; flipLine.style.transform = ''; flipLine.style.filter = ''; }
+    flipRests.forEach(function (el) { el.style.opacity = ''; el.style.transform = ''; el.style.filter = ''; });
+    if (flipUn) { flipUn.style.opacity = ''; flipUn.style.transform = ''; flipUn.style.filter = ''; }
     if (flipPepe) { flipPepe.style.opacity = '0'; flipPepe.style.transform = ''; flipPepe.style.filter = ''; }
     if (flipCol) flipCol.style.transform = '';
-    if (flipCount) { flipCount.style.opacity = '0'; flipCount.style.fontSize = ''; flipCount.style.left = ''; flipCount.style.top = ''; flipCount.style.transform = ''; flipCount.style.columnGap = ''; }
+    if (flipCount) { flipCount.style.opacity = '0'; flipCount.style.fontSize = ''; flipCount.style.left = ''; flipCount.style.top = ''; flipCount.style.transform = ''; flipCount.style.columnGap = ''; flipCount.style.filter = ''; }
     if (flipAsk) { flipAsk.style.opacity = '0'; flipAsk.style.maxWidth = '0px'; }
+    if (flipFact) { flipFact.style.opacity = '0'; flipFact.style.filter = ''; }
     if (flipRow) flipRow.style.transform = '';
     if (flipCol) flipCol.style.opacity = '0';
     stripThumbs.forEach(function (el) { el.style.opacity = '0'; el.style.transform = ''; });
@@ -2934,27 +2918,45 @@ function round(g, x, y, w, h, r) {
     flip.style.opacity = inn.toFixed(3);
     flip.style.filter = inBlur > 0.4 ? 'blur(' + inBlur.toFixed(1) + 'px)' : '';
     flip.style.transform = 'translate3d(0,' + ((1 - inn) * 36).toFixed(1) + 'px,0)';
-    /* 문장이 다 보인 뒤 페페가 위에 뜨고, 더 스크롤하면 둘이 같이 사라짐 */
+    /* 문장이 다 보인 뒤 페페가 위에 뜸. 그 다음 아이콘과 '운'을 뺀 글자만 사라지고, 운만 정중앙으로 이동한 뒤 숫자 장면 */
     var pepeIn = ease(clamp((raw - 5.05) / 0.38));
-    var grow = ease(clamp((raw - 5.7) / 0.7));
+    var shed = ease(clamp((raw - 5.75) / 0.6));
+    var toMid = ease(clamp((raw - 6.45) / 0.75));
+    var spin = ease(clamp((raw - 7.5) / 0.9));
+    var unOut = raw >= 8.65 ? 1 : 0;
     if (flipPepe) {
-      var pepeBlur = (1 - pepeIn) * 12;
-      flipPepe.style.opacity = pepeIn.toFixed(3);
-      flipPepe.style.transform = 'translateX(-50%) scale(' + (0.84 + pepeIn * 0.16).toFixed(3) + ')';
+      var pepeBlur = (1 - pepeIn) * 12 + shed * 14;
+      flipPepe.style.opacity = (pepeIn * (1 - shed)).toFixed(3);
+      flipPepe.style.transform = 'translateX(-50%) translateY(' + (shed * -28).toFixed(1) + 'px) scale(' + (0.84 + pepeIn * 0.16).toFixed(3) + ')';
       flipPepe.style.filter = pepeBlur > 0.4 ? 'blur(' + pepeBlur.toFixed(1) + 'px)' : '';
     }
+    flipRests.forEach(function (el) {
+      el.style.opacity = (1 - shed).toFixed(3);
+      el.style.transform = 'translate3d(0,' + (shed * -16).toFixed(1) + 'px,0)';
+      el.style.filter = shed > 0.04 ? 'blur(' + (shed * 12).toFixed(1) + 'px)' : '';
+    });
     if (flipIntro) {
-      flipIntro.style.opacity = (1 - grow).toFixed(3);
-      flipIntro.style.transform = 'translateY(-50%) scale(' + (1 + grow * 0.62).toFixed(3) + ')';
-      flipIntro.style.filter = grow > 0.06 ? 'blur(' + (grow * 14).toFixed(1) + 'px)' : '';
+      flipIntro.style.opacity = '1';
+      flipIntro.style.transform = 'translateY(-50%)';
+      flipIntro.style.filter = '';
     }
-    var rise = clamp((raw - 6.55) / 9.2);
-    var num = Math.min(30, Math.round(rise * 30));
-    var countIn = clamp((raw - 6.45) / 0.28);
-    var slide = rise >= 1 ? ease(clamp((raw - 15.75) / 0.5)) : 0;
-    if (flipTrack) flipTrack.textContent = String(num);
+    if (flipUn) {
+      flipUn.style.transform = 'none';
+      var pinR = pin.getBoundingClientRect(), unR = flipUn.getBoundingClientRect();
+      var unDx = (pinR.left + pinR.width / 2) - (unR.left + unR.width / 2);
+      var unDy = (pinR.top + pinR.height / 2) - (unR.top + unR.height / 2);
+      flipUn.style.opacity = (1 - unOut).toFixed(3);
+      flipUn.style.filter = '';
+      flipUn.style.transform = 'translate3d(' + (unDx * toMid).toFixed(1) + 'px,' + (unDy * toMid).toFixed(1) + 'px,0) rotate(' + (spin * 180).toFixed(2) + 'deg)';
+    }
+    var rise = clamp((raw - 8.8) / 9.2);
+    var num = Math.min(30, Math.max(1, Math.ceil(rise * 30 - 1e-6)));
+    var countIn = unOut;
+    var phrase = rise >= 1 ? ease(clamp((raw - 18.0) / 0.55)) : 0;
+    var factIn = ease(clamp((raw - 18.7) / 0.55));
+    if (flipTrack) flipTrack.textContent = KO[num - 1];
     if (flipCol) {
-      flipCol.style.opacity = (countIn * (1 - slide)).toFixed(3);
+      flipCol.style.opacity = (countIn * (1 - phrase)).toFixed(3);
       flipCol.style.transform = '';
     }
     if (flipThumbs.length) {
@@ -2971,31 +2973,38 @@ function round(g, x, y, w, h, r) {
       flipRow.style.transform = 'translate3d(0,' + y.toFixed(1) + 'px,0)';
     }
     if (flipCount) {
-      var numFs = Math.min(window.innerWidth * 0.16, 220);
-      var fitFs = Math.min(window.innerWidth * 0.1, 150);
-      numFs = numFs + (fitFs - numFs) * slide;
-      var xPct = 25 + slide * 25;
-      var spread = ease(clamp((raw - 16.3) / 0.7));
-      flipCount.style.opacity = (countIn * inn).toFixed(3);
+      var numFs = Math.min(Math.max(window.innerWidth * 0.074, 52), 112);
+      var xPct = 50 - rise * 18 * (1 - phrase);
+      flipCount.style.opacity = (countIn * inn * (1 - factIn)).toFixed(3);
       flipCount.style.fontSize = numFs.toFixed(1) + 'px';
       flipCount.style.left = xPct.toFixed(2) + '%';
-      flipCount.style.top = (50 - spread * 8).toFixed(2) + '%';
+      flipCount.style.top = '50%';
       flipCount.style.transform = 'translate(-50%,-50%)';
-      flipCount.style.columnGap = (slide * 0.04).toFixed(3) + 'em';
+      flipCount.style.columnGap = (phrase * 0.04).toFixed(3) + 'em';
+      flipCount.style.filter = factIn > 0.04 ? 'blur(' + (factIn * 8).toFixed(1) + 'px)' : '';
     }
     if (flipAsk) {
-      flipAsk.style.opacity = slide.toFixed(3);
-      flipAsk.style.maxWidth = (slide * 5).toFixed(3) + 'em';
+      flipAsk.style.opacity = phrase.toFixed(3);
+      flipAsk.style.maxWidth = (phrase * 5.6).toFixed(3) + 'em';
+      flipAsk.style.overflow = phrase > 0.98 ? 'visible' : 'hidden';
     }
-    var spread = ease(clamp((raw - 16.3) / 0.7));
-    var mid = (stripThumbs.length - 1) / 2;
-    stripThumbs.forEach(function (el, i) {
-      var delay = stripThumbs.length ? i / stripThumbs.length : 0;
-      var ee = ease(clamp((spread - delay * 0.55) / 0.45));
-      var x = (1 - ee) * (mid - i) * 14;
-      el.style.opacity = (ee * inn).toFixed(3);
-      el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + ((1 - ee) * 36).toFixed(1) + 'px,0)';
-    });
+    if (flipFact) {
+      flipFact.style.opacity = (factIn * inn).toFixed(3);
+      flipFact.style.filter = factIn < 0.98 ? 'blur(' + ((1 - factIn) * 8).toFixed(1) + 'px)' : '';
+    }
+    var spread = ease(clamp((raw - 19.45) / 0.7));
+    function layRow(list, p, dir) {
+      var mid = (list.length - 1) / 2;
+      list.forEach(function (el, i) {
+        var delay = list.length ? (i / list.length) * 0.4 : 0;
+        var ee = ease(clamp((p - delay) / 0.6));
+        var x = (1 - ee) * (mid - i) * 16;
+        el.style.opacity = (ee * inn).toFixed(3);
+        el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + ((1 - ee) * 24 * dir).toFixed(1) + 'px,0)';
+      });
+    }
+    layRow(stripTop, spread, -1);
+    layRow(stripBot, ease(clamp((spread - 0.16) / 0.84)), 1);
   }
   function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
   window.addEventListener('scroll', onScroll, { passive: true });
