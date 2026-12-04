@@ -1529,11 +1529,9 @@ html body .v2 #works .wk-vid .vcard:hover .vthumb img{transform:scale(1.05)}
 .pw__win{position:relative;display:grid;grid-template-columns:276px 1fr;width:min(1120px,calc(100vw - 48px));height:min(820px,calc(100vh - 48px));background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,0,0,.06),0 2px 4px rgba(0,0,0,.08),0 30px 80px -20px rgba(0,0,0,.35);transform-origin:50% 50%;will-change:transform,opacity}
 /* 왼쪽 목록 */
 .pw__side{display:flex;flex-direction:column;min-height:0;background:#F6F7F9;border-right:1px solid #ECEEF1}
-.pw__brand{display:flex;align-items:baseline;gap:8px;margin:0;padding:22px 22px 14px;font-size:15px;font-weight:800;letter-spacing:-.03em}
-.pw__brand span{font-size:12px;font-weight:600;color:#8A8F99;letter-spacing:0}
-.pw__list{flex:1;overflow-y:auto;padding:4px 12px 20px;overscroll-behavior:contain}
+.pw__list{flex:1;overflow-y:auto;padding:22px 12px 20px;overscroll-behavior:contain}
 .pw__grp{margin:16px 10px 6px;font-size:11.5px;font-weight:700;color:#9AA0AA;letter-spacing:.02em}
-.pw__grp:first-child{margin-top:4px}
+.pw__grp:first-child{margin-top:0}
 .pw__it{display:flex;align-items:center;gap:10px;width:100%;margin:1px 0;padding:6px 30px 6px 6px;border:0;border-radius:10px;background:none;font:inherit;font-size:13.5px;font-weight:600;color:#3A3F48;text-align:left;cursor:pointer;transition:background .2s,color .2s}
 .pw__it img{flex:none;width:28px;height:28px;border-radius:8px;object-fit:cover;object-position:50% 0;box-shadow:0 0 0 1px rgba(0,0,0,.06)}
 .pw__it span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
@@ -2024,7 +2022,6 @@ html.pw-lock .v2 .fab-cur,html.pw-lock .fab-cur{z-index:310}   /* 팝업이 열�
   <div class="pw__dim" data-pw-close></div>
   <div class="pw__win">
     <aside class="pw__side" aria-label="작업물 목록">
-      <p class="pw__brand">Jaeuk Lim<span>Works</span></p>
       <nav class="pw__list" id="pwList"></nav>
     </aside>
     <div class="pw__main">
@@ -4736,7 +4733,7 @@ function round(g, x, y, w, h, r) {
         }
       }
       from10 = tgt >= 10;   /* 공식 목차에서 나올 땐 날아오지 않고, 목차 커서는 페이지와 함께 덮이고 탑버튼 자리에 새로 생김 */
-      if (tgt === 20 && id !== 20 && designComing()) hopWhite = true;   /* 비디오 → 디자인 사이엔 초록으로 안 바꿈 */
+      if (tgt === 20 && id !== 20 && id < 40 && designComing()) hopWhite = true;   /* 비디오 → 디자인 사이엔 초록으로 안 바꿈. 팝업이 열리면 민트로 */
       tgt = id; sx = x; sy = y; ss = sc; t0 = now;
       if (handed && id !== 2) handed = false;
       if (toc && id === 2) toc.classList.add('has-fab');   /* 떠날 땐 숨긴 채로 둠 (도착하면 handed에서 다시 켬) */
@@ -4759,7 +4756,7 @@ function round(g, x, y, w, h, r) {
       var c = toc.querySelector('.fx-cur');
       if (c && c.style.filter) by = (parseFloat((tocBlur.getAttribute('stdDeviation') || '0 0').split(' ')[1]) || 0) / sc;
     }
-    if (hopWhite && (tgt === 21 || !designComing())) hopWhite = false;
+    if (hopWhite && (tgt === 21 || tgt >= 40 || document.documentElement.classList.contains('pw-lock') || !designComing())) hopWhite = false;
     var f = ((tgt >= 20 && tgt < 30) || hopWhite) ? 'brightness(0) invert(1)' : '';   /* ALL WORKS, 그리고 비디오→디자인 이동 중은 흰색 */
     if (bx > 0.4 || by > 0.4) { blurG.setAttribute('stdDeviation', bx.toFixed(1) + ' ' + by.toFixed(1)); f = (f ? f + ' ' : '') + 'url(#fabCurBlur)'; }
     ic.style.filter = (f ? f + ' ' : '') + 'drop-shadow(0 3px 5px rgba(0,0,0,.28)) drop-shadow(0 1px 1.5px rgba(0,0,0,.22))';   /* 은은한 그림자 */
