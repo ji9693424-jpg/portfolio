@@ -1595,7 +1595,7 @@ html.pw-lock .v2 .fab-cur,html.pw-lock .fab-cur{z-index:310}   /* 팝업이 열�
 .em-tip::after{content:"";position:absolute;left:12px;bottom:-7px;width:11px;height:11px;background:#FFF7DC;border-right:1.6px solid #1d1d1b;border-bottom:1.6px solid #1d1d1b;transform:rotate(45deg) skew(6deg,6deg)}   /* 꼬리 */
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&amp;text=%ED%95%9C%20%EB%B2%88%EC%AF%A4%EB%93%A4%EC%96%B4%EB%B3%B4%EC%85%A8%EC%9D%84%EC%A7%80%EB%8F%84%3F&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&amp;text=%20.%3F%EB%8B%88%EB%8B%A4%EB%8F%84%EB%8F%99%EB%93%A4%EB%B2%88%EB%B3%B4%EC%85%A8%EC%96%B4%EC%9A%B4%EC%9D%84%EC%9E%85%EC%A4%91%EC%A7%80%EC%AF%A4%ED%95%9C&amp;display=swap">
 <style>
 /* 검증된 공식: 본문이 나오면 왼쪽 아래에서 페페가 스크롤할 때마다 푸쉬업 (멈추면 멈춤) */
 .fx-pepe{position:absolute;left:-6px;top:calc(100% + clamp(70px,13vh,150px));width:clamp(130px,11vw,180px);aspect-ratio:325/242;background:url(assets/pushup-sprite.png) no-repeat 0 0/800% 100%;pointer-events:none;opacity:0;transform:translateY(14px);transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1)}
@@ -5104,11 +5104,12 @@ function round(g, x, y, w, h, r) {
 <script>
 /* '1억 번' 호버 말풍선: 글자는 pointer-events:none이라 좌표로 판단 */
 (function () {
-  var em = document.querySelector('.hero-copy em');
+  var em = document.querySelector('.hero-copy em'), pepe = document.getElementById('fxPepe'), xr = document.getElementById('xr');
   if (!em || !matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  var MSG_EM = '한 번쯤 <b>들어보셨을지도?</b>', MSG_PEPE = '운동중입니다.', cur = '';
   var tip = document.createElement('div');
   tip.className = 'em-tip'; tip.setAttribute('aria-hidden', 'true');
-  tip.innerHTML = '한 번쯤 <b>들어보셨을지도?</b>';   /* 손글씨 */
+  tip.innerHTML = MSG_EM;   /* 손글씨 */
   document.body.appendChild(tip);
   var on = false, mx = 0, my = 0, tx = 0, ty = 0, sc = 0.6, raf = 0, t0 = 0;
   function loop(now) {
@@ -5126,16 +5127,29 @@ function round(g, x, y, w, h, r) {
     on = v; t0 = performance.now(); tip.classList.toggle('is-on', v);
     if (!raf) raf = requestAnimationFrame(loop);
   }
+  function inR(r, px, py, pad) { return r.width > 0 && px >= r.left - pad && px <= r.right + pad && py >= r.top - pad && py <= r.bottom + pad; }
+  function test() {
+    var h = document.documentElement;
+    if (h.classList.contains('gi-on') || h.classList.contains('pw-lock')) return '';
+    if (inR(em.getBoundingClientRect(), mx, my, 5) && getComputedStyle(em).visibility !== 'hidden') return MSG_EM;
+    if (pepe && parseFloat(getComputedStyle(pepe).opacity) > 0.5) {   /* 푸쉬업 페페: 보일 때만, 다음 장면에 덮이면 안 뜸 */
+      var pr = pepe.getBoundingClientRect();
+      if (inR(pr, mx, my, 0) && !(xr && xr.getBoundingClientRect().top < my)) return MSG_PEPE;
+    }
+    return '';
+  }
+  function check() {
+    var m = test();
+    if (m && m !== cur) { cur = m; tip.innerHTML = m; }
+    set(!!m);
+    if (on && !raf) raf = requestAnimationFrame(loop);
+  }
   addEventListener('mousemove', function (e) {
     mx = e.clientX; my = e.clientY;
     if (!on) { tx = mx; ty = my; }
-    var r = em.getBoundingClientRect();
-    var hit = !document.documentElement.classList.contains('gi-on') && !document.documentElement.classList.contains('pw-lock') &&
-      e.clientX >= r.left - 6 && e.clientX <= r.right + 6 && e.clientY >= r.top - 4 && e.clientY <= r.bottom + 4 && getComputedStyle(em).visibility !== 'hidden';
-    set(hit);
-    if (on && !raf) raf = requestAnimationFrame(loop);
+    check();
   }, { passive: true });
-  addEventListener('scroll', function () { if (on) set(false); }, { passive: true });
+  addEventListener('scroll', function () { if (on || mx) check(); }, { passive: true });   /* 스크롤해도 마우스 아래 있으면 유지 */
   document.addEventListener('mouseleave', function () { set(false); });
 })();
 </script>
